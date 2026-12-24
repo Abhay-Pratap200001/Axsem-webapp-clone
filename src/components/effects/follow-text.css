@@ -1,0 +1,28 @@
+/* Solid letters: stacked shadows make the sides, --sx/--sy lean them away from the face. */
+.ft .ft-word { display: inline-block; white-space: nowrap; }
+.ft .ft-char {
+  --side: #a9a2d6;
+  display: inline-block;
+  padding-bottom: 0.04em;
+  color: #2b2766;
+  transform: perspective(600px) rotateY(var(--ry, 0deg)) rotateX(var(--rx, 0deg));
+  transform-origin: 50% 55% -0.12em;
+  text-shadow:
+    calc(var(--sx, 0) * 0.018em) calc(var(--sy, 0.35) * 0.018em) 0 var(--side),
+    calc(var(--sx, 0) * 0.036em) calc(var(--sy, 0.35) * 0.036em) 0 var(--side),
+    calc(var(--sx, 0) * 0.054em) calc(var(--sy, 0.35) * 0.054em) 0 var(--side),
+    calc(var(--sx, 0) * 0.072em) calc(var(--sy, 0.35) * 0.072em) 0 var(--side),
+    calc(var(--sx, 0) * 0.09em) calc(var(--sy, 0.35) * 0.09em) 0 var(--side),
+    calc(var(--sx, 0) * 0.108em) calc(var(--sy, 0.35) * 0.108em) 0 var(--side),
+    calc(var(--sx, 0) * 0.126em) calc(var(--sy, 0.35) * 0.126em) 0 var(--side),
+    calc(var(--sx, 0) * 0.144em) calc(var(--sy, 0.35) * 0.144em) 0 var(--side),
+    calc(var(--sx, 0) * 0.3em) calc(var(--sy, 0.35) * 0.3em) 0.18em rgb(20 12 70 / 0.22);
+  animation: ft-in 0.8s cubic-bezier(0.2, 1.5, 0.4, 1) backwards;
+}
+.ft .ft-hot { --side: #b8401a; color: #ff6b33; }
+html.dark .ft .ft-char { --side: #8f86c4; color: #fff; }
+html.dark .ft .ft-hot { --side: #a93c1c; color: #ff7a45; }
+.ft-on-dark.ft .ft-char { --side: #b9b2df; color: #fff; }
+.ft-on-dark.ft .ft-hot { --side: #a93c1c; color: #ff7a45; }
+@keyframes ft-in { from { opacity: 0; translate: 0 0.6em; scale: 0.6; } }
+@media (prefers-reduced-motion: reduce) { .ft .ft-char { animation: none; } }

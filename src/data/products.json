@@ -1,0 +1,5922 @@
+{
+ "crm": {
+  "hero": {
+   "section": "Products",
+   "crumb": "CRM",
+   "pill": "Customer Relationship Management",
+   "icon": null,
+   "title": "Close More Deals,",
+   "highlight": "Lose Zero Leads",
+   "text": "Lead management, contact tracking, quotations, follow-up automation, and sales analytics — a complete CRM for growing Indian businesses.",
+   "tag": "300+ Sales Teams Using This CRM"
+  },
+  "stats": [
+   {
+    "value": "300+",
+    "label": "Sales Teams Using It"
+   },
+   {
+    "value": "40%",
+    "label": "Faster Lead-to-Close"
+   },
+   {
+    "value": "Zero",
+    "label": "Leads Fall Through Cracks"
+   },
+   {
+    "value": "3x",
+    "label": "More Follow-ups Done"
+   }
+  ],
+  "overview": {
+   "title": "Every Lead Tracked,",
+   "highlight": "Every Deal Closed",
+   "paragraphs": [
+    "Most sales teams lose leads because of poor follow-up — not because of bad sales skills. Our CRM puts every lead in a pipeline, automates follow-up reminders, and gives your manager complete visibility into team performance — so nothing slips through."
+   ],
+   "checks": [
+    "Lead capture from website, ads, and portals",
+    "Auto follow-up reminders — never miss a callback",
+    "Two-way Gmail and WhatsApp integration",
+    "Pipeline dashboards for managers in real time"
+   ],
+   "actions": [
+    {
+     "label": "View Projects",
+     "href": "/portfolio/project"
+    },
+    {
+     "label": "Schedule a CRM Demo",
+     "href": "/contact"
+    }
+   ],
+   "alt": "CRM Overview",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M22 11.08V12a10 10 0 1 1-5.93-9.14"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "22 4 12 14.01 9 11.01"
+        }
+       ]
+      ]
+     },
+     "label": "40% Faster Close"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polyline",
+        {
+         "points": "23 6 13.5 15.5 8.5 10.5 1 18"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "17 6 23 6 23 12"
+        }
+       ]
+      ]
+     },
+     "label": "3x More Follow-ups"
+    }
+   ]
+  },
+  "offers": {
+   "pill": "Features",
+   "title": "Complete CRM",
+   "highlight": "Features",
+   "text": "From first enquiry to repeat customer — every sales stage managed.",
+   "cards": [
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "6"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "2"
+        }
+       ]
+      ]
+     },
+     "title": "Lead Management",
+     "text": "Capture leads from website, ads, and portals — assign, score, and track every lead through your sales pipeline."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "9",
+         "cy": "7",
+         "r": "4"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M23 21v-2a4 4 0 0 0-3-3.87"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M16 3.13a4 4 0 0 1 0 7.75"
+        }
+       ]
+      ]
+     },
+     "title": "Contact & Account 360°",
+     "text": "Full history of every customer — calls, emails, deals, documents, and support tickets in one view."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "14 2 14 8 20 8"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "13",
+         "x2": "8",
+         "y2": "13"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "17",
+         "x2": "8",
+         "y2": "17"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "10 9 9 9 8 9"
+        }
+       ]
+      ]
+     },
+     "title": "Quotations & Proposals",
+     "text": "Create and send professional quotations, track when they're opened, and convert to deals in one click."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M13.73 21a2 2 0 0 1-3.46 0"
+        }
+       ]
+      ]
+     },
+     "title": "Follow-up Automation",
+     "text": "Auto-schedule follow-up reminders, drip sequences, and task assignments so no lead ever goes cold."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+        }
+       ]
+      ]
+     },
+     "title": "Email & WhatsApp CRM",
+     "text": "Two-way Gmail/Outlook sync and WhatsApp integration — all customer conversations logged automatically."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "18",
+         "y1": "20",
+         "x2": "18",
+         "y2": "10"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "20",
+         "x2": "12",
+         "y2": "4"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "6",
+         "y1": "20",
+         "x2": "6",
+         "y2": "14"
+        }
+       ]
+      ]
+     },
+     "title": "Sales Analytics",
+     "text": "Pipeline health, conversion rates, revenue forecast, and team performance dashboards for sales managers."
+    }
+   ]
+  },
+  "process": {
+   "pill": "How It Works",
+   "title": "CRM",
+   "highlight": "Onboarding",
+   "text": "Most sales teams are tracking live leads within 3 days of signing up.",
+   "steps": [
+    [
+     "Pipeline Setup",
+     "Define your deal stages, lead sources, and scoring"
+    ],
+    [
+     "Team Onboard",
+     "Add sales reps, assign roles and territories"
+    ],
+    [
+     "Data Import",
+     "Import existing contacts, leads, and deals"
+    ],
+    [
+     "Integrations",
+     "Connect Gmail, WhatsApp, and your website forms"
+    ],
+    [
+     "Training",
+     "Sales team training on pipeline and activity tracking"
+    ],
+    [
+     "Optimise",
+     "Weekly pipeline review and conversion improvements"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Tech Stack",
+   "title": "Built With",
+   "highlight": "Modern Technology",
+   "groups": [
+    [
+     "Frontend",
+     [
+      "React",
+      "Next.js"
+     ]
+    ],
+    [
+     "Backend",
+     [
+      "Node.js",
+      "PostgreSQL",
+      "Redis"
+     ]
+    ],
+    [
+     "Comms",
+     [
+      "Twilio",
+      "WhatsApp API",
+      "Gmail API"
+     ]
+    ],
+    [
+     "Infra",
+     [
+      "AWS",
+      "SendGrid"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "Does the CRM integrate with our website?",
+     "Yes. A simple script on your website sends all form submissions directly into the CRM as new leads."
+    ],
+    [
+     "Can we manage WhatsApp conversations in CRM?",
+     "Yes. WhatsApp Business API integration lets you send and receive WhatsApp messages logged against each contact."
+    ],
+    [
+     "How many users can we add?",
+     "Unlimited users. Pricing is per seat — add or remove users any time from the admin panel."
+    ],
+    [
+     "Can managers see their team's pipeline?",
+     "Yes. Role-based access with manager dashboards showing team pipeline, activity, and performance metrics in real time."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Ready to Close More Deals?",
+   "text": "See how our CRM helps your team follow up faster and convert more leads.",
+   "actions": [
+    {
+     "label": "Book a CRM Demo",
+     "href": "/contact"
+    },
+    {
+     "label": "View Our Work",
+     "href": "/portfolio/project"
+    }
+   ]
+  },
+  "pricing": {
+   "pill": "Pricing",
+   "title": "Choose Your",
+   "highlight": "Plan",
+   "text": "Transparent pricing — no hidden charges. Cancel anytime.",
+   "plans": [
+    {
+     "name": "Starter",
+     "price": "₹999",
+     "unit": "/user/mo",
+     "note": "Up to 5 users",
+     "features": [
+      "Lead management",
+      "Pipeline tracking",
+      "Basic automation",
+      "Email support"
+     ],
+     "popular": false,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    },
+    {
+     "name": "Team",
+     "price": "₹1,799",
+     "unit": "/user/mo",
+     "note": "Up to 25 users",
+     "features": [
+      "Everything in Starter",
+      "Quotation builder",
+      "Follow-up sequences",
+      "WhatsApp integration",
+      "Manager analytics"
+     ],
+     "popular": true,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    },
+    {
+     "name": "Scale",
+     "price": "₹2,499",
+     "unit": "/user/mo",
+     "note": "Unlimited users",
+     "features": [
+      "Everything in Team",
+      "Custom fields & stages",
+      "API access",
+      "Advanced reports",
+      "Priority support"
+     ],
+     "popular": false,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    }
+   ]
+  }
+ },
+ "lms": {
+  "hero": {
+   "section": "Products",
+   "crumb": "LMS",
+   "pill": "Learning Management System",
+   "icon": null,
+   "title": "Teach Online, Track Progress,",
+   "highlight": "Scale Your Learning",
+   "text": "Live classes, recorded courses, assessments, certificates, and student analytics — everything your online education platform needs.",
+   "tag": "100+ Educators · 50,000+ Students Enrolled"
+  },
+  "stats": [
+   {
+    "value": "100+",
+    "label": "Educators on LearnAxis"
+   },
+   {
+    "value": "50k+",
+    "label": "Students Enrolled"
+   },
+   {
+    "value": "4.9★",
+    "label": "Educator Rating"
+   },
+   {
+    "value": "95%",
+    "label": "Course Completion Rate"
+   }
+  ],
+  "overview": {
+   "title": "Your Complete",
+   "highlight": "Online Learning Platform",
+   "paragraphs": [
+    "Whether you're a school running online classes, a coaching centre selling courses, or a company training employees — LearnAxis gives you a fully branded platform with live and recorded learning, assessments, and auto-certificates. No technical setup needed."
+   ],
+   "checks": [
+    "Live classes with Zoom/Google Meet integration",
+    "Course builder with videos, PDFs, and quizzes",
+    "Auto-generated branded certificates for completions",
+    "Sell courses online or enrol employees in bulk"
+   ],
+   "actions": [
+    {
+     "label": "Start a Free LMS Trial",
+     "href": "/contact"
+    },
+    {
+     "label": "View Projects",
+     "href": "/portfolio/project"
+    }
+   ],
+   "alt": "LMS",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M22 11.08V12a10 10 0 1 1-5.93-9.14"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "22 4 12 14.01 9 11.01"
+        }
+       ]
+      ]
+     },
+     "label": "95% Completion Rate"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+        }
+       ]
+      ]
+     },
+     "label": "4.9★ Rating"
+    }
+   ]
+  },
+  "offers": {
+   "pill": "Features",
+   "title": "Complete LMS",
+   "highlight": "Features",
+   "text": "Every tool your educators and learners need — live, recorded, assessed, and certified.",
+   "cards": [
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M4 19.5A2.5 2.5 0 0 1 6.5 17H20"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"
+        }
+       ]
+      ]
+     },
+     "title": "Course Builder",
+     "text": "Create structured courses with video lectures, PDFs, quizzes, and assignments — drag-and-drop interface."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "23 7 16 12 23 17 23 7"
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": "1",
+         "y": "5",
+         "width": "15",
+         "height": "14",
+         "rx": "2",
+         "ry": "2"
+        }
+       ]
+      ]
+     },
+     "title": "Live Classes",
+     "text": "Integrated scheduling with Zoom/Google Meet, attendance auto-tracking, and recording storage."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polyline",
+        {
+         "points": "9 11 12 14 22 4"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"
+        }
+       ]
+      ]
+     },
+     "title": "Assessments & Exams",
+     "text": "MCQ, descriptive, and coding tests with auto-grading, proctoring, and detailed performance analytics."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polyline",
+        {
+         "points": "23 6 13.5 15.5 8.5 10.5 1 18"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "17 6 23 6 23 12"
+        }
+       ]
+      ]
+     },
+     "title": "Student Progress Tracking",
+     "text": "Completion rates, quiz scores, time-on-content, and learning path progress for every student."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "8",
+         "r": "7"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "8.21 13.89 7 23 12 20 17 23 15.79 13.88"
+        }
+       ]
+      ]
+     },
+     "title": "Certificates",
+     "text": "Auto-generated branded completion certificates triggered on course completion or exam passing."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "2",
+         "y1": "12",
+         "x2": "22",
+         "y2": "12"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+        }
+       ]
+      ]
+     },
+     "title": "B2B & B2C Modes",
+     "text": "Sell courses individually (B2C) or provide corporate training with bulk enrolment (B2B) — both in one platform."
+    }
+   ]
+  },
+  "process": {
+   "pill": "How It Works",
+   "title": "LMS",
+   "highlight": "Launch Process",
+   "text": "Your first course can be live within 24 hours of signing up.",
+   "steps": [
+    [
+     "Org Setup",
+     "Configure institute profile, branding, and custom domain"
+    ],
+    [
+     "Course Upload",
+     "Upload or record your first course content"
+    ],
+    [
+     "Test Launch",
+     "Invite a test batch and run a live class"
+    ],
+    [
+     "Payments",
+     "Connect payment gateway for course fee collection"
+    ],
+    [
+     "Go Live",
+     "Open enrolments — students start learning"
+    ],
+    [
+     "Analytics",
+     "Monthly review of progress and engagement data"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Tech Stack",
+   "title": "Built With",
+   "highlight": "Modern Technology",
+   "groups": [
+    [
+     "Frontend",
+     [
+      "React",
+      "React Native"
+     ]
+    ],
+    [
+     "Backend",
+     [
+      "Node.js",
+      "PostgreSQL"
+     ]
+    ],
+    [
+     "Media",
+     [
+      "AWS S3",
+      "CloudFront",
+      "Zoom API"
+     ]
+    ],
+    [
+     "Payments",
+     [
+      "Razorpay",
+      "Stripe"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "Can we host live classes inside the platform?",
+     "Yes. Live classes via Zoom or Google Meet are scheduled inside the LMS — attendance is auto-recorded."
+    ],
+    [
+     "Can students access courses on mobile?",
+     "Yes. LearnAxis is fully mobile-responsive and has native Android and iOS apps for students."
+    ],
+    [
+     "Can we white-label the platform with our brand?",
+     "Yes. Custom domain, logo, colour scheme, and app branding are all included."
+    ],
+    [
+     "Does it support video DRM to prevent downloads?",
+     "Yes. Video content is DRM-protected — students can watch but cannot download or screen-record."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Launch Your Online Learning Platform Today",
+   "text": "Start free — no credit card required. Your first course live in 24 hours.",
+   "actions": [
+    {
+     "label": "Start Free Trial",
+     "href": "/contact"
+    },
+    {
+     "label": "View Our Work",
+     "href": "/portfolio/project"
+    }
+   ]
+  },
+  "pricing": {
+   "pill": "Pricing",
+   "title": "Choose Your",
+   "highlight": "Plan",
+   "text": "Transparent pricing — no hidden charges. Cancel anytime.",
+   "plans": [
+    {
+     "name": "Starter",
+     "price": "₹1,999",
+     "unit": "/month",
+     "note": "Up to 100 students",
+     "features": [
+      "Course management",
+      "Video hosting",
+      "Quiz builder",
+      "Basic reports"
+     ],
+     "popular": false,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    },
+    {
+     "name": "Pro",
+     "price": "₹4,999",
+     "unit": "/month",
+     "note": "Up to 1,000 students",
+     "features": [
+      "Everything in Starter",
+      "Live classes",
+      "Certificate generator",
+      "Payment gateway",
+      "Mobile app"
+     ],
+     "popular": true,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    },
+    {
+     "name": "Enterprise",
+     "price": "Custom",
+     "unit": "",
+     "note": "Unlimited students",
+     "features": [
+      "Everything in Pro",
+      "White-label",
+      "Custom domain",
+      "API access",
+      "Dedicated support"
+     ],
+     "popular": false,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    }
+   ]
+  }
+ },
+ "ecommerce": {
+  "hero": {
+   "section": "Products",
+   "crumb": "E-Commerce",
+   "pill": "E-Commerce Platform",
+   "icon": null,
+   "title": "Launch Your Store, Sell More,",
+   "highlight": "Grow Faster",
+   "text": "Storefront builder, inventory, orders, Razorpay payments, Shiprocket shipping, and marketing tools — launch your D2C store in 7 days.",
+   "tag": "100+ Stores · Zero Transaction Fee"
+  },
+  "stats": [
+   {
+    "value": "100+",
+    "label": "Stores on ShopAxis"
+   },
+   {
+    "value": "7 days",
+    "label": "Average Launch Time"
+   },
+   {
+    "value": "₹0",
+    "label": "Transaction Fee"
+   },
+   {
+    "value": "3.2%",
+    "label": "Avg. Conversion Rate"
+   }
+  ],
+  "overview": {
+   "title": "Your Own Store,",
+   "highlight": "Zero Commission",
+   "paragraphs": [
+    "Stop paying 25–30% commission to Flipkart and Amazon. ShopAxis gives you a fully branded storefront, your own checkout, and direct payments to your account — with professional tools for inventory, shipping, and customer marketing built in."
+   ],
+   "checks": [
+    "Beautiful mobile-first storefront in 7 days",
+    "Accept UPI, cards, EMI, and wallets via Razorpay",
+    "Shiprocket and Delhivery shipping integration",
+    "Abandoned cart recovery and WhatsApp notifications"
+   ],
+   "actions": [
+    {
+     "label": "Launch Your Store Free",
+     "href": "/contact"
+    },
+    {
+     "label": "View Projects",
+     "href": "/portfolio/project"
+    }
+   ],
+   "alt": "E-Commerce",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M22 11.08V12a10 10 0 1 1-5.93-9.14"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "22 4 12 14.01 9 11.01"
+        }
+       ]
+      ]
+     },
+     "label": "Zero Commission"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+        }
+       ]
+      ]
+     },
+     "label": "Live in 7 Days"
+    }
+   ]
+  },
+  "offers": {
+   "pill": "Features",
+   "title": "Everything Your Store",
+   "highlight": "Needs",
+   "text": "Storefront to shipping — every e-commerce operation in one platform.",
+   "cards": [
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "9",
+         "cy": "21",
+         "r": "1"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "20",
+         "cy": "21",
+         "r": "1"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+        }
+       ]
+      ]
+     },
+     "title": "Storefront Builder",
+     "text": "Mobile-optimised storefronts with customisable themes — no coding required to launch and manage."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "16.5",
+         "y1": "9.4",
+         "x2": "7.5",
+         "y2": "4.21"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "3.27 6.96 12 12.01 20.73 6.96"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "22.08",
+         "x2": "12",
+         "y2": "12"
+        }
+       ]
+      ]
+     },
+     "title": "Product & Inventory",
+     "text": "Unlimited products, variants, SKUs, stock levels, and automatic low-stock alerts for your team."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "1",
+         "y": "3",
+         "width": "15",
+         "height": "13"
+        }
+       ],
+       [
+        "polygon",
+        {
+         "points": "16 8 20 8 23 11 23 16 16 16 16 8"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "5.5",
+         "cy": "18.5",
+         "r": "2.5"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "18.5",
+         "cy": "18.5",
+         "r": "2.5"
+        }
+       ]
+      ]
+     },
+     "title": "Orders & Fulfilment",
+     "text": "Order management, packing slips, and one-click shipping label generation with courier partners."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "1",
+         "y": "4",
+         "width": "22",
+         "height": "16",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "1",
+         "y1": "10",
+         "x2": "23",
+         "y2": "10"
+        }
+       ]
+      ]
+     },
+     "title": "Payments",
+     "text": "All Indian payment methods — UPI, cards, EMI, wallets, and BNPL via Razorpay and Cashfree."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "1",
+         "y": "3",
+         "width": "15",
+         "height": "13"
+        }
+       ],
+       [
+        "polygon",
+        {
+         "points": "16 8 20 8 23 11 23 16 16 16 16 8"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "5.5",
+         "cy": "18.5",
+         "r": "2.5"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "18.5",
+         "cy": "18.5",
+         "r": "2.5"
+        }
+       ]
+      ]
+     },
+     "title": "Shipping Integrations",
+     "text": "Direct integrations with Shiprocket, Delhivery, BlueDart — real-time tracking for your buyers."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "7",
+         "y1": "7",
+         "x2": "7.01",
+         "y2": "7"
+        }
+       ]
+      ]
+     },
+     "title": "Marketing Tools",
+     "text": "Discount codes, abandoned cart recovery, email campaigns, and WhatsApp order notifications built in."
+    }
+   ]
+  },
+  "process": {
+   "pill": "How It Works",
+   "title": "Store",
+   "highlight": "Launch Process",
+   "text": "From setup to first sale — most stores go live within 7 days.",
+   "steps": [
+    [
+     "Store Setup",
+     "Configure store name, logo, custom domain, and theme"
+    ],
+    [
+     "Products",
+     "Upload product catalogue with images and pricing"
+    ],
+    [
+     "Payments",
+     "Connect Razorpay/Cashfree and test the checkout flow"
+    ],
+    [
+     "Shipping",
+     "Set up delivery zones, rates, and courier integrations"
+    ],
+    [
+     "Launch",
+     "Store goes live — start promoting and selling"
+    ],
+    [
+     "Optimise",
+     "Analytics review and conversion rate optimisation"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Tech Stack",
+   "title": "Built With",
+   "highlight": "Modern Technology",
+   "groups": [
+    [
+     "Frontend",
+     [
+      "Next.js",
+      "React"
+     ]
+    ],
+    [
+     "Backend",
+     [
+      "Node.js",
+      "PostgreSQL"
+     ]
+    ],
+    [
+     "Payments",
+     [
+      "Razorpay",
+      "Cashfree",
+      "UPI"
+     ]
+    ],
+    [
+     "Shipping",
+     [
+      "Shiprocket",
+      "Delhivery",
+      "BlueDart"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "Do I need technical skills to manage my store?",
+     "No. The store admin is designed for non-technical users — add products, process orders, and track inventory without any coding."
+    ],
+    [
+     "Can I use my own custom domain?",
+     "Yes. Connect your existing domain or buy a new one — fully custom domain with SSL included in all plans."
+    ],
+    [
+     "Which payment methods are supported?",
+     "UPI, credit/debit cards, net banking, wallets (Paytm, PhonePe), EMI, and BNPL via Razorpay and Cashfree."
+    ],
+    [
+     "How does the Shiprocket integration work?",
+     "Orders on your store auto-appear in Shiprocket. Book shipments, print labels, and track deliveries without leaving the dashboard."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Ready to Launch Your D2C Store?",
+   "text": "Start free — no credit card needed. Your store can be live today.",
+   "actions": [
+    {
+     "label": "Launch My Store",
+     "href": "/contact"
+    },
+    {
+     "label": "View Our Work",
+     "href": "/portfolio/project"
+    }
+   ]
+  },
+  "pricing": {
+   "pill": "Pricing",
+   "title": "Choose Your",
+   "highlight": "Plan",
+   "text": "Transparent pricing — no hidden charges. Cancel anytime.",
+   "plans": [
+    {
+     "name": "Starter",
+     "price": "₹2,999",
+     "unit": "/month",
+     "note": "Up to 100 products",
+     "features": [
+      "Product management",
+      "Payment gateway",
+      "Order management",
+      "Basic reports"
+     ],
+     "popular": false,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    },
+    {
+     "name": "Growth",
+     "price": "₹7,999",
+     "unit": "/month",
+     "note": "Up to 1,000 products",
+     "features": [
+      "Everything in Starter",
+      "Inventory management",
+      "Coupon & offers",
+      "Email marketing",
+      "Multi-user"
+     ],
+     "popular": true,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    },
+    {
+     "name": "Enterprise",
+     "price": "Custom",
+     "unit": "",
+     "note": "Unlimited products",
+     "features": [
+      "Everything in Growth",
+      "Multi-vendor",
+      "POS integration",
+      "Mobile app",
+      "Dedicated support"
+     ],
+     "popular": false,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    }
+   ]
+  }
+ },
+ "real-estate": {
+  "hero": {
+   "section": "Products",
+   "crumb": "Real Estate",
+   "pill": "Real Estate CRM Software",
+   "icon": null,
+   "title": "Close More Deals,",
+   "highlight": "Manage Every Property",
+   "text": "Lead CRM, property listings, site visit tracking, payment milestones, and post-sale management — built for developers and brokers.",
+   "tag": "₹500Cr+ Properties Managed on PropAxis"
+  },
+  "stats": [
+   {
+    "value": "₹500Cr+",
+    "label": "Properties Managed"
+   },
+   {
+    "value": "35%",
+    "label": "Faster Lead-to-Close"
+   },
+   {
+    "value": "Zero",
+    "label": "Missed Payment Reminders"
+   },
+   {
+    "value": "25+",
+    "label": "Developers & Brokers"
+   }
+  ],
+  "overview": {
+   "title": "From First Enquiry",
+   "highlight": "to Final Handover",
+   "paragraphs": [
+    "PropAxis gives your sales team a CRM that captures every lead, tracks every site visit, and never lets a hot prospect go cold. Your accounts team gets payment milestone tracking with auto-reminders. Management gets real-time sales dashboards."
+   ],
+   "checks": [
+    "Capture leads from website, portals, and ads",
+    "Site visit scheduling and outcome tracking",
+    "Auto payment milestone reminders to buyers",
+    "Digital booking forms and sale agreements"
+   ],
+   "actions": [
+    {
+     "label": "Book a PropAxis Demo",
+     "href": "/contact"
+    },
+    {
+     "label": "View Projects",
+     "href": "/portfolio/project"
+    }
+   ],
+   "alt": "Real Estate CRM",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M22 11.08V12a10 10 0 1 1-5.93-9.14"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "22 4 12 14.01 9 11.01"
+        }
+       ]
+      ]
+     },
+     "label": "35% Faster Close"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polyline",
+        {
+         "points": "23 6 13.5 15.5 8.5 10.5 1 18"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "17 6 23 6 23 12"
+        }
+       ]
+      ]
+     },
+     "label": "Zero Missed Reminders"
+    }
+   ]
+  },
+  "offers": {
+   "pill": "Features",
+   "title": "Everything Your Sales Team",
+   "highlight": "Needs",
+   "text": "Lead capture to possession — every stage of the real estate sales cycle managed.",
+   "cards": [
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "9",
+         "cy": "7",
+         "r": "4"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M23 21v-2a4 4 0 0 0-3-3.87"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M16 3.13a4 4 0 0 1 0 7.75"
+        }
+       ]
+      ]
+     },
+     "title": "Lead & Enquiry CRM",
+     "text": "Capture leads from website, portals, and ads — assign, track, and follow up from one sales pipeline."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "9 22 9 12 15 12 15 22"
+        }
+       ]
+      ]
+     },
+     "title": "Property Listings",
+     "text": "Manage full inventory with floor plans, photos, availability status, and pricing history."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "3",
+         "y": "4",
+         "width": "18",
+         "height": "18",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "2",
+         "x2": "16",
+         "y2": "6"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "8",
+         "y1": "2",
+         "x2": "8",
+         "y2": "6"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "3",
+         "y1": "10",
+         "x2": "21",
+         "y2": "10"
+        }
+       ]
+      ]
+     },
+     "title": "Site Visit Management",
+     "text": "Schedule visits, assign agents, capture outcome notes, and send automated follow-up reminders."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "14 2 14 8 20 8"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "13",
+         "x2": "8",
+         "y2": "13"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "17",
+         "x2": "8",
+         "y2": "17"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "10 9 9 9 8 9"
+        }
+       ]
+      ]
+     },
+     "title": "Booking & Agreements",
+     "text": "Digital booking forms, auto-generate sale agreements, and track document collection from buyers."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "1",
+         "x2": "12",
+         "y2": "23"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"
+        }
+       ]
+      ]
+     },
+     "title": "Payment Milestones",
+     "text": "Construction or date-linked payment schedules — auto-reminders sent to buyers on every due date."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "3"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
+        }
+       ]
+      ]
+     },
+     "title": "Post-Sale Management",
+     "text": "Track possession dates, handover checklists, maintenance requests, and society management."
+    }
+   ]
+  },
+  "process": {
+   "pill": "How It Works",
+   "title": "CRM",
+   "highlight": "Onboarding",
+   "text": "Most sales teams are fully live and tracking leads within 1 week.",
+   "steps": [
+    [
+     "Project Setup",
+     "Add your projects, towers, units, and pricing"
+    ],
+    [
+     "Lead Import",
+     "Import existing leads and integrate lead sources"
+    ],
+    [
+     "Team Setup",
+     "Configure sales team roles and lead assignment rules"
+    ],
+    [
+     "Training",
+     "Sales team training on CRM and pipeline management"
+    ],
+    [
+     "Go Live",
+     "Full CRM live — all leads flow into PropAxis"
+    ],
+    [
+     "Optimise",
+     "Monthly pipeline review and conversion coaching"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Tech Stack",
+   "title": "Built With",
+   "highlight": "Modern Technology",
+   "groups": [
+    [
+     "Frontend",
+     [
+      "React",
+      "Next.js"
+     ]
+    ],
+    [
+     "Backend",
+     [
+      "Node.js",
+      "PostgreSQL"
+     ]
+    ],
+    [
+     "Comms",
+     [
+      "Twilio",
+      "WhatsApp API",
+      "SendGrid"
+     ]
+    ],
+    [
+     "Portals",
+     [
+      "MagicBricks API",
+      "99acres API",
+      "Housing.com"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "Can we integrate portals like MagicBricks and 99acres?",
+     "Yes. Leads from MagicBricks, 99acres, Housing.com, and your website all flow automatically into PropAxis."
+    ],
+    [
+     "Does it work for brokers, not just developers?",
+     "Yes. Broker mode with client-wise commission tracking, multiple project listings, and a buyer portal."
+    ],
+    [
+     "Can buyers see their payment schedule online?",
+     "Yes. Buyers get a portal to view payment milestones, outstanding amounts, and download receipts."
+    ],
+    [
+     "Can we send bulk WhatsApp updates to leads?",
+     "Yes. Bulk WhatsApp campaigns for new launches, offers, and follow-ups with template management."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Ready to Close More Deals Faster?",
+   "text": "See how PropAxis helps your sales team never miss a follow-up again.",
+   "actions": [
+    {
+     "label": "Book PropAxis Demo",
+     "href": "/contact"
+    },
+    {
+     "label": "View Our Work",
+     "href": "/portfolio/project"
+    }
+   ]
+  },
+  "pricing": {
+   "pill": "Pricing",
+   "title": "Choose Your",
+   "highlight": "Plan",
+   "text": "Transparent pricing — no hidden charges. Cancel anytime.",
+   "plans": [
+    {
+     "name": "Broker",
+     "price": "₹1,999",
+     "unit": "/month",
+     "note": "1 user · 50 leads/mo",
+     "features": [
+      "CRM pipeline",
+      "Lead management",
+      "Site visit tracking",
+      "Basic reports"
+     ],
+     "popular": false,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    },
+    {
+     "name": "Builder",
+     "price": "₹7,999",
+     "unit": "/month",
+     "note": "10 users · unlimited leads",
+     "features": [
+      "Everything in Broker",
+      "Payment schedule",
+      "Document management",
+      "Commission tracking",
+      "Portal integrations"
+     ],
+     "popular": true,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    },
+    {
+     "name": "Enterprise",
+     "price": "Custom",
+     "unit": "",
+     "note": "Large builders & groups",
+     "features": [
+      "Everything in Builder",
+      "Multi-project",
+      "Custom reports",
+      "API access",
+      "Dedicated manager"
+     ],
+     "popular": false,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    }
+   ]
+  }
+ },
+ "hr-payroll": {
+  "hero": {
+   "section": "Products",
+   "crumb": "HR & Payroll",
+   "pill": "HR & Payroll Software",
+   "icon": null,
+   "title": "HR & Payroll Software",
+   "highlight": "Built for India",
+   "text": "Employee management, attendance, leave, payroll processing, and 100% statutory compliance — all in one platform.",
+   "tag": "200+ Companies · 50,000+ Employees Managed"
+  },
+  "stats": [
+   {
+    "value": "200+",
+    "label": "Companies Using It"
+   },
+   {
+    "value": "50k+",
+    "label": "Employees Managed"
+   },
+   {
+    "value": "100%",
+    "label": "Statutory Compliant"
+   },
+   {
+    "value": "4hr",
+    "label": "Monthly Payroll Time"
+   }
+  ],
+  "overview": {
+   "title": "From Hire to Retire,",
+   "highlight": "One Platform",
+   "paragraphs": [
+    "PeopleAxis handles the full employee lifecycle — onboarding, attendance, leaves, monthly payroll, PF/ESI/TDS compliance, and offboarding — so your HR team can focus on people, not paperwork. Built 100% for Indian labour laws."
+   ],
+   "checks": [
+    "One-click monthly payroll processing",
+    "Auto PF, ESI, PT, TDS calculations",
+    "Employee self-service mobile app",
+    "Form 16, payslips, and IT reports ready to download"
+   ],
+   "actions": [
+    {
+     "label": "Get a Free Payroll Demo",
+     "href": "/contact"
+    },
+    {
+     "label": "View Projects",
+     "href": "/portfolio/project"
+    }
+   ],
+   "alt": "HR & Payroll",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+        }
+       ]
+      ]
+     },
+     "label": "100% Compliant"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+        }
+       ]
+      ]
+     },
+     "label": "4hr Payroll Run"
+    }
+   ]
+  },
+  "offers": {
+   "pill": "Features",
+   "title": "Complete HR & Payroll",
+   "highlight": "Features",
+   "text": "Everything your HR team needs — attendance to compliance — in one place.",
+   "cards": [
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "9",
+         "cy": "7",
+         "r": "4"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M23 21v-2a4 4 0 0 0-3-3.87"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M16 3.13a4 4 0 0 1 0 7.75"
+        }
+       ]
+      ]
+     },
+     "title": "Employee Management",
+     "text": "Complete profiles, document storage, org chart, and onboarding/offboarding workflows in one place."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "12 6 12 12 16 14"
+        }
+       ]
+      ]
+     },
+     "title": "Attendance & Leave",
+     "text": "Biometric/app attendance, leave policies, approval workflows, and calendar view for team managers."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "1",
+         "x2": "12",
+         "y2": "23"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"
+        }
+       ]
+      ]
+     },
+     "title": "Payroll Processing",
+     "text": "One-click payroll with auto-calculation of basic, HRA, allowances, deductions, and net pay."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+        }
+       ]
+      ]
+     },
+     "title": "Statutory Compliance",
+     "text": "Auto PF, ESI, PT, TDS, and Form 16 — fully compliant with Indian labour laws and regulations."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "5",
+         "y": "2",
+         "width": "14",
+         "height": "20",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "18",
+         "x2": "12.01",
+         "y2": "18"
+        }
+       ]
+      ]
+     },
+     "title": "Employee Self-Service",
+     "text": "Mobile app for payslips, leave applications, IT declarations, and document downloads anytime."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "18",
+         "y1": "20",
+         "x2": "18",
+         "y2": "10"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "20",
+         "x2": "12",
+         "y2": "4"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "6",
+         "y1": "20",
+         "x2": "6",
+         "y2": "14"
+        }
+       ]
+      ]
+     },
+     "title": "People Analytics",
+     "text": "Headcount trends, attrition reports, cost-per-hire, and salary benchmarking dashboards for HR leaders."
+    }
+   ]
+  },
+  "process": {
+   "pill": "How It Works",
+   "title": "Payroll",
+   "highlight": "Onboarding",
+   "text": "Most companies run their first payroll on our platform within 2 weeks.",
+   "steps": [
+    [
+     "Company Setup",
+     "Configure org structure, pay structure, and leave policies"
+    ],
+    [
+     "Data Migration",
+     "Import employee data and historical payroll records"
+    ],
+    [
+     "Compliance",
+     "Set up PF, ESI details, and tax configurations"
+    ],
+    [
+     "Test Run",
+     "Run a parallel payroll cycle to validate accuracy"
+    ],
+    [
+     "Go Live",
+     "First official payroll run on the platform"
+    ],
+    [
+     "Support",
+     "Dedicated support for first 3 payroll cycles"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Tech Stack",
+   "title": "Built With",
+   "highlight": "Reliable Technology",
+   "groups": [
+    [
+     "Frontend",
+     [
+      "React",
+      "React Native"
+     ]
+    ],
+    [
+     "Backend",
+     [
+      "Node.js",
+      "PostgreSQL",
+      "Redis"
+     ]
+    ],
+    [
+     "Compliance",
+     [
+      "PF Portal API",
+      "ESIC API",
+      "TDS Filing"
+     ]
+    ],
+    [
+     "Infra",
+     [
+      "AWS",
+      "Razorpay"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "Does it handle PF/ESI filings?",
+     "Yes. PF and ESI challans are auto-generated each month. ECR files for the PF portal are ready to upload directly."
+    ],
+    [
+     "Can we integrate with biometric devices?",
+     "Yes. We integrate with all major biometric attendance devices via API or file import."
+    ],
+    [
+     "What about multi-state companies?",
+     "Fully supported — each state's PT slab, minimum wage rules, and local compliance are pre-configured."
+    ],
+    [
+     "Is there a mobile app for employees?",
+     "Yes. Employees view payslips, apply for leave, check attendance, and download Form 16 from the mobile app."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Simplify Your HR & Payroll Today",
+   "text": "See how PeopleAxis can cut your monthly payroll time to under 4 hours.",
+   "actions": [
+    {
+     "label": "Book a Payroll Demo",
+     "href": "/contact"
+    },
+    {
+     "label": "View Our Work",
+     "href": "/portfolio/project"
+    }
+   ]
+  },
+  "pricing": {
+   "pill": "Pricing",
+   "title": "Choose Your",
+   "highlight": "Plan",
+   "text": "Transparent pricing — no hidden charges. Cancel anytime.",
+   "plans": [
+    {
+     "name": "Basic",
+     "price": "₹49",
+     "unit": "/user/mo",
+     "note": "Teams up to 50",
+     "features": [
+      "Payroll processing",
+      "Leave management",
+      "Attendance tracking",
+      "Payslip generation"
+     ],
+     "popular": false,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    },
+    {
+     "name": "Pro",
+     "price": "₹89",
+     "unit": "/user/mo",
+     "note": "Teams up to 500",
+     "features": [
+      "Everything in Basic",
+      "PF/ESI/TDS auto filing",
+      "Self-service portal",
+      "Appraisal module",
+      "API access"
+     ],
+     "popular": true,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    },
+    {
+     "name": "Enterprise",
+     "price": "₹129",
+     "unit": "/user/mo",
+     "note": "500+ employees",
+     "features": [
+      "Everything in Pro",
+      "Custom workflows",
+      "Biometric integration",
+      "HRMS consultant",
+      "SLA guarantee"
+     ],
+     "popular": false,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    }
+   ]
+  }
+ },
+ "school-management": {
+  "hero": {
+   "section": "Products",
+   "crumb": "School ERP",
+   "pill": "School Management System",
+   "icon": null,
+   "title": "Complete School ERP",
+   "highlight": "For Modern Schools",
+   "text": "Admissions, attendance, fees, exams, parent communication, and staff management — fully paperless, fully automated.",
+   "tag": "30+ Schools · 15,000+ Students Managed"
+  },
+  "stats": [
+   {
+    "value": "30+",
+    "label": "Schools Onboarded"
+   },
+   {
+    "value": "15k+",
+    "label": "Students Managed"
+   },
+   {
+    "value": "80%",
+    "label": "Less Paperwork"
+   },
+   {
+    "value": "4.8★",
+    "label": "Parent App Rating"
+   }
+  ],
+  "overview": {
+   "title": "Run Your School",
+   "highlight": "Without the Paperwork",
+   "paragraphs": [
+    "From admission forms to result cards — our school ERP digitises every process. Reduce admin workload by 80%, give parents real-time visibility into their child's progress, and give leadership the data they need to make decisions."
+   ],
+   "checks": [
+    "Paperless admissions with online forms",
+    "Auto SMS/WhatsApp absent alerts to parents",
+    "One-click fee collection and instant receipts",
+    "Parent mobile app with live attendance and results"
+   ],
+   "actions": [
+    {
+     "label": "Schedule a School Demo",
+     "href": "/contact"
+    },
+    {
+     "label": "View Projects",
+     "href": "/portfolio/project"
+    }
+   ],
+   "alt": "School Management",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M22 11.08V12a10 10 0 1 1-5.93-9.14"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "22 4 12 14.01 9 11.01"
+        }
+       ]
+      ]
+     },
+     "label": "80% Less Paperwork"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+        }
+       ]
+      ]
+     },
+     "label": "4.8★ Parent App"
+    }
+   ]
+  },
+  "offers": {
+   "pill": "Features",
+   "title": "Everything Your School",
+   "highlight": "Needs",
+   "text": "From admissions to alumni — every school process handled in one platform.",
+   "cards": [
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "9",
+         "cy": "7",
+         "r": "4"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M23 21v-2a4 4 0 0 0-3-3.87"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M16 3.13a4 4 0 0 1 0 7.75"
+        }
+       ]
+      ]
+     },
+     "title": "Admissions Management",
+     "text": "Online admission forms, document collection, merit lists, and fee structure assignment — paperless from day one."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M4 19.5A2.5 2.5 0 0 1 6.5 17H20"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"
+        }
+       ]
+      ]
+     },
+     "title": "Attendance & Timetable",
+     "text": "Biometric or manual attendance, timetable builder, and automatic absent SMS/WhatsApp alerts to parents."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "1",
+         "x2": "12",
+         "y2": "23"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"
+        }
+       ]
+      ]
+     },
+     "title": "Fee Management",
+     "text": "Flexible fee structures, online payment, auto-receipts, defaulter reports, and concession management."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "14 2 14 8 20 8"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "13",
+         "x2": "8",
+         "y2": "13"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "17",
+         "x2": "8",
+         "y2": "17"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "10 9 9 9 8 9"
+        }
+       ]
+      ]
+     },
+     "title": "Exam & Results",
+     "text": "Mark entry, grade computation, report card generation, and parent-accessible result portal."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "5",
+         "y": "2",
+         "width": "14",
+         "height": "20",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "18",
+         "x2": "12.01",
+         "y2": "18"
+        }
+       ]
+      ]
+     },
+     "title": "Parent App",
+     "text": "Mobile app for parents to view attendance, fees, homework, notices, and communicate with teachers."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "7",
+         "width": "20",
+         "height": "14",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"
+        }
+       ]
+      ]
+     },
+     "title": "Staff & Payroll",
+     "text": "Staff profiles, leave management, salary processing, and statutory compliance reports."
+    }
+   ]
+  },
+  "process": {
+   "pill": "How It Works",
+   "title": "School",
+   "highlight": "Onboarding Process",
+   "text": "Most schools are fully live before the next academic term starts.",
+   "steps": [
+    [
+     "Setup",
+     "Configure school, classes, subjects, and academic year"
+    ],
+    [
+     "Data Import",
+     "Import student and staff data from existing records"
+    ],
+    [
+     "Fee Setup",
+     "Define fee structures and payment schedules"
+    ],
+    [
+     "Training",
+     "Admin and teacher training — half-day session"
+    ],
+    [
+     "Parent App",
+     "Parent app accounts activated and distributed"
+    ],
+    [
+     "Support",
+     "Dedicated support during first academic term"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Tech Stack",
+   "title": "Built With",
+   "highlight": "Reliable Technology",
+   "groups": [
+    [
+     "Frontend",
+     [
+      "React",
+      "React Native"
+     ]
+    ],
+    [
+     "Backend",
+     [
+      "Node.js",
+      "PostgreSQL"
+     ]
+    ],
+    [
+     "Comms",
+     [
+      "Twilio",
+      "Firebase",
+      "WhatsApp API"
+     ]
+    ],
+    [
+     "Payments",
+     [
+      "Razorpay",
+      "UPI",
+      "Net Banking"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "Can parents pay fees online?",
+     "Yes. Parents pay via UPI, cards, or net banking. Receipts are auto-generated and sent via email and SMS instantly."
+    ],
+    [
+     "Does it work for coaching institutes too?",
+     "Yes. Fully configurable for coaching centres with batch management, test series, and fee collection."
+    ],
+    [
+     "Is there a mobile app for teachers?",
+     "Yes. Teachers have a mobile app for attendance marking, homework assignment, and parent communication."
+    ],
+    [
+     "Can we customise the report card format?",
+     "Yes. Report card templates are fully customisable to match your school's existing format and grading system."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Want to See It in Action?",
+   "text": "Book a free demo tailored to your school size and requirements.",
+   "actions": [
+    {
+     "label": "Book a School Demo",
+     "href": "/contact"
+    },
+    {
+     "label": "View Our Work",
+     "href": "/portfolio/project"
+    }
+   ]
+  },
+  "pricing": {
+   "pill": "Pricing",
+   "title": "Choose Your",
+   "highlight": "Plan",
+   "text": "Transparent pricing — no hidden charges. Cancel anytime.",
+   "plans": [
+    {
+     "name": "Small",
+     "price": "₹1,999",
+     "unit": "/month",
+     "note": "Up to 300 students",
+     "features": [
+      "Admissions & fee module",
+      "Attendance tracking",
+      "Basic reports",
+      "WhatsApp updates"
+     ],
+     "popular": false,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    },
+    {
+     "name": "Standard",
+     "price": "₹4,499",
+     "unit": "/month",
+     "note": "Up to 1,000 students",
+     "features": [
+      "Everything in Small",
+      "Parent mobile app",
+      "Report card generator",
+      "Timetable module",
+      "Priority support"
+     ],
+     "popular": true,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    },
+    {
+     "name": "Premium",
+     "price": "₹8,999",
+     "unit": "/month",
+     "note": "Unlimited students",
+     "features": [
+      "Everything in Standard",
+      "Biometric integration",
+      "Custom branding",
+      "Multi-branch",
+      "Dedicated manager"
+     ],
+     "popular": false,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    }
+   ]
+  }
+ },
+ "tour-booking": {
+  "hero": {
+   "section": "Products",
+   "crumb": "Tour Booking Software",
+   "pill": "Travel & Tour Management System",
+   "icon": null,
+   "title": "Complete Tour Booking Software",
+   "highlight": "For Travel Agencies",
+   "text": "Manage packages, bookings, payments, itineraries, agents and customer communication — all from one powerful dashboard.",
+   "tag": "50+ Agencies · 25,000+ Bookings Managed"
+  },
+  "stats": [
+   {
+    "value": "50+",
+    "label": "Travel Agencies Onboarded"
+   },
+   {
+    "value": "25k+",
+    "label": "Bookings Managed"
+   },
+   {
+    "value": "70%",
+    "label": "Faster Booking Process"
+   },
+   {
+    "value": "4.9★",
+    "label": "Customer Satisfaction"
+   }
+  ],
+  "overview": {
+   "title": "Run Your Travel Business",
+   "highlight": "Without the Manual Hassle",
+   "paragraphs": [
+    "From inquiry to booking confirmation — our software automates every process. Reduce operational workload, increase booking conversions and provide customers real-time updates."
+   ],
+   "checks": [
+    "Online booking with instant confirmation",
+    "Automated invoice & payment tracking",
+    "Professional itinerary PDF generation",
+    "WhatsApp & email booking notifications"
+   ],
+   "actions": [
+    {
+     "label": "Book a Free Demo",
+     "href": "/contact"
+    },
+    {
+     "label": "View Projects",
+     "href": "/portfolio/project"
+    }
+   ],
+   "alt": "Tour Booking",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M22 11.08V12a10 10 0 1 1-5.93-9.14"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "22 4 12 14.01 9 11.01"
+        }
+       ]
+      ]
+     },
+     "label": "70% Faster Operations"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+        }
+       ]
+      ]
+     },
+     "label": "4.9★ Customer Rating"
+    }
+   ]
+  },
+  "offers": {
+   "pill": "Features",
+   "title": "Everything Your Travel Agency",
+   "highlight": "Needs",
+   "text": "From inquiry management to final ticket confirmation — all in one system.",
+   "cards": [
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "9",
+         "cy": "7",
+         "r": "4"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M23 21v-2a4 4 0 0 0-3-3.87"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M16 3.13a4 4 0 0 1 0 7.75"
+        }
+       ]
+      ]
+     },
+     "title": "Customer Management",
+     "text": "Store traveler profiles, passport details, preferences, and booking history securely in one system."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M4 19.5A2.5 2.5 0 0 1 6.5 17H20"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"
+        }
+       ]
+      ]
+     },
+     "title": "Tour Package Management",
+     "text": "Create domestic and international packages with itinerary, pricing, and seasonal offers."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "1",
+         "x2": "12",
+         "y2": "23"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"
+        }
+       ]
+      ]
+     },
+     "title": "Online Payments",
+     "text": "Accept UPI, cards, net banking and auto-generate invoices with real-time payment tracking."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "14 2 14 8 20 8"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "13",
+         "x2": "8",
+         "y2": "13"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "17",
+         "x2": "8",
+         "y2": "17"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "10 9 9 9 8 9"
+        }
+       ]
+      ]
+     },
+     "title": "Itinerary Builder",
+     "text": "Generate professional branded PDF itineraries including hotels, transport and activities."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "5",
+         "y": "2",
+         "width": "14",
+         "height": "20",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "18",
+         "x2": "12.01",
+         "y2": "18"
+        }
+       ]
+      ]
+     },
+     "title": "Customer Portal",
+     "text": "Customers can view bookings, download tickets, itineraries and receive updates."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "7",
+         "width": "20",
+         "height": "14",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"
+        }
+       ]
+      ]
+     },
+     "title": "Agent & Vendor Management",
+     "text": "Manage travel agents, hotel vendors, commissions and settlements easily."
+    }
+   ]
+  },
+  "process": {
+   "pill": "How It Works",
+   "title": "Simple",
+   "highlight": "Onboarding Process",
+   "text": "Most agencies go live within a few days.",
+   "steps": [
+    [
+     "Setup Agency",
+     "Configure agency profile, branding and payment settings."
+    ],
+    [
+     "Add Packages",
+     "Create tour packages with itinerary, pricing and inclusions."
+    ],
+    [
+     "Enable Payments",
+     "Integrate secure online payment gateways."
+    ],
+    [
+     "Train Staff",
+     "Quick onboarding session for booking and operations team."
+    ],
+    [
+     "Go Live",
+     "Start accepting online bookings instantly."
+    ],
+    [
+     "Ongoing Support",
+     "Dedicated technical and operational support provided."
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Tech Stack",
+   "title": "Built With",
+   "highlight": "Reliable Technology",
+   "groups": [
+    [
+     "Frontend",
+     [
+      "React",
+      "Next.js"
+     ]
+    ],
+    [
+     "Backend",
+     [
+      "Node.js",
+      "MongoDB"
+     ]
+    ],
+    [
+     "Comms",
+     [
+      "Twilio",
+      "WhatsApp API",
+      "Email Automation"
+     ]
+    ],
+    [
+     "Payments",
+     [
+      "Razorpay",
+      "Stripe",
+      "UPI Integration"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "Can customers book tours online?",
+     "Yes. Customers can browse packages, select travel dates and complete secure payment with instant confirmation."
+    ],
+    [
+     "Does it support international packages?",
+     "Yes. You can create multi-country itineraries with flexible pricing and inclusions."
+    ],
+    [
+     "Can we generate branded itineraries?",
+     "Yes. The system generates professional PDF itineraries with your company logo and branding."
+    ],
+    [
+     "Is agent commission tracking available?",
+     "Yes. You can track agent commissions, vendor payments and profit margins in real time."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Ready to Grow Your Travel Business?",
+   "text": "Book a free demo and see how our tour booking software can automate your agency.",
+   "actions": [
+    {
+     "label": "Book a Free Demo",
+     "href": "/contact"
+    },
+    {
+     "label": "View Our Work",
+     "href": "/portfolio/project"
+    }
+   ]
+  },
+  "pricing": {
+   "pill": "Pricing",
+   "title": "Choose Your",
+   "highlight": "Plan",
+   "text": "Transparent pricing — no hidden charges. Cancel anytime.",
+   "plans": [
+    {
+     "name": "Starter",
+     "price": "₹2,999",
+     "unit": "/month",
+     "note": "1 branch · 3 users",
+     "features": [
+      "Package management",
+      "Booking & invoicing",
+      "Basic reports",
+      "Email support"
+     ],
+     "popular": false,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    },
+    {
+     "name": "Growth",
+     "price": "₹6,499",
+     "unit": "/month",
+     "note": "3 branches · 10 users",
+     "features": [
+      "Everything in Starter",
+      "GST filing module",
+      "WhatsApp integration",
+      "Agent portal",
+      "Priority support"
+     ],
+     "popular": true,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    },
+    {
+     "name": "Enterprise",
+     "price": "Custom",
+     "unit": "",
+     "note": "Unlimited branches",
+     "features": [
+      "Everything in Growth",
+      "Custom integrations",
+      "Dedicated manager",
+      "SLA guarantee",
+      "On-premise option"
+     ],
+     "popular": false,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    }
+   ]
+  }
+ },
+ "ai-solutions": {
+  "hero": {
+   "section": "Products",
+   "crumb": "AI Solutions",
+   "pill": "Artificial Intelligence",
+   "icon": null,
+   "title": "Automate Smarter,",
+   "highlight": "Decide Faster with AI",
+   "text": "Practical AI automation for your business — chatbots, document intelligence, predictive analytics, and workflow automation. No data science team needed.",
+   "tag": "AI-First Products for Indian Businesses"
+  },
+  "stats": [
+   {
+    "value": "70%",
+    "label": "Reduction in Manual Work"
+   },
+   {
+    "value": "10x",
+    "label": "Faster Document Processing"
+   },
+   {
+    "value": "24/7",
+    "label": "AI Chatbot Availability"
+   },
+   {
+    "value": "30+",
+    "label": "Automations Built"
+   }
+  ],
+  "overview": {
+   "title": "AI That Works",
+   "highlight": "For Your Business",
+   "paragraphs": [
+    "Most businesses don't need research-level AI — they need practical automation that saves hours every day. We build AI solutions that integrate into your existing workflows, train on your data, and deliver measurable ROI from day one."
+   ],
+   "checks": [
+    "Custom chatbots trained on your own business data",
+    "Auto-extract data from invoices and documents",
+    "Predictive analytics without a data science team",
+    "Integrates with your existing tools via API"
+   ],
+   "actions": [
+    {
+     "label": "See a Live AI Demo",
+     "href": "/contact"
+    },
+    {
+     "label": "View Projects",
+     "href": "/portfolio/project"
+    }
+   ],
+   "alt": "AI Solutions",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+        }
+       ]
+      ]
+     },
+     "label": "70% Less Manual Work"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M22 11.08V12a10 10 0 1 1-5.93-9.14"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "22 4 12 14.01 9 11.01"
+        }
+       ]
+      ]
+     },
+     "label": "24/7 Available"
+    }
+   ]
+  },
+  "offers": {
+   "pill": "Features",
+   "title": "AI Automation",
+   "highlight": "Capabilities",
+   "text": "From chatbots to predictive analytics — practical AI tools built for real business problems.",
+   "cards": [
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+        }
+       ]
+      ]
+     },
+     "title": "AI Chatbot Builder",
+     "text": "Train custom chatbots on your business data — for customer support, lead qualification, or internal helpdesk."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "14 2 14 8 20 8"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "13",
+         "x2": "8",
+         "y2": "13"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "17",
+         "x2": "8",
+         "y2": "17"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "10 9 9 9 8 9"
+        }
+       ]
+      ]
+     },
+     "title": "Document Intelligence",
+     "text": "Auto-extract structured data from invoices, forms, contracts, and PDFs using computer vision and NLP."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "18",
+         "y1": "20",
+         "x2": "18",
+         "y2": "10"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "20",
+         "x2": "12",
+         "y2": "4"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "6",
+         "y1": "20",
+         "x2": "6",
+         "y2": "14"
+        }
+       ]
+      ]
+     },
+     "title": "Predictive Analytics",
+     "text": "Forecast sales, inventory demand, and customer churn using your historical data — no ML expertise needed."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+        }
+       ]
+      ]
+     },
+     "title": "Workflow Automation",
+     "text": "Connect your tools and automate repetitive tasks — email responses, data entry, approvals, and reports."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polyline",
+        {
+         "points": "16 18 22 12 16 6"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "8 6 2 12 8 18"
+        }
+       ]
+      ]
+     },
+     "title": "AI Content Generation",
+     "text": "Generate product descriptions, email drafts, and reports aligned to your brand voice automatically."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "4",
+         "y": "4",
+         "width": "16",
+         "height": "16",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": "9",
+         "y": "9",
+         "width": "6",
+         "height": "6"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "9",
+         "y1": "1",
+         "x2": "9",
+         "y2": "4"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "15",
+         "y1": "1",
+         "x2": "15",
+         "y2": "4"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "9",
+         "y1": "20",
+         "x2": "9",
+         "y2": "23"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "15",
+         "y1": "20",
+         "x2": "15",
+         "y2": "23"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "20",
+         "y1": "9",
+         "x2": "23",
+         "y2": "9"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "20",
+         "y1": "14",
+         "x2": "23",
+         "y2": "14"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "1",
+         "y1": "9",
+         "x2": "4",
+         "y2": "9"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "1",
+         "y1": "14",
+         "x2": "4",
+         "y2": "14"
+        }
+       ]
+      ]
+     },
+     "title": "Custom AI Integrations",
+     "text": "Embed OpenAI, Gemini, or custom models into your existing software via clean API integrations."
+    }
+   ]
+  },
+  "process": {
+   "pill": "How It Works",
+   "title": "AI Implementation",
+   "highlight": "Process",
+   "text": "From discovery to deployed automation — a clear 6-step process.",
+   "steps": [
+    [
+     "Discovery",
+     "Identify repetitive tasks and automation opportunities"
+    ],
+    [
+     "Data Audit",
+     "Review existing data quality and integration points"
+    ],
+    [
+     "Pilot Build",
+     "Build a focused pilot automation in 2 weeks"
+    ],
+    [
+     "Testing",
+     "Validate accuracy, edge cases, and user acceptance"
+    ],
+    [
+     "Rollout",
+     "Deploy to production with full team training"
+    ],
+    [
+     "Iteration",
+     "Monitor, refine, and expand automation coverage"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Tech Stack",
+   "title": "Built With",
+   "highlight": "Modern AI Tech",
+   "groups": [
+    [
+     "AI Models",
+     [
+      "OpenAI GPT-4",
+      "Gemini",
+      "LangChain"
+     ]
+    ],
+    [
+     "Backend",
+     [
+      "Python",
+      "FastAPI",
+      "Node.js"
+     ]
+    ],
+    [
+     "Frontend",
+     [
+      "React",
+      "Next.js"
+     ]
+    ],
+    [
+     "Infra",
+     [
+      "AWS",
+      "PostgreSQL",
+      "Redis"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "Do I need technical staff to use AI automation?",
+     "No. We build and maintain the AI systems. Your team uses simple interfaces — no coding or ML knowledge needed."
+    ],
+    [
+     "How accurate is document data extraction?",
+     "Typically 95–98% accuracy for structured documents like invoices. We include a human review layer for critical fields."
+    ],
+    [
+     "Can the chatbot handle Hindi and regional languages?",
+     "Yes. We support Hindi, Tamil, Telugu, and other Indian languages depending on the use case and training data."
+    ],
+    [
+     "What data do you need to train the chatbot?",
+     "Your FAQs, product catalogues, support tickets, and knowledge base documents are sufficient to start."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Ready to Automate Your Business with AI?",
+   "text": "See a live AI demo built for a business like yours — 30 minutes, no commitment.",
+   "actions": [
+    {
+     "label": "Book an AI Demo",
+     "href": "/contact"
+    },
+    {
+     "label": "View Our Work",
+     "href": "/portfolio/project"
+    }
+   ]
+  },
+  "pricing": {
+   "pill": "Pricing",
+   "title": "Choose Your",
+   "highlight": "Plan",
+   "text": "Transparent pricing — no hidden charges. Cancel anytime.",
+   "plans": [
+    {
+     "name": "Starter",
+     "price": "₹4,999",
+     "unit": "/month",
+     "note": "5 automations",
+     "features": [
+      "5 active workflows",
+      "Document parser (100/mo)",
+      "Basic chatbot",
+      "Email support"
+     ],
+     "popular": false,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    },
+    {
+     "name": "Scale",
+     "price": "₹14,999",
+     "unit": "/month",
+     "note": "Unlimited automations",
+     "features": [
+      "Unlimited workflows",
+      "Document parser (unlimited)",
+      "Custom AI chatbot",
+      "50+ integrations",
+      "Onboarding support"
+     ],
+     "popular": true,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    },
+    {
+     "name": "Enterprise",
+     "price": "Custom",
+     "unit": "",
+     "note": "Custom AI models",
+     "features": [
+      "Custom-trained models",
+      "On-premise option",
+      "Full API access",
+      "Enterprise SLA",
+      "24×7 support"
+     ],
+     "popular": false,
+     "action": {
+      "label": "Get Started",
+      "href": "/contact"
+     }
+    }
+   ]
+  }
+ },
+ "ngo-management": {
+  "hero": {
+   "section": "Products",
+   "crumb": "NGO Management",
+   "pill": "NGO Management Software",
+   "icon": null,
+   "title": "Complete NGO Platform for",
+   "highlight": "Donors, Projects & Compliance",
+   "text": "Donor CRM, 80G receipt automation, project tracking, volunteer management, and FCRA-ready fund accounting — purpose-built for Indian non-profits.",
+   "tag": "FCRA Compliant · 80G Automation · Donor Portal Included"
+  },
+  "stats": [
+   {
+    "value": "30+",
+    "label": "NGOs Onboarded"
+   },
+   {
+    "value": "₹8Cr+",
+    "label": "Donations Tracked"
+   },
+   {
+    "value": "80G",
+    "label": "Auto Receipts"
+   },
+   {
+    "value": "FCRA",
+    "label": "Compliant"
+   }
+  ],
+  "overview": {
+   "title": "Focus on Your Mission,",
+   "highlight": "Not on Spreadsheets",
+   "paragraphs": [
+    "Most NGOs waste 30–40% of staff time on manual donor acknowledgements, FCRA reports, and impact documentation. NGOAxis automates all of it — so your team spends that time on programmes, not paperwork."
+   ],
+   "checks": [
+    "Auto 80G receipt on every donation — online and offline",
+    "Separate FCRA domestic & foreign fund ledgers with one-click reports",
+    "Project milestone tracking with real-time budget vs actual dashboards",
+    "Branded donor portal with UPI / card / net-banking support",
+    "Volunteer hour tracking with auto-certificate generation"
+   ],
+   "actions": [
+    {
+     "label": "Book a Free Demo",
+     "href": "/contact"
+    },
+    {
+     "label": "View Case Studies",
+     "href": "/projects"
+    }
+   ],
+   "alt": "NGO Software",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+        }
+       ]
+      ]
+     },
+     "label": "FCRA Ready"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+        }
+       ]
+      ]
+     },
+     "label": "80G Instant"
+    }
+   ],
+   "mock": {
+    "title": "NGOAxis Dashboard",
+    "kpis": [
+     [
+      "₹2.4L",
+      "This Month"
+     ],
+     [
+      "142",
+      "Active Donors"
+     ],
+     [
+      "8",
+      "Projects Live"
+     ],
+     [
+      "97%",
+      "FCRA Filed"
+     ]
+    ],
+    "bars": [
+     [
+      "Education Fund",
+      78
+     ],
+     [
+      "Health Programme",
+      55
+     ],
+     [
+      "Relief Fund (FCRA)",
+      91
+     ]
+    ]
+   }
+  },
+  "highlights": {
+   "pill": "Compliance",
+   "title": "Built for",
+   "highlight": "Indian Regulatory Standards",
+   "text": "Every feature is designed around the compliance requirements Indian NGOs actually face.",
+   "cards": [
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+        }
+       ]
+      ]
+     },
+     "title": "FCRA Compliant",
+     "text": "Foreign & domestic fund separation"
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "8",
+         "r": "7"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "8.21 13.89 7 23 12 20 17 23 15.79 13.88"
+        }
+       ]
+      ]
+     },
+     "title": "80G Certified",
+     "text": "Auto receipt generation & archival"
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "3",
+         "y": "11",
+         "width": "18",
+         "height": "11",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M7 11V7a5 5 0 0 1 10 0v4"
+        }
+       ]
+      ]
+     },
+     "title": "Data Security",
+     "text": "AES-256 encryption at rest & transit"
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "14 2 14 8 20 8"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "13",
+         "x2": "8",
+         "y2": "13"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "17",
+         "x2": "8",
+         "y2": "17"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "10 9 9 9 8 9"
+        }
+       ]
+      ]
+     },
+     "title": "Audit Ready",
+     "text": "Tamper-proof logs for board review"
+    }
+   ]
+  },
+  "offers": {
+   "pill": "Features",
+   "title": "Everything Your NGO",
+   "highlight": "Needs in One Place",
+   "text": "From the first donor acknowledgement to the final FCRA filing — all in one platform.",
+   "cards": [
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "1",
+         "x2": "12",
+         "y2": "23"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"
+        }
+       ]
+      ]
+     },
+     "title": "Donor Management & CRM",
+     "text": "Complete donor profiles, full donation history, giving trends, auto-segmentation, and personalised communication pipelines."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "14 2 14 8 20 8"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "13",
+         "x2": "8",
+         "y2": "13"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "17",
+         "x2": "8",
+         "y2": "17"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "10 9 9 9 8 9"
+        }
+       ]
+      ]
+     },
+     "title": "80G Receipt Automation",
+     "text": "Every donation instantly triggers a branded 80G receipt via email — with PDF archive and bulk download for audits."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "6"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "2"
+        }
+       ]
+      ]
+     },
+     "title": "Project & Milestone Tracking",
+     "text": "Break projects into milestones, assign field teams, track budgets vs actuals, and view real-time completion dashboards."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "9",
+         "cy": "7",
+         "r": "4"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M23 21v-2a4 4 0 0 0-3-3.87"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M16 3.13a4 4 0 0 1 0 7.75"
+        }
+       ]
+      ]
+     },
+     "title": "Volunteer Management",
+     "text": "Register volunteers, manage event assignments, track hours logged, auto-issue certificates, and send appreciation emails."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "2",
+         "y1": "12",
+         "x2": "22",
+         "y2": "12"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+        }
+       ]
+      ]
+     },
+     "title": "Grant & Fund Management",
+     "text": "Track grant applications, approval status, donor-restricted fund utilisation, and generate compliance utilisation reports."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+        }
+       ]
+      ]
+     },
+     "title": "FCRA Compliance",
+     "text": "Separate domestic and foreign fund ledgers with audit-ready FCRA-3B and FCRA-6 reports ready for Ministry of Home Affairs."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "18",
+         "y1": "20",
+         "x2": "18",
+         "y2": "10"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "20",
+         "x2": "12",
+         "y2": "4"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "6",
+         "y1": "20",
+         "x2": "6",
+         "y2": "14"
+        }
+       ]
+      ]
+     },
+     "title": "Impact Reporting",
+     "text": "Auto-generate beneficiary reports, programme summaries, and annual impact reports formatted for donors and regulators."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M13.73 21a2 2 0 0 1-3.46 0"
+        }
+       ]
+      ]
+     },
+     "title": "Donation Portal & Alerts",
+     "text": "Branded online donation page with UPI / card / net-banking, real-time payment alerts, and instant receipt delivery."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": "8",
+         "y": "2",
+         "width": "8",
+         "height": "4",
+         "rx": "1",
+         "ry": "1"
+        }
+       ]
+      ]
+     },
+     "title": "Expense & Audit Trail",
+     "text": "Log all project expenses with bill uploads, approvals workflow, and a tamper-proof audit trail for board review."
+    }
+   ]
+  },
+  "process": {
+   "pill": "Onboarding",
+   "title": "Live in",
+   "highlight": "2 Weeks",
+   "text": "Simple, structured onboarding — we handle data migration and training so your team hits the ground running.",
+   "steps": [
+    [
+     "Org Setup",
+     "Configure NGO profile, fund heads, programmes & tax details"
+    ],
+    [
+     "Donor Import",
+     "Migrate existing donor database and full donation history"
+    ],
+    [
+     "Project Config",
+     "Set up active projects, milestones, budgets & teams"
+    ],
+    [
+     "80G Templates",
+     "Configure receipt templates, e-sign & automation rules"
+    ],
+    [
+     "Team Training",
+     "Live training session with workflow documentation handover"
+    ],
+    [
+     "Go Live",
+     "Full platform live with dedicated compliance support"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Tech Stack",
+   "title": "Built on",
+   "highlight": "Proven Technology",
+   "groups": [
+    [
+     "Frontend",
+     [
+      "React",
+      "Next.js",
+      "PWA"
+     ]
+    ],
+    [
+     "Backend",
+     [
+      "Django",
+      "PostgreSQL",
+      "Redis"
+     ]
+    ],
+    [
+     "Payments",
+     [
+      "Razorpay",
+      "UPI",
+      "NEFT",
+      "RTGS"
+     ]
+    ],
+    [
+     "Infra",
+     [
+      "AWS S3",
+      "SendGrid",
+      "Cloudflare"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "Does it generate 80G receipts automatically?",
+     "Yes. Every donation — online or cash — triggers an auto-generated, digitally signed 80G receipt sent to the donor instantly via email, with a PDF stored in your archive."
+    ],
+    [
+     "Is it fully FCRA compliant?",
+     "Yes. Completely separate ledgers for domestic and foreign contributions, with FCRA-3B and FCRA-6 utilisation reports pre-formatted and ready for Ministry of Home Affairs filing."
+    ],
+    [
+     "Can donors donate online through the system?",
+     "Yes. A white-label donor portal allows online donations via UPI, debit/credit card, and net banking — with instant 80G receipt and payment confirmation."
+    ],
+    [
+     "How long does setup take?",
+     "Most NGOs are fully live within 10–14 days. We handle data migration, template setup, and conduct a live training session with your team before go-live."
+    ],
+    [
+     "Can we track in-kind donations?",
+     "Yes. In-kind donation tracking with estimated valuation, item classification, and inclusion in annual impact reports and donor acknowledgements is fully supported."
+    ],
+    [
+     "Is there a mobile app for field teams?",
+     "Yes. A PWA-based mobile app lets field teams log beneficiaries, upload expense bills, update project milestones, and record attendance — all offline-capable."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Let's Help Your NGO Do More with Less",
+   "text": "Book a free demo and see how NGOAxis saves your team 10+ hours every week on reporting and compliance.",
+   "actions": [
+    {
+     "label": "Book Free NGO Demo",
+     "href": "/contact"
+    },
+    {
+     "label": "View Our Work",
+     "href": "/projects"
+    }
+   ],
+   "pill": "Get Started"
+  }
+ },
+ "offline": {
+  "hero": {
+   "section": "Products",
+   "crumb": "Online & Offline Software",
+   "pill": "Online & Offline Software",
+   "icon": null,
+   "title": "Software That Works",
+   "highlight": "With or Without Internet",
+   "text": "Full-featured offline mode with intelligent auto-sync — your business never stops, even when the internet does. Built for India's connectivity realities.",
+   "tag": "Offline-First · Auto-Sync · Cross-Platform · Conflict-Free Merge"
+  },
+  "stats": [
+   {
+    "value": "100%",
+    "label": "Offline Capable"
+   },
+   {
+    "value": "< 2s",
+    "label": "Auto-Sync Speed"
+   },
+   {
+    "value": "0 Loss",
+    "label": "Data on Disconnect"
+   },
+   {
+    "value": "Multi",
+    "label": "Device Support"
+   }
+  ],
+  "overview": {
+   "title": "Your Business Doesn't Stop",
+   "highlight": "When the Internet Does",
+   "paragraphs": [
+    "Most cloud software becomes completely unusable during outages. Our offline-first architecture stores everything locally and syncs intelligently — so retailers, field teams, factories, and NGOs can keep working without a single hiccup."
+   ],
+   "checks": [
+    "Every feature works 100% offline — billing, orders, inventory, reports",
+    "Auto-sync in the background the moment connectivity returns",
+    "Conflict-free merge when multiple devices sync simultaneously",
+    "Cross-platform — Windows, Android, iOS, and Web",
+    "Local LAN server mode for multi-terminal stores and factories"
+   ],
+   "actions": [
+    {
+     "label": "Book a Demo",
+     "href": "/contact"
+    },
+    {
+     "label": "Get Free Trial",
+     "href": "/contact"
+    }
+   ],
+   "alt": "Offline Software",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "1",
+         "y1": "1",
+         "x2": "23",
+         "y2": "23"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M16.72 11.06A10.94 10.94 0 0 1 19 12.55"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M5 12.55a10.94 10.94 0 0 1 5.17-2.39"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M10.71 5.05A16 16 0 0 1 22.58 9"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M1.42 9a15.91 15.91 0 0 1 4.7-2.88"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M8.53 16.11a6 6 0 0 1 6.95 0"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "20",
+         "x2": "12.01",
+         "y2": "20"
+        }
+       ]
+      ]
+     },
+     "label": "Works Offline"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polyline",
+        {
+         "points": "23 4 23 10 17 10"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "1 20 1 14 7 14"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"
+        }
+       ]
+      ]
+     },
+     "label": "Auto-Sync"
+    }
+   ],
+   "mock": {
+    "title": "Sync Status — Live",
+    "kpis": [
+     [
+      "₹4.2L",
+      "Today's Sales"
+     ],
+     [
+      "847",
+      "Transactions"
+     ],
+     [
+      "3",
+      "Devices Active"
+     ],
+     [
+      "0",
+      "Data Conflicts"
+     ]
+    ],
+    "devices": [
+     [
+      "Counter 1",
+      "Online",
+      "online"
+     ],
+     [
+      "Mobile App",
+      "Offline — 28 pending",
+      "offline"
+     ],
+     [
+      "Counter 2",
+      "Syncing…",
+      "syncing"
+     ]
+    ]
+   }
+  },
+  "scenarios": {
+   "pill": "Who Uses It",
+   "title": "Built for",
+   "highlight": "These Real Scenarios",
+   "text": "Any business where connectivity is unreliable — our software keeps them running.",
+   "cards": [
+    {
+     "tags": [
+      "Billing",
+      "Inventory",
+      "GST"
+     ],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "3",
+         "width": "20",
+         "height": "14",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "8",
+         "y1": "21",
+         "x2": "16",
+         "y2": "21"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "17",
+         "x2": "12",
+         "y2": "21"
+        }
+       ]
+      ]
+     },
+     "title": "Retail & POS",
+     "text": "Billing continues during internet outage — transactions sync the moment connection returns. No queue. No lost sales."
+    },
+    {
+     "tags": [
+      "Orders",
+      "CRM",
+      "Quotes"
+     ],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "2",
+         "y1": "12",
+         "x2": "22",
+         "y2": "12"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+        }
+       ]
+      ]
+     },
+     "title": "Field Sales Teams",
+     "text": "Sales reps take orders, generate quotes, and capture customer data in areas with zero connectivity — syncs on return."
+    },
+    {
+     "tags": [
+      "Production",
+      "Stock",
+      "QC"
+     ],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "2",
+         "width": "20",
+         "height": "8",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "14",
+         "width": "20",
+         "height": "8",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "6",
+         "y1": "6",
+         "x2": "6.01",
+         "y2": "6"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "6",
+         "y1": "18",
+         "x2": "6.01",
+         "y2": "18"
+        }
+       ]
+      ]
+     },
+     "title": "Factories & Warehouses",
+     "text": "Production tracking, stock movements, and quality checks continue in areas with poor connectivity or internal networks."
+    },
+    {
+     "tags": [
+      "Field Data",
+      "Expenses",
+      "Reports"
+     ],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "5",
+         "y": "2",
+         "width": "14",
+         "height": "20",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "18",
+         "x2": "12.01",
+         "y2": "18"
+        }
+       ]
+      ]
+     },
+     "title": "NGO Field Teams",
+     "text": "Field workers log beneficiaries, upload evidence, and record expenses in remote locations — syncs when back in range."
+    }
+   ]
+  },
+  "offers": {
+   "pill": "Features",
+   "title": "Everything You Need",
+   "highlight": "Online & Offline",
+   "text": "Not a stripped-down offline mode — the full product, working completely offline.",
+   "cards": [
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "1",
+         "y1": "1",
+         "x2": "23",
+         "y2": "23"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M16.72 11.06A10.94 10.94 0 0 1 19 12.55"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M5 12.55a10.94 10.94 0 0 1 5.17-2.39"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M10.71 5.05A16 16 0 0 1 22.58 9"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M1.42 9a15.91 15.91 0 0 1 4.7-2.88"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M8.53 16.11a6 6 0 0 1 6.95 0"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "20",
+         "x2": "12.01",
+         "y2": "20"
+        }
+       ]
+      ]
+     },
+     "title": "Full Offline Mode",
+     "text": "Every feature works without internet — create invoices, take orders, manage inventory, and record transactions completely offline."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polyline",
+        {
+         "points": "23 4 23 10 17 10"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "1 20 1 14 7 14"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"
+        }
+       ]
+      ]
+     },
+     "title": "Intelligent Auto-Sync",
+     "text": "The moment connectivity returns, changes sync automatically in the background — no manual action, no duplicate entries."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "ellipse",
+        {
+         "cx": "12",
+         "cy": "5",
+         "rx": "9",
+         "ry": "3"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"
+        }
+       ]
+      ]
+     },
+     "title": "Conflict-Free Merge",
+     "text": "Our sync engine detects and resolves conflicting changes from multiple devices using timestamp-based merge rules."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "5",
+         "y": "2",
+         "width": "14",
+         "height": "20",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "18",
+         "x2": "12.01",
+         "y2": "18"
+        }
+       ]
+      ]
+     },
+     "title": "Cross-Platform",
+     "text": "Native apps for Windows, Android, iOS, and a web version — all connected to the same central cloud database."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"
+        }
+       ]
+      ]
+     },
+     "title": "Cloud Backup",
+     "text": "All local data is encrypted and backed up to the cloud every hour — even when working offline, recovery is always available."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+        }
+       ]
+      ]
+     },
+     "title": "Role-Based Permissions",
+     "text": "Define what each role can access online and offline — cashiers, managers, and admins each see their exact scope."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "2",
+         "width": "20",
+         "height": "8",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "14",
+         "width": "20",
+         "height": "8",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "6",
+         "y1": "6",
+         "x2": "6.01",
+         "y2": "6"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "6",
+         "y1": "18",
+         "x2": "6.01",
+         "y2": "18"
+        }
+       ]
+      ]
+     },
+     "title": "Local Server Mode",
+     "text": "Deploy a local LAN server for multi-terminal stores or factories — all devices sync on your internal network without internet."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "4",
+         "y": "4",
+         "width": "16",
+         "height": "16",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": "9",
+         "y": "9",
+         "width": "6",
+         "height": "6"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "9",
+         "y1": "1",
+         "x2": "9",
+         "y2": "4"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "15",
+         "y1": "1",
+         "x2": "15",
+         "y2": "4"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "9",
+         "y1": "20",
+         "x2": "9",
+         "y2": "23"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "15",
+         "y1": "20",
+         "x2": "15",
+         "y2": "23"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "20",
+         "y1": "9",
+         "x2": "23",
+         "y2": "9"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "20",
+         "y1": "14",
+         "x2": "23",
+         "y2": "14"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "1",
+         "y1": "9",
+         "x2": "4",
+         "y2": "9"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "1",
+         "y1": "14",
+         "x2": "4",
+         "y2": "14"
+        }
+       ]
+      ]
+     },
+     "title": "Optimised for Low Hardware",
+     "text": "Runs smoothly on 4GB RAM machines and 3G connections — designed specifically for Tier-2, Tier-3, and rural Indian markets."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "3",
+         "y": "11",
+         "width": "18",
+         "height": "11",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M7 11V7a5 5 0 0 1 10 0v4"
+        }
+       ]
+      ]
+     },
+     "title": "Encrypted Local Storage",
+     "text": "All offline data is AES-256 encrypted on device — secure even if the device is lost or stolen."
+    }
+   ]
+  },
+  "process": {
+   "pill": "How It Works",
+   "title": "The",
+   "highlight": "Sync Lifecycle",
+   "text": "From cloud setup to seamless offline-online operation — simple, automatic, and reliable.",
+   "steps": [
+    [
+     "Cloud Setup",
+     "Deploy cloud database and configure your master data"
+    ],
+    [
+     "App Install",
+     "Install on all devices — Windows, Android, or iOS"
+    ],
+    [
+     "Initial Sync",
+     "Full data sync to all devices before going to field"
+    ],
+    [
+     "Offline Use",
+     "Work fully offline — every transaction saved locally"
+    ],
+    [
+     "Auto-Sync",
+     "Data merges automatically when connection returns"
+    ],
+    [
+     "Cloud Reports",
+     "Central dashboard shows all activity across all devices"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Technology",
+   "title": "Offline-First",
+   "highlight": "Architecture",
+   "text": "Built on battle-tested offline-sync technologies used by companies like Figma, Notion, and Linear.",
+   "groups": [
+    [
+     "Offline DB",
+     [
+      "SQLite",
+      "IndexedDB",
+      "Realm"
+     ]
+    ],
+    [
+     "Sync Engine",
+     [
+      "CRDTs",
+      "Conflict Resolution",
+      "Delta Sync"
+     ]
+    ],
+    [
+     "Cloud",
+     [
+      "PostgreSQL",
+      "Redis",
+      "AWS RDS"
+     ]
+    ],
+    [
+     "Platforms",
+     [
+      "Electron",
+      "React Native",
+      "PWA",
+      "Web"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "What happens to data when the internet disconnects?",
+     "Nothing is lost. All data is saved to the local device database instantly. When connectivity returns, the sync engine automatically merges everything with the cloud — no manual action needed."
+    ],
+    [
+     "Can multiple devices work offline simultaneously?",
+     "Yes. Each device maintains its own local database and syncs independently. Our conflict resolution engine handles situations where two devices modify the same record while offline."
+    ],
+    [
+     "How long can the software work without internet?",
+     "Indefinitely. There is no time limit on offline mode. The software functions fully whether it's been offline for 10 minutes or 10 days."
+    ],
+    [
+     "What if two users edit the same record offline?",
+     "Our sync engine uses timestamp-based CRDT conflict resolution — the most recent change wins, and an audit log records both versions for review."
+    ],
+    [
+     "Is offline data secure?",
+     "Yes. All locally stored data is AES-256 encrypted. Even if the device is stolen, the data cannot be read without the application credentials."
+    ],
+    [
+     "Can we deploy it on our own servers?",
+     "Yes. We offer a full on-premises deployment option where your cloud server runs inside your own infrastructure — ideal for banks, government, and regulated industries."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Stop Losing Business to Internet Outages",
+   "text": "Book a free demo — we'll show you exactly how your business keeps running when connectivity fails.",
+   "actions": [
+    {
+     "label": "Book Free Demo",
+     "href": "/contact"
+    },
+    {
+     "label": "Start Free Trial",
+     "href": "/contact"
+    }
+   ],
+   "pill": "Start Today"
+  }
+ },
+ "attendance": {
+  "hero": {
+   "section": "Products",
+   "crumb": "AI Attendance",
+   "pill": "AI-Based Attendance Software",
+   "icon": null,
+   "title": "Face Recognition Attendance",
+   "highlight": "Zero Proxy. Zero Manual Work.",
+   "text": "99.4% accurate AI face recognition — marks attendance in under 1 second, blocks proxy completely, and auto-syncs to payroll. Works online and offline.",
+   "tag": "Face Recognition · GPS Geo-Fencing · Payroll Auto-Sync"
+  },
+  "stats": [
+   {
+    "value": "99.4%",
+    "label": "Face Match Accuracy"
+   },
+   {
+    "value": "< 1s",
+    "label": "Recognition Speed"
+   },
+   {
+    "value": "Zero",
+    "label": "Proxy Attendance"
+   },
+   {
+    "value": "100%",
+    "label": "Payroll Auto-Sync"
+   }
+  ],
+  "overview": {
+   "title": "Replace Biometric Machines",
+   "highlight": "With Intelligence",
+   "paragraphs": [
+    "Traditional fingerprint machines break down, have long queues, and still allow proxy. Our AI attendance system uses face recognition + GPS — so every punch-in is verified to the right person, at the right location, in under a second."
+   ],
+   "checks": [
+    "99.4% face match accuracy — works with masks and glasses",
+    "GPS geo-fencing prevents marking from outside office premises",
+    "Liveness detection blocks photos, videos, and deepfakes",
+    "Payroll auto-sync eliminates manual attendance entry forever",
+    "Works offline — syncs automatically when network is back"
+   ],
+   "actions": [
+    {
+     "label": "Book a Live Demo",
+     "href": "/contact"
+    },
+    {
+     "label": "Get Free Trial",
+     "href": "/contact"
+    }
+   ],
+   "alt": "Attendance System",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+        }
+       ]
+      ]
+     },
+     "label": "<1s Recognition"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+        }
+       ]
+      ]
+     },
+     "label": "Anti-Spoof Active"
+    }
+   ],
+   "mock": {
+    "title": "AI Attendance — Live View",
+    "kpis": [
+     [
+      "312",
+      "Present Today"
+     ],
+     [
+      "14",
+      "On Leave"
+     ],
+     [
+      "6",
+      "Late Arrivals"
+     ],
+     [
+      "0",
+      "Proxy Blocked"
+     ]
+    ],
+    "face": "Rohan Sharma — Matched"
+   }
+  },
+  "compare": {
+   "pill": "Impact",
+   "title": "Before vs",
+   "highlight": "After AI Attendance",
+   "text": "See the difference in attendance accuracy, payroll effort, and HR workload.",
+   "before": "Before",
+   "after": "With AI Attendance",
+   "rows": [
+    [
+     "Proxy Attendance",
+     "✗ Common",
+     "✓ Impossible"
+    ],
+    [
+     "Marking Time",
+     "✗ 5–10 min queue",
+     "✓ < 1 second"
+    ],
+    [
+     "Payroll Errors",
+     "✗ Manual → 8–12%",
+     "✓ Auto → Zero"
+    ],
+    [
+     "Late Reports to HR",
+     "✗ End of day",
+     "✓ Real-time alert"
+    ],
+    [
+     "Remote Worker Tracking",
+     "✗ Trust-based",
+     "✓ GPS + Face verified"
+    ]
+   ]
+  },
+  "offers": {
+   "pill": "Features",
+   "title": "Built for",
+   "highlight": "Real Workplaces",
+   "text": "Every feature is designed around the actual challenges Indian HR teams face every day.",
+   "cards": [
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "13",
+         "r": "4"
+        }
+       ]
+      ]
+     },
+     "title": "AI Face Recognition",
+     "text": "99.4% accurate face recognition marks attendance in under 1 second — works with masks, glasses, and varying lighting conditions."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "10",
+         "r": "3"
+        }
+       ]
+      ]
+     },
+     "title": "GPS Geo-Fencing",
+     "text": "Define location boundaries — employees can only punch in when physically inside the designated office or site perimeter."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+        }
+       ]
+      ]
+     },
+     "title": "Anti-Spoofing Technology",
+     "text": "Liveness detection rejects photos, videos, and deepfakes — ensuring only the real person can mark attendance."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "12 6 12 12 16 14"
+        }
+       ]
+      ]
+     },
+     "title": "Shift & Leave Management",
+     "text": "Define multiple shifts, rotational rosters, and auto-calculate overtime. Leave requests flow through an approval workflow."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "18",
+         "y1": "20",
+         "x2": "18",
+         "y2": "10"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "20",
+         "x2": "12",
+         "y2": "4"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "6",
+         "y1": "20",
+         "x2": "6",
+         "y2": "14"
+        }
+       ]
+      ]
+     },
+     "title": "Real-Time Analytics",
+     "text": "Live dashboards show who's in, who's late, who's absent — with department-wise drill-downs and trend charts."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "5",
+         "y": "2",
+         "width": "14",
+         "height": "20",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "18",
+         "x2": "12.01",
+         "y2": "18"
+        }
+       ]
+      ]
+     },
+     "title": "Mobile Punch-In",
+     "text": "Remote employees mark attendance via selfie + GPS on the mobile app — accurate location verified in real time."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "4",
+         "y": "4",
+         "width": "16",
+         "height": "16",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": "9",
+         "y": "9",
+         "width": "6",
+         "height": "6"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "9",
+         "y1": "1",
+         "x2": "9",
+         "y2": "4"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "15",
+         "y1": "1",
+         "x2": "15",
+         "y2": "4"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "9",
+         "y1": "20",
+         "x2": "9",
+         "y2": "23"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "15",
+         "y1": "20",
+         "x2": "15",
+         "y2": "23"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "20",
+         "y1": "9",
+         "x2": "23",
+         "y2": "9"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "20",
+         "y1": "14",
+         "x2": "23",
+         "y2": "14"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "1",
+         "y1": "9",
+         "x2": "4",
+         "y2": "9"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "1",
+         "y1": "14",
+         "x2": "4",
+         "y2": "14"
+        }
+       ]
+      ]
+     },
+     "title": "Payroll Integration",
+     "text": "Attendance data auto-syncs to payroll — working days, OT hours, late deductions calculated without manual entry."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M13.73 21a2 2 0 0 1-3.46 0"
+        }
+       ]
+      ]
+     },
+     "title": "Smart Alerts",
+     "text": "Instant alerts to managers for late arrivals, unauthorised absences, or geo-fence violations — via app and email."
+    },
+    {
+     "tags": [],
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "3",
+         "y": "11",
+         "width": "18",
+         "height": "11",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M7 11V7a5 5 0 0 1 10 0v4"
+        }
+       ]
+      ]
+     },
+     "title": "Role-Based Access",
+     "text": "HR, managers, and employees each see only what they need — full audit trail of every attendance event and override."
+    }
+   ]
+  },
+  "process": {
+   "pill": "Setup",
+   "title": "Running in",
+   "highlight": "1 Day",
+   "text": "No complex hardware. No IT team required. Most companies are fully live the same day they sign up.",
+   "steps": [
+    [
+     "Device Setup",
+     "Install camera devices or configure mobile app for your team"
+    ],
+    [
+     "Face Enrolment",
+     "Enrol employee faces — 3 photos per person, done in 2 minutes"
+    ],
+    [
+     "Shift Config",
+     "Define shifts, grace periods, overtime rules & leave policies"
+    ],
+    [
+     "Geo-Fence",
+     "Draw location boundaries for offices and remote work sites"
+    ],
+    [
+     "Payroll Link",
+     "Connect with your existing payroll system via API or CSV export"
+    ],
+    [
+     "Go Live",
+     "Team begins marking attendance — zero manual effort from day one"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Technology",
+   "title": "Enterprise AI",
+   "highlight": "Under the Hood",
+   "groups": [
+    [
+     "AI / ML",
+     [
+      "TensorFlow",
+      "OpenCV",
+      "DeepFace"
+     ]
+    ],
+    [
+     "Backend",
+     [
+      "FastAPI",
+      "PostgreSQL",
+      "Redis"
+     ]
+    ],
+    [
+     "Mobile",
+     [
+      "React Native",
+      "Android",
+      "iOS"
+     ]
+    ],
+    [
+     "Infra",
+     [
+      "AWS Rekognition",
+      "S3",
+      "CloudWatch"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "How accurate is the face recognition?",
+     "99.4% accuracy across real-world deployments. The system is trained on diverse Indian demographics and handles varying lighting, glasses, masks, and hairstyles reliably."
+    ],
+    [
+     "Can someone use a photo to spoof the system?",
+     "No. Liveness detection technology checks for eye blink, depth, and micro-movements before confirming a match — photos, videos, and deepfakes are rejected."
+    ],
+    [
+     "Does it work offline?",
+     "Yes. Devices cache the face recognition model locally and sync data when connectivity is restored — perfect for factories, construction sites, and remote offices."
+    ],
+    [
+     "How many employees can the system handle?",
+     "The system scales from 20 to 50,000+ employees. Face matching performance remains under 1 second at any scale due to our distributed architecture."
+    ],
+    [
+     "Does it integrate with our existing payroll?",
+     "Yes. We provide pre-built connectors for Tally, Keka, GreytHR, and Zoho Payroll — or a clean REST API for any custom payroll system."
+    ],
+    [
+     "What hardware is required?",
+     "Any Android tablet or phone with a front camera works. For large offices, we recommend our dedicated smart attendance terminals that work without a network connection."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Eliminate Proxy Attendance Starting Today",
+   "text": "Book a live demo — we'll set up a pilot for your office in 24 hours, free of charge.",
+   "actions": [
+    {
+     "label": "Book Live Demo",
+     "href": "/contact"
+    },
+    {
+     "label": "Start Free Trial",
+     "href": "/contact"
+    }
+   ],
+   "pill": "Get Started Free"
+  }
+ }
+}

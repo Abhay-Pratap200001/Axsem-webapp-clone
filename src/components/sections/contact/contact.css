@@ -1,0 +1,27 @@
+.ct-grid { display: grid; gap: 40px; align-items: start; }
+@media (min-width: 960px) { .ct-grid { grid-template-columns: 5fr 6fr; } }
+.ct-card { position: relative; min-width: 0; padding: clamp(22px, 4vw, 40px); border-radius: 24px; background: #fff; box-shadow: 0 24px 60px -30px rgb(61 61 158 / 0.45); }
+.ct-title { font-size: 26px; font-weight: 800; color: #14122b; }
+.ct-lead { margin-top: 14px; font-size: 14.5px; line-height: 1.75; color: #5a5a7a; }
+.ct-rows { display: grid; gap: 12px; margin-block: 24px; }
+.ct-row { display: flex; align-items: center; gap: 14px; font-size: 14.5px; color: #14122b; transition: color 0.3s, translate 0.3s; }
+a.ct-row:hover { color: #f05a28; translate: 6px 0; }
+.ct-icon { display: grid; flex: none; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: rgb(240 90 40 / 0.1); color: #f05a28; animation: fx-bob 4s ease-in-out infinite; transition: background 0.3s, color 0.3s, rotate 0.5s; }
+.ct-row:hover .ct-icon { background: linear-gradient(135deg, #f05a28, #5a5ab5); color: #fff; rotate: 360deg; }
+.ct-map { width: 100%; height: 210px; border: 0; border-radius: 16px; }
+.ct-note { margin-top: 24px; padding: 16px 18px; border-radius: 14px; background: rgb(240 90 40 / 0.08); font-size: 13px; line-height: 1.6; color: #4a4a6a; }
+.ct-form { display: grid; gap: 16px; margin-top: 22px; }
+.ct-form label { display: grid; gap: 6px; font-size: 13px; font-weight: 700; color: #3a3a5a; transition: color 0.3s; }
+.ct-form label:focus-within { color: #f05a28; }
+.ct-form :is(input, textarea) { width: 100%; padding: 13px 16px; border: 1.5px solid #e4e4f0; border-radius: 12px; background: #fff; font-size: 14px; font-weight: 400; color: #14122b; outline: none; transition: border-color 0.3s, box-shadow 0.3s, translate 0.3s; }
+.ct-form :is(input, textarea):focus { border-color: #f05a28; box-shadow: 0 0 0 4px rgb(240 90 40 / 0.15); translate: 0 -2px; }
+.ct-send, .ct-whatsapp { width: 100%; display: flex; align-items: center; justify-content: center; gap: 9px; padding: 14px; border-radius: 12px; font-size: 14px; font-weight: 700; cursor: pointer; transition: translate 0.3s, box-shadow 0.3s; }
+.ct-send { background: linear-gradient(135deg, #f05a28, #e04a18); color: #fff; }
+.ct-whatsapp { border: 1.5px solid #25d366; color: #128c4b; }
+.ct-send:hover, .ct-whatsapp:hover { translate: 0 -3px; box-shadow: 0 14px 28px -12px rgb(240 90 40 / 0.6); }
+
+html.dark :is(.ct-card, .ct-form input, .ct-form textarea) { background: #1d1a39; border-color: rgb(255 255 255 / 0.12); }
+html.dark :is(.ct-title, .ct-row, .ct-form input, .ct-form textarea) { color: #eeecff; }
+html.dark :is(.ct-lead, .ct-note, .ct-form label) { color: #c3c0e0; }
+html.dark .ct-whatsapp { color: #52e08c; }
+@media (prefers-reduced-motion: reduce) { .ct-icon { animation: none; } }

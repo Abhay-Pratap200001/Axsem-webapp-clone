@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Sora", "Plus Jakarta Sans", system-ui, sans-serif;
+  --color-brand: #f05a28;
+  --color-ember: #e63b2a;
+  --color-violet: #6b3fa0;
+  --color-indigo-brand: #3d3d9e;
+  --color-ink: #14122b;
+  --color-muted: #5a5a7a;
+  --color-mist: #f6f5fc;
+  --animate-marquee: marquee 32s linear infinite;
+  --animate-float: float 7s ease-in-out infinite;
+  @keyframes marquee { to { transform: translateX(-50%); } }
+  @keyframes float { 50% { transform: translateY(-14px); } }
+}
+
+@layer base {
+  body { @apply bg-white font-sans text-ink antialiased; }
+  h1, h2, h3, h4 { @apply font-display tracking-tight; }
+  :focus-visible { outline: 3px solid var(--color-brand); outline-offset: 3px; }
+  ::selection { background: var(--color-brand); color: #fff; }
+}
+
+@utility container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+@utility glass { @apply border border-white/20 bg-white/10 backdrop-blur-xl; }
+@utility card { @apply rounded-3xl border border-ink/8 bg-white shadow-[0_10px_40px_-18px_rgb(30_20_80/0.25)]; }
+@utility dot-grid { background-image: radial-gradient(rgb(107 63 160 / 0.16) 1px, transparent 1px); background-size: 22px 22px; }
+
+/* Gradient text must also reach the spans SplitType creates. */
+.text-gradient:not(:has(.char)), .text-gradient .char {
+  background-image: linear-gradient(100deg, #ff7a45, #f0413a 45%, #9b5de5);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; }
+}
+
+/* Home page effects. */
+.fx-blob { position: absolute; border-radius: 50%; filter: blur(70px); pointer-events: none; animation: fx-drift 16s ease-in-out infinite; }
+
+.fx-value { position: relative; isolation: isolate; overflow: hidden; height: 100%; padding: 1.75rem; border: 2px solid transparent; border-radius: 1.5rem; background: linear-gradient(#fff, #fff) padding-box, conic-gradient(from var(--angle), transparent 55%, var(--from), var(--to), transparent 95%) border-box; box-shadow: 0 10px 40px -18px rgb(30 20 80 / 0.3); animation: fx-turn 5s linear var(--delay) infinite; transition: box-shadow 0.4s; }
+.fx-value::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(140deg, var(--from), var(--to)); clip-path: circle(0% at 56px 56px); transition: clip-path 0.6s ease-out; }
+.fx-value:hover { box-shadow: 0 24px 50px -16px var(--from); }
+.fx-value:hover::before { clip-path: circle(150% at 56px 56px); }
+.fx-value:hover h3, .fx-value:hover .fx-value-number { color: #fff; }
+.fx-value h3 { transition: color 0.3s; }
+.fx-value-number { position: absolute; top: 0.5rem; right: 1rem; font-family: var(--font-display); font-size: 4rem; font-weight: 800; color: color-mix(in srgb, var(--from) 13%, transparent); transition: color 0.3s; }
+.fx-value-icon { position: relative; display: grid; place-items: center; width: 3.5rem; height: 3.5rem; margin-bottom: 1.5rem; border-radius: 1rem; background: linear-gradient(140deg, var(--from), var(--to)); color: #fff; box-shadow: 0 10px 22px -8px var(--from); animation: fx-bob 4s ease-in-out var(--delay) infinite; transition: background 0.3s; }
+.fx-value:hover .fx-value-icon { background: rgb(255 255 255 / 0.24); }
+
+.fx-cta { position: relative; isolation: isolate; overflow: hidden; padding: 4rem 1.5rem; border-radius: 2.5rem; background: linear-gradient(135deg, #3d3d9e, #6b3fa0 50%, #f05a28); color: #fff; text-align: center; box-shadow: 0 30px 70px -30px rgb(107 63 160 / 0.8); }
+.fx-spark { position: absolute; bottom: -8px; width: 6px; height: 6px; border-radius: 50%; background: #fff; box-shadow: 0 0 10px 2px rgb(255 255 255 / 0.7); opacity: 0; pointer-events: none; animation: fx-rise linear infinite; }
+.fx-shine { position: relative; overflow: hidden; }
+.fx-shine::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 35%, rgb(255 255 255 / 0.45) 50%, transparent 65%); transform: translateX(-120%); animation: fx-shine 3s ease-in-out infinite; }
+
+.fx-grid-floor { position: absolute; inset: auto -20% 0; height: 45%; background-image: linear-gradient(rgb(255 255 255 / 0.07) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 0.07) 1px, transparent 1px); background-size: 56px 56px; transform: perspective(500px) rotateX(55deg); transform-origin: bottom; mask-image: linear-gradient(transparent, #000); animation: fx-floor 4s linear infinite; pointer-events: none; }
+.fx-chip { display: flex; align-items: center; gap: 0.6rem; padding: 1.25rem 1.75rem; border: 1px solid rgb(255 255 255 / 0.18); border-radius: 1rem; background: rgb(255 255 255 / 0.1); backdrop-filter: blur(12px); font-family: var(--font-display); font-weight: 700; animation: fx-bob 4s ease-in-out infinite; transition: scale 0.3s, box-shadow 0.3s, border-color 0.3s, background 0.3s; }
+.fx-chip:hover { scale: 1.1; border-color: var(--color-brand); background: rgb(240 90 40 / 0.22); box-shadow: 0 0 30px rgb(240 90 40 / 0.55); }
+.fx-dot { position: absolute; top: 50%; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 5px rgb(240 90 40 / 0.45), 0 0 22px 8px rgb(240 90 40 / 0.7); translate: -50% -50%; }
+.fx-step { position: relative; overflow: hidden; height: 100%; padding: 1.25rem; border-top: 2px solid var(--color-brand); border-radius: 1rem; background: rgb(255 255 255 / 0.05); backdrop-filter: blur(8px); transition: translate 0.3s, background 0.3s, box-shadow 0.3s; }
+.fx-step::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 35%, rgb(255 255 255 / 0.13) 50%, transparent 65%); transform: translateX(-120%); animation: fx-shine 4s ease-in-out var(--delay) infinite; pointer-events: none; }
+.fx-step:hover { translate: 0 -10px; background: linear-gradient(160deg, rgb(240 90 40 / 0.35), rgb(107 63 160 / 0.35)); box-shadow: 0 20px 40px -12px rgb(240 90 40 / 0.55); }
+.fx-step-number { font-family: var(--font-display); font-size: 1.875rem; font-weight: 800; color: rgb(255 255 255 / 0.3); transition: color 0.3s; }
+.fx-step:hover .fx-step-number { color: #fff; }
+
+.fx-product { transition: border-color 0.3s, box-shadow 0.3s; }
+.fx-product:hover { border-color: rgb(240 90 40 / 0.6); box-shadow: 0 24px 50px -20px rgb(240 90 40 / 0.55); }
+
+.fx-plan-popular { border: 2px solid transparent; background: linear-gradient(#fff, #fff) padding-box, conic-gradient(from var(--angle), #f05a28, #6b3fa0, #45b7ff, #e63b2a, #f05a28) border-box; animation: fx-turn 4s linear infinite; }
+.fx-sweep { position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(110deg, transparent 30%, rgb(240 90 40 / 0.14) 50%, transparent 70%); background-size: 250% 100%; background-repeat: no-repeat; pointer-events: none; animation: fx-sweep 1s ease-out both; }
+.fx-pulse { animation: fx-pulse 2s ease-out infinite; }
+
+.fx-halo { position: absolute; inset: -14px; border-radius: 2.2rem; background: conic-gradient(from var(--angle), #f05a28, #6b3fa0, #3d3d9e, #f05a28); filter: blur(22px); opacity: 0.45; animation: fx-turn 6s linear infinite; pointer-events: none; }
+.fx-glint { position: absolute; inset: 0; background: linear-gradient(110deg, transparent 40%, rgb(255 255 255 / 0.4) 50%, transparent 60%); transform: translateX(-120%); animation: fx-shine-once 1s ease-in-out 1.4s forwards; pointer-events: none; }
+
+@property --angle { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+@keyframes fx-turn { to { --angle: 360deg; } }
+@keyframes fx-drift { 50% { translate: 60px 40px; scale: 1.15; } }
+@keyframes fx-bob { 50% { translate: 0 -6px; } }
+@keyframes fx-rise { 15% { opacity: 0.8; } 100% { translate: 20px -420px; opacity: 0; } }
+@keyframes fx-shine { 55%, 100% { transform: translateX(120%); } }
+@keyframes fx-shine-once { to { transform: translateX(120%); } }
+@keyframes fx-floor { to { background-position: 0 56px; } }
+@keyframes fx-sweep { from { background-position: 150% 0; } to { background-position: -150% 0; } }
+@keyframes fx-pulse { from { box-shadow: 0 0 0 0 rgb(240 90 40 / 0.6); } to { box-shadow: 0 0 0 12px rgb(240 90 40 / 0); } }
+
+/* Footer */
+.footer-card { border: 1px solid rgb(255 255 255 / 0.1); border-radius: 1rem; padding: 1.5rem; background: rgb(255 255 255 / 0.04); backdrop-filter: blur(6px); transition: border-color 0.3s, box-shadow 0.3s, translate 0.3s; }
+.footer-card:hover { translate: 0 -4px; border-color: rgb(240 90 40 / 0.55); box-shadow: 0 20px 45px -20px rgb(240 90 40 / 0.6); }
+.footer-title { margin-bottom: 1.25rem; padding-bottom: 0.75rem; font-size: 0.875rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.025em; background: linear-gradient(90deg, #f05a28, #6b3fa0) bottom left / 100% 2px no-repeat; }
+.footer-link { display: inline-block; padding-bottom: 2px; background: linear-gradient(90deg, #f05a28, #b57bff) bottom left / 0 1.5px no-repeat; transition: background-size 0.35s, color 0.3s, translate 0.3s; }
+.footer-link:hover { color: #ff7a45; translate: 4px 0; background-size: 100% 1.5px; }
+
+/* Light section backgrounds are see-through so the page backdrop shows behind them. */
+main section.bg-mist, main div.bg-mist.py-6 { background-color: color-mix(in srgb, var(--color-mist) 62%, transparent); }
+
+/* The project card at the front of the ring. */
+.fx-front { box-shadow: 0 30px 70px -22px rgb(240 90 40 / 0.5), 0 0 0 1px rgb(240 90 40 / 0.35); }
+.fx-front:hover { box-shadow: 0 34px 80px -18px rgb(107 63 160 / 0.65), 0 0 0 2px rgb(240 90 40 / 0.7); }
+
+/* Slow colour washes behind the Home and Team pages. */
+.fx-washes { position: fixed; inset: 0; z-index: -10; overflow: hidden; pointer-events: none; opacity: 0.7; }
+.fx-washes-strong { opacity: 1; }
+.fx-washes span { position: absolute; width: 90vmax; aspect-ratio: 1; border-radius: 50%; animation: fx-wash 18s ease-in-out infinite; }
+.fx-washes span:nth-child(1) { top: -30vmax; left: -30vmax; background: radial-gradient(closest-side, rgb(240 90 40 / 0.14), transparent); }
+.fx-washes span:nth-child(2) { top: 0; right: -40vmax; background: radial-gradient(closest-side, rgb(142 92 220 / 0.16), transparent); animation-delay: -6s; }
+.fx-washes span:nth-child(3) { bottom: -45vmax; left: 20vw; background: radial-gradient(closest-side, rgb(61 61 158 / 0.13), transparent); animation-delay: -12s; }
+@keyframes fx-wash { 50% { transform: translate(8vw, 6vh) scale(1.12); } }
+
+/* About pages */
+.fx-shape { animation-name: fx-float-turn; animation-timing-function: ease-in-out; animation-iteration-count: infinite; pointer-events: none; }
+.fx-hero-title .char { transition: translate 0.25s, color 0.25s; }
+.fx-hero-title .char:hover { translate: 0 -8px; }
+.fx-glow-chip { animation: fx-pulse 2.4s ease-out infinite; }
+.fx-sonar { position: absolute; inset: 30%; border: 2px solid rgb(240 90 40 / 0.5); border-radius: 50%; animation: fx-sonar 3s ease-out infinite; }
+.fx-planet { position: relative; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: #fff; color: var(--tech); box-shadow: 0 0 0 2px var(--tech), 0 0 18px var(--tech); cursor: pointer; transition: background 0.2s, color 0.2s; }
+.fx-planet:hover, .fx-planet:focus-visible { background: var(--tech); color: #fff; }
+.fx-planet-name { position: absolute; bottom: calc(100% + 8px); padding: 4px 12px; border-radius: 999px; background: var(--tech); color: #fff; font-size: 12px; font-weight: 700; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity 0.15s; }
+.fx-planet:hover .fx-planet-name, .fx-planet:focus-visible .fx-planet-name { opacity: 1; }
+.fx-comet-ring { position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from var(--angle), transparent 65%, #6b3fa0, #f05a28); mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 2px)); animation: fx-turn 4s linear infinite; }
+
+.fx-holo::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(115deg, transparent 30%, rgb(255 120 80 / 0.35) 43%, rgb(150 110 255 / 0.35) 50%, rgb(80 200 255 / 0.3) 57%, transparent 70%); background-size: 260% 100%; background-repeat: no-repeat; mix-blend-mode: overlay; pointer-events: none; animation: fx-holo 5s ease-in-out infinite; }
+.fx-orbit-line { position: absolute; inset: -34px; border: 1px dashed rgb(107 63 160 / 0.3); border-radius: 50%; animation: fx-rotate 24s linear infinite; pointer-events: none; }
+.fx-orbit-line span { position: absolute; top: -7px; left: 50%; width: 14px; height: 14px; border-radius: 50%; background: #f05a28; box-shadow: 0 0 20px 6px rgb(240 90 40 / 0.5); }
+.fx-badge { position: absolute; display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 1rem; background: linear-gradient(135deg, #f05a28, #6b3fa0); color: #fff; box-shadow: 0 14px 28px -10px rgb(107 63 160 / 0.8); animation: fx-float-turn 6s ease-in-out infinite; }
+
+.fx-year-mark { position: absolute; pointer-events: none; font-family: var(--font-display); font-size: clamp(6rem, 17vw, 15rem); font-weight: 800; line-height: 1; color: transparent; -webkit-text-stroke: 2px rgb(107 63 160 / 0.16); }
+.fx-node::before, .fx-node::after { content: ""; position: absolute; inset: -4px; border: 2px solid #f05a28; border-radius: 50%; animation: fx-ripple 2s ease-out infinite; }
+.fx-node::after { animation-delay: -1s; }
+
+@keyframes fx-float-turn { 50% { translate: 0 -18px; rotate: 20deg; } }
+@keyframes fx-sonar { from { transform: scale(0.8); opacity: 1; } to { transform: scale(1.7); opacity: 0; } }
+@keyframes fx-holo { 0% { background-position: 160% 0; } 60%, 100% { background-position: -60% 0; } }
+@keyframes fx-rotate { to { rotate: 360deg; } }
+@keyframes fx-ripple { from { transform: scale(1); opacity: 0.9; } to { transform: scale(2); opacity: 0; } }
+
+.fx-ring-stage { --face: 180px; position: relative; height: 290px; margin-top: 3rem; user-select: none; }
+.fx-ring-list { position: absolute; top: 0; left: 50%; width: var(--face); height: 100%; margin-left: calc(var(--face) / -2); }
+.fx-face { position: absolute; inset: 0 0 auto; }
+.fx-ring-floor { position: absolute; bottom: -10px; left: 50%; width: min(34rem, 90%); height: 40px; translate: -50% 0; border-radius: 50%; background: radial-gradient(closest-side, rgb(107 63 160 / 0.35), transparent); pointer-events: none; }
+@media (max-width: 640px) { .fx-ring-stage { --face: 130px; height: 240px; } }
+/* The ring is wider than small screens; keep its overflow inside the stage. */
+.fx-ring-stage { overflow-x: clip; }

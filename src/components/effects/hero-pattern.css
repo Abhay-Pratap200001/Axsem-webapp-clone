@@ -1,0 +1,29 @@
+.hp { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.6; pointer-events: none; }
+html.dark .hp { opacity: 0.7; }
+/* On narrow screens the drawing sits behind the words, so it is fainter. */
+@media (max-width: 1023px) { .hp { opacity: 0.3; } html.dark .hp { opacity: 0.35; } }
+.hp :is(.hp-ripple, .hp-bob, .hp-rise, .hp-spin, .hp-spin-back, .hp-grow, .hp-beat, .hp-wander) { transform-box: fill-box; transform-origin: center; }
+.hp-ripple { animation: hp-ripple 9s linear infinite; }
+.hp-dash { stroke-dasharray: 10 14; animation: hp-dash 1.6s linear infinite; }
+.hp-draw { stroke-dasharray: 1600; animation: hp-draw 8s ease-in-out infinite; }
+.hp-pulse { stroke-dasharray: 420 180; animation: hp-pulse 3.6s linear infinite; }
+.hp-bob { animation: hp-bob 6s ease-in-out infinite; }
+.hp-rise { animation: hp-bob 7s ease-in-out infinite; }
+.hp-spin { animation: hp-turn 18s linear infinite; }
+.hp-spin-back { animation: hp-turn 14s linear infinite reverse; }
+.hp-sweep { transform-origin: 1090px 300px; animation: hp-turn 6s linear infinite; }
+.hp-grow { transform-origin: bottom !important; animation: hp-grow 4.5s ease-in-out infinite; }
+.hp-glow { fill-opacity: 0.03; animation: hp-glow 6s ease-in-out infinite; }
+.hp-beat { animation: hp-beat 2.6s ease-in-out infinite; }
+.hp-wander { animation: hp-wander 11s ease-in-out infinite; }
+@keyframes hp-ripple { from { scale: 0.4; opacity: 0.9; } to { scale: 5; opacity: 0; } }
+@keyframes hp-dash { to { stroke-dashoffset: -48; } }
+@keyframes hp-draw { from { stroke-dashoffset: 1600; } 55%, 85% { stroke-dashoffset: 0; } to { stroke-dashoffset: -1600; } }
+@keyframes hp-pulse { to { stroke-dashoffset: -600; } }
+@keyframes hp-bob { 50% { translate: 0 -18px; } }
+@keyframes hp-turn { to { rotate: 360deg; } }
+@keyframes hp-grow { 50% { scale: 1 0.62; } }
+@keyframes hp-glow { 50% { fill-opacity: 0.22; } }
+@keyframes hp-beat { 50% { scale: 1.18; } }
+@keyframes hp-wander { 33% { translate: -26px 18px; rotate: 5deg; } 66% { translate: 20px -14px; rotate: -4deg; } }
+@media (prefers-reduced-motion: reduce) { .hp * { animation: none !important; } .hp-draw, .hp-pulse { stroke-dasharray: none; } }

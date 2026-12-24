@@ -1,0 +1,13 @@
+.lh { position: absolute; z-index: 3; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #fff; box-shadow: 0 8px 20px -8px rgb(20 18 43 / 0.5); cursor: pointer; }
+.lh-line { fill: none; stroke: #f05a28; stroke-width: 1.8; stroke-linejoin: round; }
+.lh-level { translate: 0 20px; transition: translate 1s cubic-bezier(0.3, 1.4, 0.5, 1); }
+.lh-on .lh-level { translate: 0 -2px; }
+.lh:hover:not(.lh-on) .lh-level { translate: 0 12px; }
+.lh-wave { fill: #f0285a; animation: lh-flow 1.6s linear infinite; }
+.lh-back { fill: #ff8c5a; animation-duration: 2.3s; animation-direction: reverse; }
+.lh-drops { position: absolute; inset: 0; pointer-events: none; }
+.lh-drops i { position: absolute; top: 17px; left: 17px; width: 6px; height: 6px; border-radius: 50%; background: #f0285a; rotate: var(--turn); animation: lh-drop 0.7s ease-out forwards; }
+.lh-drops i:nth-child(even) { background: #ff8c5a; }
+@keyframes lh-flow { to { translate: 24px 0; } }
+@keyframes lh-drop { from { translate: 0 0; opacity: 1; } to { translate: 0 0; transform: translateY(-30px) scale(0.2); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .lh-wave, .lh-drops i { animation: none; } .lh-drops { display: none; } .lh-level { transition: none; } }

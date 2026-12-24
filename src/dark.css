@@ -1,0 +1,54 @@
+/* Dark theme. Only colours change; layout is shared with the light theme.
+   Kept outside Tailwind's layers so these rules win over the utility classes. */
+
+html.dark { color-scheme: dark; --surface: #1c1936; --line: rgb(255 255 255 / 0.11); --color-mist: #17152c; --color-muted: #b7b4d4; }
+html.dark body { background: #0e0c1c; color: #eeecfb; }
+
+html.dark .text-ink { color: #eeecfb; }
+html.dark .text-violet { color: #c3a1f2; }
+html.dark .text-indigo-brand { color: #a9a9ff; }
+
+/* White surfaces: cards, menus, chips. Images keep their white backing (the logo needs it). */
+html.dark :not(img).bg-white { background-color: var(--surface); }
+html.dark .bg-white\/95 { background-color: rgb(20 18 39 / 0.95); }
+html.dark .bg-white\/90 { background-color: rgb(28 25 54 / 0.92); }
+html.dark .bg-white\/70 { background-color: rgb(28 25 54 / 0.72); }
+html.dark .hover\:bg-white:hover { background-color: #262249; }
+html.dark .border-white { border-color: var(--line); }
+html.dark [class*="border-ink/"] { border-color: var(--line); }
+html.dark .bg-ink\/20 { background-color: rgb(255 255 255 / 0.25); }
+html.dark .bg-\[\#fff1eb\] { background-color: rgb(240 90 40 / 0.16); }
+html.dark .bg-\[\#f3f2fb\]\/70 { background-color: rgb(23 21 44 / 0.75); }
+html.dark .from-\[\#fff3ee\] { --tw-gradient-from: #1f1522; }
+html.dark .card { background-color: var(--surface); border-color: var(--line); box-shadow: 0 14px 40px -18px rgb(0 0 0 / 0.75); }
+html.dark main section.bg-ink, html.dark footer { border-top: 1px solid var(--line); }
+
+/* Effects that paint their own white. */
+html.dark .fx-value { background: linear-gradient(var(--surface), var(--surface)) padding-box, conic-gradient(from var(--angle), var(--line) 55%, var(--from), var(--to), var(--line) 95%) border-box; }
+html.dark .fx-plan-popular { background: linear-gradient(var(--surface), var(--surface)) padding-box, conic-gradient(from var(--angle), #f05a28, #6b3fa0, #45b7ff, #e63b2a, #f05a28) border-box; }
+
+/* Service pages. */
+html.dark .sv-page { background: rgb(14 12 28 / 0.55); }
+html.dark .sv-hero { background: rgb(23 21 44 / 0.75); }
+html.dark :is(.sv-title, .sv-h2, .sv-card-title, .sv-step-title, .sv-faq-q, .sv-cta-title, .sv-checks li, .sv-chip, .sv-badge) { color: #d6d4ff; }
+html.dark :is(.sv-subtitle, .sv-sub, .sv-para, .sv-card-desc, .sv-plan-list li, .sv-faq-a, .sv-cta-sub, .sv-crumb, .sv-orbit-panel li, .sv-stat-lbl, .sv-step-desc) { color: #b7b4d4; }
+html.dark :is(.sv-card, .sv-stat, .sv-tech-card, .sv-faq, .sv-cta, .sv-visual-box, .sv-badge, .sv-step-num, .sv-tag, .sv-dot, .sv-orbit-panel) { background-color: var(--surface); }
+html.dark :is(.sv-card, .sv-stat, .sv-tech-card, .sv-faq, .sv-visual-box, .sv-badge, .sv-step-num, .sv-tag) { border-color: var(--line); }
+html.dark .sv-visual-box { border-top-color: #f05a28; }
+html.dark .sv-steps-track { background: var(--line); }
+html.dark :is(.sv-pill, .sv-card-icon, .sv-chip, .sv-faq-open .sv-faq-q) { background-color: rgb(240 90 40 / 0.14); }
+html.dark .sv-faq-open .sv-faq-q { color: #ff8c5a; }
+html.dark :is(.sv-card, .sv-stat, .sv-tech-card, .sv-faq):hover { border-color: #f05a28; }
+html.dark .sv-step:hover .sv-step-num { border-color: #f05a28; color: #fff; }
+html.dark .sv-step:hover .sv-step-title { color: #ff8c5a; }
+html.dark .sv-tech-card:hover .sv-chip { color: #fff; background-color: rgb(255 255 255 / 0.15); }
+html.dark .sv-cta:hover .sv-cta-title, html.dark .sv-cta:hover .sv-cta-sub { color: #fff; }
+
+/* Theme switch: the new colours spread out from the button. */
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+
+/* About pages. */
+html.dark .fx-hero { background-color: rgb(23 21 44 / 0.75); }
+html.dark .fx-year-mark { -webkit-text-stroke-color: rgb(195 161 242 / 0.18); }
+html.dark .sv-orbit .sv-dot { background-color: #fff; }
+html.dark .sv-orbit .sv-dot:is(:hover, :focus-visible) { background-color: var(--tech); }

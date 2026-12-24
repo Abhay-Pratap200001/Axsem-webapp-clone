@@ -1,0 +1,4412 @@
+{
+ "web-development": {
+  "hero": {
+   "crumb": "Website Development",
+   "pill": "Website Development",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "circle",
+      {
+       "cx": "12",
+       "cy": "12",
+       "r": "10"
+      }
+     ],
+     [
+      "line",
+      {
+       "x1": "2",
+       "y1": "12",
+       "x2": "22",
+       "y2": "12"
+      }
+     ],
+     [
+      "path",
+      {
+       "d": "M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+      }
+     ]
+    ]
+   },
+   "title": "Websites That",
+   "highlight": "Work & Convert",
+   "text": "Fast, beautiful, SEO-optimised websites built with modern frameworks. From landing pages to full e-commerce platforms — we deliver pixel-perfect results.",
+   "tag": "50+ Websites Delivered"
+  },
+  "overview": {
+   "title": "Your Website Is Your",
+   "highlight": "First Impression",
+   "paragraphs": [
+    "In 2024, a slow or outdated website costs you business every single day. We build websites that load fast, look stunning on every screen, and are engineered to turn visitors into paying customers.",
+    "Every website we ship gets a Google PageSpeed score of 90+ and is built with clean, semantic code that search engines love."
+   ],
+   "checks": [
+    "Mobile-first, 100% responsive design",
+    "PageSpeed 90+ guaranteed",
+    "CMS integration for self-editing",
+    "Technical SEO built in from day one"
+   ],
+   "actions": [
+    {
+     "label": "Get a Free Quote",
+     "href": "/contact"
+    }
+   ],
+   "alt": "Web Development",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+        }
+       ]
+      ]
+     },
+     "label": "PageSpeed 98"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "5",
+         "y": "2",
+         "width": "14",
+         "height": "20",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "18",
+         "x2": "12.01",
+         "y2": "18"
+        }
+       ]
+      ]
+     },
+     "label": "Mobile-First"
+    }
+   ]
+  },
+  "stats": [
+   {
+    "value": "50+",
+    "label": "Websites Delivered"
+   },
+   {
+    "value": "2.1s",
+    "label": "Avg. Page Load Time"
+   },
+   {
+    "value": "98",
+    "label": "Google PageSpeed avg."
+   },
+   {
+    "value": "100%",
+    "label": "Mobile Responsive"
+   }
+  ],
+  "offers": {
+   "pill": "What We Build",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polygon",
+      {
+       "points": "12 2 2 7 12 12 22 7 12 2"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "2 17 12 22 22 17"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "2 12 12 17 22 12"
+      }
+     ]
+    ]
+   },
+   "title": "Web Development",
+   "highlight": "Services",
+   "text": "Every type of website and web experience your business needs — all under one roof.",
+   "cards": [
+    {
+     "tag": "Corporate",
+     "title": "Corporate Websites",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "3",
+         "y": "3",
+         "width": "18",
+         "height": "18",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "3",
+         "y1": "9",
+         "x2": "21",
+         "y2": "9"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "9",
+         "y1": "21",
+         "x2": "9",
+         "y2": "9"
+        }
+       ]
+      ]
+     },
+     "text": "Professional, high-performance websites that reflect your brand and convert visitors into leads."
+    },
+    {
+     "tag": "E-Commerce",
+     "title": "E-Commerce Stores",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "9",
+         "cy": "21",
+         "r": "1"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "20",
+         "cy": "21",
+         "r": "1"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+        }
+       ]
+      ]
+     },
+     "text": "Custom storefronts with seamless checkout, inventory management, and payment integrations."
+    },
+    {
+     "tag": "Landing Page",
+     "title": "Landing Pages",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "3",
+         "width": "20",
+         "height": "14",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "8",
+         "y1": "21",
+         "x2": "16",
+         "y2": "21"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "17",
+         "x2": "12",
+         "y2": "21"
+        }
+       ]
+      ]
+     },
+     "text": "Conversion-focused landing pages built for campaigns, product launches, and lead generation."
+    },
+    {
+     "tag": "Portal",
+     "title": "Web Portals & Dashboards",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "2",
+         "y1": "12",
+         "x2": "22",
+         "y2": "12"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+        }
+       ]
+      ]
+     },
+     "text": "Role-based portals and admin dashboards that give your team and clients a unified workspace."
+    },
+    {
+     "tag": "SEO",
+     "title": "SEO-Optimised Websites",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "11",
+         "cy": "11",
+         "r": "8"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "21",
+         "y1": "21",
+         "x2": "16.65",
+         "y2": "16.65"
+        }
+       ]
+      ]
+     },
+     "text": "Websites built with Core Web Vitals in mind — fast load times, structured data, and technical SEO baked in."
+    },
+    {
+     "tag": "Optimisation",
+     "title": "Performance Optimisation",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+        }
+       ]
+      ]
+     },
+     "text": "Speed audits and full-stack performance improvements for existing websites struggling with load times."
+    }
+   ]
+  },
+  "process": {
+   "pill": "How We Work",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "circle",
+      {
+       "cx": "12",
+       "cy": "12",
+       "r": "3"
+      }
+     ],
+     [
+      "path",
+      {
+       "d": "M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
+      }
+     ]
+    ]
+   },
+   "title": "Our Website",
+   "highlight": "Process",
+   "text": "From brief to launch — a clear, collaborative process with you in the loop at every step.",
+   "steps": [
+    [
+     "Brief & Goals",
+     "Understanding your audience, goals, brand & competitors"
+    ],
+    [
+     "Wireframes",
+     "Low-fidelity wireframes to plan layout and user flow"
+    ],
+    [
+     "UI Design",
+     "High-fidelity Figma designs for review and approval"
+    ],
+    [
+     "Development",
+     "Pixel-perfect, responsive, accessible front-end build"
+    ],
+    [
+     "Testing & Speed",
+     "Cross-browser QA, mobile testing, Core Web Vitals audit"
+    ],
+    [
+     "Launch & SEO",
+     "Deployment, DNS setup, sitemap, Search Console config"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Tech Stack",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polyline",
+      {
+       "points": "16 18 22 12 16 6"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "8 6 2 12 8 18"
+      }
+     ]
+    ]
+   },
+   "title": "Technologies We",
+   "highlight": "Use",
+   "text": "Modern frameworks and tools that deliver speed, flexibility, and excellent developer experience.",
+   "groups": [
+    [
+     "Frameworks",
+     [
+      "Next.js",
+      "React",
+      "Astro",
+      "Nuxt"
+     ]
+    ],
+    [
+     "CMS",
+     [
+      "Sanity",
+      "Contentful",
+      "WordPress",
+      "Strapi"
+     ]
+    ],
+    [
+     "Styling",
+     [
+      "Tailwind CSS",
+      "Framer Motion",
+      "GSAP",
+      "CSS Modules"
+     ]
+    ],
+    [
+     "Deployment",
+     [
+      "Vercel",
+      "Netlify",
+      "AWS",
+      "Cloudflare"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polyline",
+      {
+       "points": "23 6 13.5 15.5 8.5 10.5 1 18"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "17 6 23 6 23 12"
+      }
+     ]
+    ]
+   },
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "How long does a website take to build?",
+     "A landing page takes 1–2 weeks. A corporate website takes 3–6 weeks. A full e-commerce or portal project typically takes 6–12 weeks depending on features."
+    ],
+    [
+     "Do you provide CMS so we can edit content ourselves?",
+     "Yes. We integrate headless CMS tools like Sanity or Contentful so your team can update content, add blog posts, and manage media without touching code."
+    ],
+    [
+     "Will the website work well on mobile?",
+     "Every website we build is mobile-first. We test on actual devices across iOS and Android, and our average mobile PageSpeed score is 95+."
+    ],
+    [
+     "What about SEO — will our site rank?",
+     "We build with technical SEO in mind: semantic HTML, structured data, XML sitemaps, fast load times, and Open Graph tags. We also offer ongoing SEO services separately."
+    ],
+    [
+     "Do you redesign existing websites?",
+     "Yes. We offer website audits, redesigns, and performance overhauls. We can rebuild your site from scratch while migrating all existing content and preserving your SEO rankings."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Let's Build Your Next Website",
+   "text": "Share your requirements and get a detailed proposal with timeline and pricing within 48 hours.",
+   "button": "Request a Proposal",
+   "href": "/contact"
+  }
+ },
+ "mobile-apps": {
+  "hero": {
+   "crumb": "Mobile App Development",
+   "pill": "Mobile App Development",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "rect",
+      {
+       "x": "5",
+       "y": "2",
+       "width": "14",
+       "height": "20",
+       "rx": "2",
+       "ry": "2"
+      }
+     ],
+     [
+      "line",
+      {
+       "x1": "12",
+       "y1": "18",
+       "x2": "12.01",
+       "y2": "18"
+      }
+     ]
+    ]
+   },
+   "title": "Apps People",
+   "highlight": "Actually Use",
+   "text": "Flutter, React Native, Swift, Kotlin — we build cross-platform and native apps that are fast, reliable, and polished. From MVP to App Store launch.",
+   "tag": "25+ Apps Launched · 4.7★ avg. rating"
+  },
+  "overview": {
+   "title": "Mobile-First Products",
+   "highlight": "Built to Delight",
+   "paragraphs": [
+    "A great app is more than working features — it's the micro-animations, the snappy load times, the intuitive flows that make users come back every day. We sweat the details so your users never have to think twice.",
+    "We deliver cross-platform apps using Flutter (our default recommendation) with a single codebase for Android and iOS — cutting time-to-market by 40% without compromising on quality."
+   ],
+   "checks": [
+    "One codebase for Android + iOS (Flutter)",
+    "Delivered with full source code and CI/CD",
+    "Real device testing on 10+ devices",
+    "App Store & Play Store submission included"
+   ],
+   "actions": [
+    {
+     "label": "Discuss Your App Idea",
+     "href": "/contact"
+    }
+   ],
+   "alt": "Mobile Development",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+        }
+       ]
+      ]
+     },
+     "label": "iOS & Android"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+        }
+       ]
+      ]
+     },
+     "label": "4.7★ Avg Rating"
+    }
+   ]
+  },
+  "stats": [
+   {
+    "value": "25+",
+    "label": "Apps Launched"
+   },
+   {
+    "value": "4.7★",
+    "label": "Avg. Store Rating"
+   },
+   {
+    "value": "50k+",
+    "label": "Combined App Users"
+   },
+   {
+    "value": "2",
+    "label": "Platforms, 1 Codebase"
+   }
+  ],
+  "offers": {
+   "pill": "What We Build",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polygon",
+      {
+       "points": "12 2 2 7 12 12 22 7 12 2"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "2 17 12 22 22 17"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "2 12 12 17 22 12"
+      }
+     ]
+    ]
+   },
+   "title": "Mobile App",
+   "highlight": "Services",
+   "text": "Cross-platform and native — every kind of mobile product we specialise in.",
+   "cards": [
+    {
+     "tag": "Flutter",
+     "title": "Flutter Cross-Platform Apps",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "5",
+         "y": "2",
+         "width": "14",
+         "height": "20",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "18",
+         "x2": "12.01",
+         "y2": "18"
+        }
+       ]
+      ]
+     },
+     "text": "One codebase, two platforms. Flutter apps that look and feel native on both Android and iOS — shipped faster."
+    },
+    {
+     "tag": "React Native",
+     "title": "React Native Apps",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "4",
+         "y": "2",
+         "width": "16",
+         "height": "20",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "18",
+         "x2": "12.01",
+         "y2": "18"
+        }
+       ]
+      ]
+     },
+     "text": "JavaScript-powered native apps with access to device APIs, offline support, and fast iteration cycles."
+    },
+    {
+     "tag": "iOS",
+     "title": "iOS (Swift) Development",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+        }
+       ]
+      ]
+     },
+     "text": "Purpose-built iOS apps using Swift and SwiftUI for premium Apple device experiences."
+    },
+    {
+     "tag": "Android",
+     "title": "Android (Kotlin) Development",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+        }
+       ]
+      ]
+     },
+     "text": "Native Android apps using Kotlin and Jetpack Compose optimised for the full Android ecosystem."
+    },
+    {
+     "tag": "Realtime",
+     "title": "Push Notifications & Realtime",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M13.73 21a2 2 0 0 1-3.46 0"
+        }
+       ]
+      ]
+     },
+     "text": "FCM/APNs integrations, WebSocket-powered live updates, and in-app messaging for real-time engagement."
+    },
+    {
+     "tag": "Maps",
+     "title": "Location & Maps Integration",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "10",
+         "r": "3"
+        }
+       ]
+      ]
+     },
+     "text": "GPS tracking, geofencing, route optimisation, and map-based UX using Google Maps and Mapbox SDKs."
+    }
+   ]
+  },
+  "process": {
+   "pill": "How We Work",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "circle",
+      {
+       "cx": "12",
+       "cy": "12",
+       "r": "3"
+      }
+     ],
+     [
+      "path",
+      {
+       "d": "M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
+      }
+     ]
+    ]
+   },
+   "title": "Our App Development",
+   "highlight": "Process",
+   "text": "Strategy to store submission — a proven process for shipping apps that users love.",
+   "steps": [
+    [
+     "App Strategy",
+     "Define features, target platforms, monetisation model"
+    ],
+    [
+     "UX Wireframes",
+     "Low-fidelity flows for every screen and interaction"
+    ],
+    [
+     "UI Design",
+     "High-fidelity Figma designs following platform guidelines"
+    ],
+    [
+     "Development",
+     "Sprint-based build with weekly TestFlight / APK builds"
+    ],
+    [
+     "QA & Devices",
+     "Testing on 10+ physical devices across OS versions"
+    ],
+    [
+     "Store Launch",
+     "App Store & Play Store submission, ASO, staged rollout"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Tech Stack",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polyline",
+      {
+       "points": "16 18 22 12 16 6"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "8 6 2 12 8 18"
+      }
+     ]
+    ]
+   },
+   "title": "Technologies We",
+   "highlight": "Use",
+   "text": "From Flutter to native Swift and Kotlin — we choose the right tool for your product.",
+   "groups": [
+    [
+     "Cross-Platform",
+     [
+      "Flutter",
+      "Dart",
+      "React Native",
+      "Expo"
+     ]
+    ],
+    [
+     "Native",
+     [
+      "Swift",
+      "Kotlin",
+      "SwiftUI",
+      "Jetpack Compose"
+     ]
+    ],
+    [
+     "Backend/APIs",
+     [
+      "Firebase",
+      "Node.js",
+      "REST APIs",
+      "GraphQL"
+     ]
+    ],
+    [
+     "Services",
+     [
+      "FCM",
+      "Google Maps",
+      "Stripe",
+      "Twilio"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polyline",
+      {
+       "points": "23 6 13.5 15.5 8.5 10.5 1 18"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "17 6 23 6 23 12"
+      }
+     ]
+    ]
+   },
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "Flutter vs React Native — which should I choose?",
+     "Both are excellent for cross-platform. Flutter gives slightly better performance and pixel-perfect UI control. React Native is great if your team knows JavaScript. We recommend Flutter for most new projects — we'll advise based on your specific needs."
+    ],
+    [
+     "How much does a mobile app cost?",
+     "A simple app with 5–8 screens starts around ₹3–5 lakhs. A mid-complexity app with backend, auth, and notifications is ₹8–15 lakhs. Complex apps with realtime features, maps, and custom integrations range from ₹15–40 lakhs."
+    ],
+    [
+     "Do you publish the app on App Store and Play Store?",
+     "Yes. We handle full store submission — screenshots, descriptions, ASO metadata, and compliance review. You'll need your own developer accounts (Apple: $99/yr, Google: $25 one-time)."
+    ],
+    [
+     "What if the app needs a backend or API?",
+     "We're a full-stack team. We build the mobile app and its backend together — REST or GraphQL APIs, databases, authentication, admin panels — everything in one engagement."
+    ],
+    [
+     "Do you provide app maintenance after launch?",
+     "Yes. We offer monthly maintenance retainers that cover OS compatibility updates, bug fixes, minor feature additions, and performance monitoring. Most clients take a 3–6 month post-launch plan."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Have an App Idea? Let's Build It.",
+   "text": "Share your concept and get a free feasibility assessment, tech recommendation, and ballpark estimate within 48 hours.",
+   "button": "Get a Free App Estimate",
+   "href": "/contact"
+  }
+ },
+ "ui-ux": {
+  "hero": {
+   "crumb": "UI/UX Design",
+   "pill": "UI/UX Design",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "rect",
+      {
+       "x": "3",
+       "y": "3",
+       "width": "18",
+       "height": "18",
+       "rx": "2",
+       "ry": "2"
+      }
+     ],
+     [
+      "line",
+      {
+       "x1": "3",
+       "y1": "9",
+       "x2": "21",
+       "y2": "9"
+      }
+     ],
+     [
+      "line",
+      {
+       "x1": "9",
+       "y1": "21",
+       "x2": "9",
+       "y2": "9"
+      }
+     ]
+    ]
+   },
+   "title": "Design That",
+   "highlight": "Converts & Delights",
+   "text": "Beautiful interfaces built on solid UX research. We design products that users love and businesses profit from — every pixel with purpose.",
+   "tag": "40+ Products Designed"
+  },
+  "overview": {
+   "title": "Good Design Is",
+   "highlight": "Good Business",
+   "paragraphs": [
+    "A confusing interface costs you users. A beautiful but unusable one costs you even more. We bridge the gap between aesthetics and function — creating experiences that guide users effortlessly to the outcomes your business needs.",
+    "Every design decision we make is backed by user research, conversion data, and platform best practices — not just visual preference."
+   ],
+   "checks": [
+    "Research-backed UX, not just pretty screens",
+    "Figma files with components and design tokens",
+    "Interactive prototype before development begins",
+    "Dev-ready handoff with annotations and assets"
+   ],
+   "actions": [
+    {
+     "label": "Start with a Design Audit",
+     "href": "/contact"
+    }
+   ],
+   "alt": "UI/UX Design",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+        }
+       ]
+      ]
+     },
+     "label": "Figma Expert"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+        }
+       ]
+      ]
+     },
+     "label": "2-Week First Draft"
+    }
+   ]
+  },
+  "stats": [
+   {
+    "value": "40+",
+    "label": "Products Designed"
+   },
+   {
+    "value": "3.2x",
+    "label": "Avg. Conversion Lift"
+   },
+   {
+    "value": "98%",
+    "label": "Client Satisfaction"
+   },
+   {
+    "value": "2wk",
+    "label": "First Design in 2 Weeks"
+   }
+  ],
+  "offers": {
+   "pill": "What We Design",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polygon",
+      {
+       "points": "12 2 2 7 12 12 22 7 12 2"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "2 17 12 22 22 17"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "2 12 12 17 22 12"
+      }
+     ]
+    ]
+   },
+   "title": "UI/UX Design",
+   "highlight": "Services",
+   "text": "From research to pixel-perfect handoff — every design service your product needs.",
+   "cards": [
+    {
+     "tag": "UI Design",
+     "title": "Product UI Design",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "3",
+         "y": "3",
+         "width": "18",
+         "height": "18",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "3",
+         "y1": "9",
+         "x2": "21",
+         "y2": "9"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "9",
+         "y1": "21",
+         "x2": "9",
+         "y2": "9"
+        }
+       ]
+      ]
+     },
+     "text": "End-to-end interface design for web and mobile products — from wireframes to dev-ready Figma files."
+    },
+    {
+     "tag": "UX Research",
+     "title": "UX Research & Audit",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "9",
+         "cy": "7",
+         "r": "4"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M23 21v-2a4 4 0 0 0-3-3.87"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M16 3.13a4 4 0 0 1 0 7.75"
+        }
+       ]
+      ]
+     },
+     "text": "User interviews, heatmap analysis, usability testing, and UX audits to find and fix friction points."
+    },
+    {
+     "tag": "Mobile UI",
+     "title": "Mobile App UI",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "5",
+         "y": "2",
+         "width": "14",
+         "height": "20",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "18",
+         "x2": "12.01",
+         "y2": "18"
+        }
+       ]
+      ]
+     },
+     "text": "Platform-native app designs following Apple HIG and Material Design guidelines for iOS and Android."
+    },
+    {
+     "tag": "Web UI",
+     "title": "Website & Landing Page UI",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "3",
+         "width": "20",
+         "height": "14",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "8",
+         "y1": "21",
+         "x2": "16",
+         "y2": "21"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "17",
+         "x2": "12",
+         "y2": "21"
+        }
+       ]
+      ]
+     },
+     "text": "Conversion-focused website designs that balance aesthetics, brand identity, and user psychology."
+    },
+    {
+     "tag": "Design System",
+     "title": "Design Systems",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "6"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "2"
+        }
+       ]
+      ]
+     },
+     "text": "Scalable component libraries and design tokens that keep your product consistent as it grows."
+    },
+    {
+     "tag": "Prototype",
+     "title": "Prototype & Testing",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "3"
+        }
+       ]
+      ]
+     },
+     "text": "Interactive Figma prototypes for stakeholder reviews and usability testing before a single line of code."
+    }
+   ]
+  },
+  "process": {
+   "pill": "Process",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "circle",
+      {
+       "cx": "12",
+       "cy": "12",
+       "r": "3"
+      }
+     ],
+     [
+      "path",
+      {
+       "d": "M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
+      }
+     ]
+    ]
+   },
+   "title": "Our Design",
+   "highlight": "Process",
+   "text": "A structured 6-step process that delivers great design consistently — every time.",
+   "steps": [
+    [
+     "Discovery",
+     "User research, competitor audit, brand guidelines review"
+    ],
+    [
+     "Wireframes",
+     "Low-fidelity layouts to validate information architecture"
+    ],
+    [
+     "Visual Design",
+     "High-fidelity UI screens with your brand voice"
+    ],
+    [
+     "Prototype",
+     "Interactive Figma prototype for realistic user flows"
+    ],
+    [
+     "User Testing",
+     "Testing with real users, iterating on feedback"
+    ],
+    [
+     "Dev Handoff",
+     "Annotated Figma files, design tokens, assets export"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Tools",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polyline",
+      {
+       "points": "16 18 22 12 16 6"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "8 6 2 12 8 18"
+      }
+     ]
+    ]
+   },
+   "title": "Design Tools We",
+   "highlight": "Use",
+   "text": "Industry-standard tools for design, prototyping, testing, and developer handoff.",
+   "groups": [
+    [
+     "Design Tools",
+     [
+      "Figma",
+      "FigJam",
+      "Adobe XD",
+      "Illustrator"
+     ]
+    ],
+    [
+     "Prototyping",
+     [
+      "Figma Prototype",
+      "ProtoPie",
+      "Framer",
+      "Principle"
+     ]
+    ],
+    [
+     "Research",
+     [
+      "Hotjar",
+      "Maze",
+      "Lookback",
+      "Google Analytics"
+     ]
+    ],
+    [
+     "Handoff",
+     [
+      "Figma Dev Mode",
+      "Zeplin",
+      "Storybook",
+      "CSS Export"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polyline",
+      {
+       "points": "23 6 13.5 15.5 8.5 10.5 1 18"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "17 6 23 6 23 12"
+      }
+     ]
+    ]
+   },
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "Do you deliver Figma source files?",
+     "Yes — you receive complete, organised Figma files with components, auto-layouts, and design tokens. Everything is structured for easy developer handoff."
+    ],
+    [
+     "Can you work with our existing brand guidelines?",
+     "Absolutely. We adapt to your existing brand identity, colour palette, and typography. If you don't have guidelines, we can create a brand style guide as part of the engagement."
+    ],
+    [
+     "Do you do UX only, or visual design too?",
+     "Both. We offer end-to-end design: UX research → wireframes → visual UI design → interactive prototypes → dev handoff. Or just one phase if you need it."
+    ],
+    [
+     "How do you handle design revisions?",
+     "Every project includes 2 rounds of revisions per milestone. We present designs with a clear rationale — changes that go outside the agreed scope are handled via a simple change request process."
+    ],
+    [
+     "Can your developers also build what you design?",
+     "Yes. Axsem is a full-service agency. If you want both design and development, we offer a seamless end-to-end engagement with zero handoff friction."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Let's Design Your Next Product",
+   "text": "Share your product idea and get a free UX audit or design proposal within 48 hours.",
+   "button": "Get a Free Design Audit",
+   "href": "/contact"
+  }
+ },
+ "digital-marketing": {
+  "hero": {
+   "crumb": "Digital Marketing",
+   "pill": "Digital Marketing",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polyline",
+      {
+       "points": "23 6 13.5 15.5 8.5 10.5 1 18"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "17 6 23 6 23 12"
+      }
+     ]
+    ]
+   },
+   "title": "Marketing That",
+   "highlight": "Drives Real Revenue",
+   "text": "Google Ads, social media, email marketing, and content strategy — full-funnel digital marketing that turns ad spend into measurable business growth.",
+   "tag": "₹2Cr+ Ad Spend Managed · 4.2x ROAS"
+  },
+  "overview": {
+   "title": "Grow Revenue,",
+   "highlight": "Not Just Traffic",
+   "paragraphs": [
+    "Most digital agencies chase vanity metrics — likes, impressions, followers. We measure what matters: leads, conversions, and revenue. Every rupee you spend on marketing should come back multiplied.",
+    "We manage full-funnel campaigns — from the first ad impression to the final sale — with data-driven optimisation at every step."
+   ],
+   "checks": [
+    "Transparent reporting — no hidden metrics",
+    "Dedicated account manager for every client",
+    "Weekly optimisation calls during first 90 days",
+    "Performance-linked goals agreed upfront"
+   ],
+   "actions": [
+    {
+     "label": "Get a Free Marketing Audit",
+     "href": "/contact"
+    }
+   ],
+   "alt": "Digital Marketing",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "1",
+         "x2": "12",
+         "y2": "23"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"
+        }
+       ]
+      ]
+     },
+     "label": "4.2x Avg. ROAS"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+        }
+       ]
+      ]
+     },
+     "label": "Results from Week 1"
+    }
+   ]
+  },
+  "stats": [
+   {
+    "value": "4.2x",
+    "label": "Average ROAS on Google Ads"
+   },
+   {
+    "value": "60%",
+    "label": "Avg. CPL Reduction in 90 days"
+   },
+   {
+    "value": "25+",
+    "label": "Brands Marketed"
+   },
+   {
+    "value": "₹2Cr+",
+    "label": "Ad Spend Managed"
+   }
+  ],
+  "offers": {
+   "pill": "Services",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polygon",
+      {
+       "points": "12 2 2 7 12 12 22 7 12 2"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "2 17 12 22 22 17"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "2 12 12 17 22 12"
+      }
+     ]
+    ]
+   },
+   "title": "Digital Marketing",
+   "highlight": "Services",
+   "text": "Full-funnel digital marketing — from awareness to conversion — across every major channel.",
+   "cards": [
+    {
+     "tag": "Google Ads",
+     "title": "Google Ads (PPC)",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "6"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "2"
+        }
+       ]
+      ]
+     },
+     "text": "Search, Display, Shopping, and YouTube ads managed for maximum ROAS — keyword targeting, bid strategies, and conversion tracking."
+    },
+    {
+     "tag": "Social Ads",
+     "title": "Social Media Advertising",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "2",
+         "width": "20",
+         "height": "20",
+         "rx": "5",
+         "ry": "5"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "17.5",
+         "y1": "6.5",
+         "x2": "17.51",
+         "y2": "6.5"
+        }
+       ]
+      ]
+     },
+     "text": "Meta (Facebook/Instagram), LinkedIn, and Twitter ad campaigns that reach the right audience and drive measurable results."
+    },
+    {
+     "tag": "Email",
+     "title": "Email Marketing",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "22,6 12,13 2,6"
+        }
+       ]
+      ]
+     },
+     "text": "Drip sequences, newsletters, and automated campaigns that nurture leads and convert them into paying customers."
+    },
+    {
+     "tag": "Social Media",
+     "title": "Social Media Management",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "9",
+         "cy": "7",
+         "r": "4"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M23 21v-2a4 4 0 0 0-3-3.87"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M16 3.13a4 4 0 0 1 0 7.75"
+        }
+       ]
+      ]
+     },
+     "text": "Content calendars, post creation, community management, and growth strategy for Instagram, LinkedIn, and Twitter."
+    },
+    {
+     "tag": "Analytics",
+     "title": "Analytics & Conversion CRO",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "18",
+         "y1": "20",
+         "x2": "18",
+         "y2": "10"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "20",
+         "x2": "12",
+         "y2": "4"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "6",
+         "y1": "20",
+         "x2": "6",
+         "y2": "14"
+        }
+       ]
+      ]
+     },
+     "text": "GA4 setup, funnel analysis, A/B testing, and conversion rate optimisation that turns more visitors into customers."
+    },
+    {
+     "tag": "Content",
+     "title": "Content Marketing",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "2",
+         "y1": "12",
+         "x2": "22",
+         "y2": "12"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+        }
+       ]
+      ]
+     },
+     "text": "Blog strategy, content creation, distribution, and performance tracking that builds authority and drives organic growth."
+    }
+   ]
+  },
+  "process": {
+   "pill": "Process",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "circle",
+      {
+       "cx": "12",
+       "cy": "12",
+       "r": "3"
+      }
+     ],
+     [
+      "path",
+      {
+       "d": "M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
+      }
+     ]
+    ]
+   },
+   "title": "Our Marketing",
+   "highlight": "Process",
+   "text": "A data-driven 6-step process that compounds results with every month of optimisation.",
+   "steps": [
+    [
+     "Audit & Goals",
+     "Review current channels, set measurable KPIs and budgets"
+    ],
+    [
+     "Audience Research",
+     "Build detailed buyer personas and targeting segments"
+    ],
+    [
+     "Strategy",
+     "Channel mix, messaging, creative direction, and calendar"
+    ],
+    [
+     "Campaign Launch",
+     "Set up tracking, launch campaigns, baseline measurement"
+    ],
+    [
+     "Optimise",
+     "Weekly performance review, A/B testing, budget reallocation"
+    ],
+    [
+     "Report & Scale",
+     "Monthly report with insights and scaling recommendations"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Tools",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polyline",
+      {
+       "points": "16 18 22 12 16 6"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "8 6 2 12 8 18"
+      }
+     ]
+    ]
+   },
+   "title": "Platforms We",
+   "highlight": "Use",
+   "text": "Best-in-class platforms for paid advertising, email automation, analytics, and social media.",
+   "groups": [
+    [
+     "Paid Ads",
+     [
+      "Google Ads",
+      "Meta Ads Manager",
+      "LinkedIn Ads",
+      "YouTube Ads"
+     ]
+    ],
+    [
+     "Email",
+     [
+      "Mailchimp",
+      "Klaviyo",
+      "Brevo",
+      "HubSpot"
+     ]
+    ],
+    [
+     "Analytics",
+     [
+      "Google Analytics 4",
+      "Looker Studio",
+      "Hotjar",
+      "Meta Pixel"
+     ]
+    ],
+    [
+     "Social",
+     [
+      "Buffer",
+      "Hootsuite",
+      "Canva",
+      "Later"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polyline",
+      {
+       "points": "23 6 13.5 15.5 8.5 10.5 1 18"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "17 6 23 6 23 12"
+      }
+     ]
+    ]
+   },
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "What's the minimum budget for Google Ads?",
+     "We recommend a minimum ad spend of ₹30,000/month to get statistically meaningful data for optimisation. Our management fee is separate. For Meta Ads, ₹20,000/month is a reasonable starting point."
+    ],
+    [
+     "How do you measure success?",
+     "Every campaign is tied to clear KPIs upfront — Cost Per Lead, ROAS, Conversion Rate, or Revenue. We report monthly in Looker Studio dashboards with full transparency on spend and results."
+    ],
+    [
+     "Can you manage our social media accounts?",
+     "Yes. Our social media management includes content calendar planning, post design, copywriting, scheduling, and community management (responding to comments/DMs). We handle Instagram, LinkedIn, Twitter, and Facebook."
+    ],
+    [
+     "Do you work with small businesses?",
+     "Yes. We work with businesses of all sizes. Our entry-level digital marketing packages are designed for small businesses wanting to get started with Google Ads or social media marketing on a budget of ₹20–50k/month."
+    ],
+    [
+     "How soon will I see results from digital marketing?",
+     "Paid ads (Google/Meta) show results from week 1. The first 4–6 weeks are optimisation phase — CPL typically improves by 30–60% by month 3. SEO and content marketing take 3–6 months to gain traction."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Ready to Grow Your Business Online?",
+   "text": "Get a free digital marketing audit and a channel strategy tailored to your goals and budget.",
+   "button": "Get Free Marketing Audit",
+   "href": "/contact"
+  }
+ },
+ "it-maintenance": {
+  "hero": {
+   "crumb": "IT Maintenance",
+   "pill": "IT Maintenance & Support",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "path",
+      {
+       "d": "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+      }
+     ]
+    ]
+   },
+   "title": "Your Systems,",
+   "highlight": "Always Running",
+   "text": "24/7 monitoring, security patching, bug fixes, and server management — so your website and applications stay fast, secure, and online while you focus on your business.",
+   "tag": "99.9% Uptime · 40+ Systems Maintained"
+  },
+  "overview": {
+   "title": "Technology Breaks.",
+   "highlight": "We Fix It Fast.",
+   "paragraphs": [
+    "Every hour of downtime costs money, damages reputation, and frustrates users. Most businesses don't have a dedicated IT team watching their systems — we become that team. Proactive maintenance prevents problems before they happen; rapid response minimises damage when they do.",
+    "We maintain websites, web apps, mobile apps, and cloud infrastructure for 40+ businesses — and we've never had a data breach on our watch."
+   ],
+   "checks": [
+    "24/7 uptime monitoring with instant alerts",
+    "Security patches applied within 24 hours of release",
+    "Monthly maintenance reports with full transparency",
+    "Dedicated contact — never a support ticket queue"
+   ],
+   "actions": [
+    {
+     "label": "Get a Maintenance Quote",
+     "href": "/contact"
+    }
+   ],
+   "alt": "IT Services",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polyline",
+        {
+         "points": "22 12 18 12 15 21 9 3 6 12 2 12"
+        }
+       ]
+      ]
+     },
+     "label": "99.9% Uptime"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "12 6 12 12 16 14"
+        }
+       ]
+      ]
+     },
+     "label": "4hr Response"
+    }
+   ]
+  },
+  "stats": [
+   {
+    "value": "99.9%",
+    "label": "Uptime Guaranteed"
+   },
+   {
+    "value": "4hr",
+    "label": "Max Response Time (Premium)"
+   },
+   {
+    "value": "40+",
+    "label": "Systems Under Maintenance"
+   },
+   {
+    "value": "0",
+    "label": "Data Breaches on Our Watch"
+   }
+  ],
+  "offers": {
+   "pill": "Services",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polygon",
+      {
+       "points": "12 2 2 7 12 12 22 7 12 2"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "2 17 12 22 22 17"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "2 12 12 17 22 12"
+      }
+     ]
+    ]
+   },
+   "title": "IT Maintenance",
+   "highlight": "Services",
+   "text": "Proactive monitoring, security, updates, and rapid response — everything to keep your systems healthy.",
+   "cards": [
+    {
+     "tag": "Monitoring",
+     "title": "24/7 Uptime Monitoring",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polyline",
+        {
+         "points": "22 12 18 12 15 21 9 3 6 12 2 12"
+        }
+       ]
+      ]
+     },
+     "text": "Round-the-clock monitoring of your website, app, and APIs — instant alerts and rapid response before your users notice."
+    },
+    {
+     "tag": "Updates",
+     "title": "Updates & Patch Management",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polyline",
+        {
+         "points": "23 4 23 10 17 10"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "1 20 1 14 7 14"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"
+        }
+       ]
+      ]
+     },
+     "text": "Regular OS patches, CMS updates (WordPress, etc.), dependency upgrades, and security fixes — keeping your stack current and safe."
+    },
+    {
+     "tag": "Security",
+     "title": "Security Monitoring & Fixes",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+        }
+       ]
+      ]
+     },
+     "text": "Malware scanning, vulnerability assessments, SSL management, firewall rules, and incident response for your production environment."
+    },
+    {
+     "tag": "Cloud Infra",
+     "title": "Server & Cloud Management",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "2",
+         "width": "20",
+         "height": "8",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "14",
+         "width": "20",
+         "height": "8",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "6",
+         "y1": "6",
+         "x2": "6.01",
+         "y2": "6"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "6",
+         "y1": "18",
+         "x2": "6.01",
+         "y2": "18"
+        }
+       ]
+      ]
+     },
+     "text": "AWS, GCP, or DigitalOcean infra management — scaling, cost optimisation, backups, log management, and performance tuning."
+    },
+    {
+     "tag": "Bug Fixes",
+     "title": "Bug Fixes & Minor Changes",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "8",
+         "x2": "12",
+         "y2": "12"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "16",
+         "x2": "12.01",
+         "y2": "16"
+        }
+       ]
+      ]
+     },
+     "text": "Priority queue for bug fixes, UI tweaks, content updates, and small feature additions — without needing a full project engagement."
+    },
+    {
+     "tag": "Backup",
+     "title": "Backup & Disaster Recovery",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "3",
+         "y": "11",
+         "width": "18",
+         "height": "11",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M7 11V7a5 5 0 0 1 10 0v4"
+        }
+       ]
+      ]
+     },
+     "text": "Automated daily backups, tested recovery procedures, and disaster recovery plans so you're never caught off guard."
+    }
+   ]
+  },
+  "plans": {
+   "pill": "Plans",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "path",
+      {
+       "d": "M22 11.08V12a10 10 0 1 1-5.93-9.14"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "22 4 12 14.01 9 11.01"
+      }
+     ]
+    ]
+   },
+   "title": "Maintenance",
+   "highlight": "Plans",
+   "text": "Choose the plan that matches your system's criticality and your team's needs.",
+   "cards": [
+    {
+     "tag": "5 hrs/mo",
+     "title": "Basic",
+     "meta": "Response time: 48hr",
+     "features": [
+      "Uptime monitoring",
+      "Monthly security scan",
+      "CMS/plugin updates",
+      "Email support"
+     ]
+    },
+    {
+     "tag": "15 hrs/mo",
+     "title": "Standard",
+     "meta": "Response time: 24hr",
+     "features": [
+      "Everything in Basic",
+      "Server monitoring",
+      "Bug fix priority queue",
+      "Weekly backup verification",
+      "Phone & email support"
+     ]
+    },
+    {
+     "tag": "30 hrs/mo",
+     "title": "Premium",
+     "meta": "Response time: 4hr",
+     "features": [
+      "Everything in Standard",
+      "24/7 on-call support",
+      "Security incident response",
+      "Performance optimisation",
+      "Dedicated account manager"
+     ]
+    }
+   ]
+  },
+  "process": {
+   "pill": "Process",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "circle",
+      {
+       "cx": "12",
+       "cy": "12",
+       "r": "3"
+      }
+     ],
+     [
+      "path",
+      {
+       "d": "M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
+      }
+     ]
+    ]
+   },
+   "title": "How Maintenance",
+   "highlight": "Works",
+   "text": "Onboarding to ongoing care — a clear, structured process for system reliability.",
+   "steps": [
+    [
+     "System Audit",
+     "Full audit of codebase, server, security, and dependencies"
+    ],
+    [
+     "Onboarding",
+     "Access credentials, monitoring setup, runbook documentation"
+    ],
+    [
+     "Monitoring Live",
+     "Uptime, performance, and security alerts go live"
+    ],
+    [
+     "Scheduled Tasks",
+     "Planned updates, backups, and routine maintenance runs"
+    ],
+    [
+     "Incident Response",
+     "Issues flagged, triaged, and resolved with SLA adherence"
+    ],
+    [
+     "Monthly Report",
+     "Uptime report, incidents handled, recommendations for next month"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Tools",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polyline",
+      {
+       "points": "16 18 22 12 16 6"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "8 6 2 12 8 18"
+      }
+     ]
+    ]
+   },
+   "title": "Tools We",
+   "highlight": "Use",
+   "text": "Enterprise-grade monitoring, security, and DevOps tools to keep your systems running.",
+   "groups": [
+    [
+     "Monitoring",
+     [
+      "UptimeRobot",
+      "Datadog",
+      "New Relic",
+      "Sentry"
+     ]
+    ],
+    [
+     "Security",
+     [
+      "Wordfence",
+      "Sucuri",
+      "Cloudflare WAF",
+      "OWASP ZAP"
+     ]
+    ],
+    [
+     "Cloud/Infra",
+     [
+      "AWS",
+      "GCP",
+      "DigitalOcean",
+      "Nginx"
+     ]
+    ],
+    [
+     "DevOps",
+     [
+      "Docker",
+      "PM2",
+      "GitHub Actions",
+      "Terraform"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polyline",
+      {
+       "points": "23 6 13.5 15.5 8.5 10.5 1 18"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "17 6 23 6 23 12"
+      }
+     ]
+    ]
+   },
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "What is IT maintenance and why do I need it?",
+     "IT maintenance is the ongoing service of keeping your website, app, or server healthy, secure, and performing well. Without it, software becomes outdated, vulnerabilities accumulate, and small issues compound into costly outages."
+    ],
+    [
+     "Can you maintain a system someone else built?",
+     "Yes. We start with a thorough audit to understand the codebase, infrastructure, and any existing issues. Most third-party projects can be onboarded within 1–2 weeks."
+    ],
+    [
+     "What's the difference between your plans?",
+     "Plans differ in monthly hours, response time SLA, and support channels. Basic is for simple sites needing routine care. Standard covers growing apps. Premium is for business-critical systems needing near-real-time response."
+    ],
+    [
+     "What happens if there's an emergency outside working hours?",
+     "Premium plan clients get 24/7 on-call support. Standard plan gets next-business-day response for non-critical issues and same-day for production outages. Basic plan is business hours only."
+    ],
+    [
+     "Do you provide maintenance for mobile apps?",
+     "Yes. Mobile app maintenance covers dependency updates, OS compatibility patches (new iOS/Android versions), crash monitoring via Sentry/Firebase Crashlytics, and Play Store/App Store update submissions."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Never Worry About Downtime Again",
+   "text": "Get a free system audit and a recommended maintenance plan tailored to your infrastructure.",
+   "button": "Get a Free System Audit",
+   "href": "/contact"
+  }
+ },
+ "software-development": {
+  "hero": {
+   "crumb": "Software Development",
+   "pill": "Software Development",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polyline",
+      {
+       "points": "16 18 22 12 16 6"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "8 6 2 12 8 18"
+      }
+     ]
+    ]
+   },
+   "title": "Custom Software",
+   "highlight": "Built to Scale",
+   "text": "We engineer software that solves real problems — from MVPs to enterprise platforms. Clean architecture, agile execution, on-time delivery.",
+   "tag": "80+ Projects Delivered"
+  },
+  "overview": {
+   "title": "Software That Works",
+   "highlight": "The Way You Think",
+   "paragraphs": [
+    "Off-the-shelf software rarely fits. We build custom software that maps perfectly to your workflows, scales with your growth, and gives you a competitive edge that no generic tool can offer.",
+    "From greenfield MVPs to complex multi-tenant SaaS platforms, our engineering team brings both technical depth and product thinking to every engagement."
+   ],
+   "checks": [
+    "Clean, documented, handover-ready code",
+    "Agile sprints with fortnightly demos",
+    "Dedicated project manager on every project",
+    "Full IP ownership transferred to you"
+   ],
+   "actions": [
+    {
+     "label": "Start a Project",
+     "href": "/contact"
+    }
+   ],
+   "alt": "Software Development",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M22 11.08V12a10 10 0 1 1-5.93-9.14"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "22 4 12 14.01 9 11.01"
+        }
+       ]
+      ]
+     },
+     "label": "99% On-time"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+        }
+       ]
+      ]
+     },
+     "label": "Secure by Design"
+    }
+   ]
+  },
+  "stats": [
+   {
+    "value": "80+",
+    "label": "Software Projects"
+   },
+   {
+    "value": "99%",
+    "label": "On-time Delivery"
+   },
+   {
+    "value": "6+",
+    "label": "Years Building"
+   },
+   {
+    "value": "0",
+    "label": "Critical Post-Launch Bugs avg."
+   }
+  ],
+  "offers": {
+   "pill": "What We Build",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polygon",
+      {
+       "points": "12 2 2 7 12 12 22 7 12 2"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "2 17 12 22 22 17"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "2 12 12 17 22 12"
+      }
+     ]
+    ]
+   },
+   "title": "Software Development",
+   "highlight": "Services",
+   "text": "From idea to production — every type of software product we specialise in.",
+   "cards": [
+    {
+     "tag": "Web",
+     "title": "Custom Web Applications",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "3",
+         "width": "20",
+         "height": "14",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "8",
+         "y1": "21",
+         "x2": "16",
+         "y2": "21"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "17",
+         "x2": "12",
+         "y2": "21"
+        }
+       ]
+      ]
+     },
+     "text": "Scalable, secure web apps tailored to your exact business logic — from MVPs to enterprise-grade platforms."
+    },
+    {
+     "tag": "ERP",
+     "title": "ERP & CRM Systems",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "ellipse",
+        {
+         "cx": "12",
+         "cy": "5",
+         "rx": "9",
+         "ry": "3"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"
+        }
+       ]
+      ]
+     },
+     "text": "End-to-end business management systems that centralize operations, automate workflows, and give real-time visibility."
+    },
+    {
+     "tag": "Cloud",
+     "title": "Cloud-Native Development",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"
+        }
+       ]
+      ]
+     },
+     "text": "Applications built for AWS, GCP, or Azure from day one — elastic, distributed, and production-hardened."
+    },
+    {
+     "tag": "API",
+     "title": "API Development & Integration",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "4",
+         "y": "4",
+         "width": "16",
+         "height": "16",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "rect",
+        {
+         "x": "9",
+         "y": "9",
+         "width": "6",
+         "height": "6"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "9",
+         "y1": "1",
+         "x2": "9",
+         "y2": "4"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "15",
+         "y1": "1",
+         "x2": "15",
+         "y2": "4"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "9",
+         "y1": "20",
+         "x2": "9",
+         "y2": "23"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "15",
+         "y1": "20",
+         "x2": "15",
+         "y2": "23"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "20",
+         "y1": "9",
+         "x2": "23",
+         "y2": "9"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "20",
+         "y1": "14",
+         "x2": "23",
+         "y2": "14"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "1",
+         "y1": "9",
+         "x2": "4",
+         "y2": "9"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "1",
+         "y1": "14",
+         "x2": "4",
+         "y2": "14"
+        }
+       ]
+      ]
+     },
+     "text": "RESTful and GraphQL APIs that connect your products, third-party services, and data pipelines seamlessly."
+    },
+    {
+     "tag": "Modernisation",
+     "title": "Legacy System Modernisation",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "6",
+         "y1": "3",
+         "x2": "6",
+         "y2": "15"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "18",
+         "cy": "6",
+         "r": "3"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "6",
+         "cy": "18",
+         "r": "3"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M18 9a9 9 0 0 1-9 9"
+        }
+       ]
+      ]
+     },
+     "text": "We migrate outdated codebases to modern stacks without disrupting your business operations."
+    },
+    {
+     "tag": "SaaS",
+     "title": "SaaS Product Engineering",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "16.5",
+         "y1": "9.4",
+         "x2": "7.5",
+         "y2": "4.21"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "3.27 6.96 12 12.01 20.73 6.96"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "22.08",
+         "x2": "12",
+         "y2": "12"
+        }
+       ]
+      ]
+     },
+     "text": "Multi-tenant SaaS products with subscription billing, role-based access, and CI/CD pipelines built to ship fast."
+    }
+   ]
+  },
+  "process": {
+   "pill": "How We Work",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "circle",
+      {
+       "cx": "12",
+       "cy": "12",
+       "r": "3"
+      }
+     ],
+     [
+      "path",
+      {
+       "d": "M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
+      }
+     ]
+    ]
+   },
+   "title": "Our Development",
+   "highlight": "Process",
+   "text": "A proven 6-step process that keeps projects on track and clients informed at every stage.",
+   "steps": [
+    [
+     "Discovery",
+     "Requirements, stakeholder interviews, technical audit"
+    ],
+    [
+     "Architecture",
+     "System design, DB schema, API contracts, tech stack"
+    ],
+    [
+     "Sprints",
+     "2-week agile sprints with demos and client feedback"
+    ],
+    [
+     "QA & Testing",
+     "Unit, integration, load & security testing"
+    ],
+    [
+     "Deployment",
+     "CI/CD pipelines, infra setup, zero-downtime launch"
+    ],
+    [
+     "Support",
+     "Post-launch monitoring, bug fixes, feature iterations"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Tech Stack",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "rect",
+      {
+       "x": "4",
+       "y": "4",
+       "width": "16",
+       "height": "16",
+       "rx": "2",
+       "ry": "2"
+      }
+     ],
+     [
+      "rect",
+      {
+       "x": "9",
+       "y": "9",
+       "width": "6",
+       "height": "6"
+      }
+     ],
+     [
+      "line",
+      {
+       "x1": "9",
+       "y1": "1",
+       "x2": "9",
+       "y2": "4"
+      }
+     ],
+     [
+      "line",
+      {
+       "x1": "15",
+       "y1": "1",
+       "x2": "15",
+       "y2": "4"
+      }
+     ],
+     [
+      "line",
+      {
+       "x1": "9",
+       "y1": "20",
+       "x2": "9",
+       "y2": "23"
+      }
+     ],
+     [
+      "line",
+      {
+       "x1": "15",
+       "y1": "20",
+       "x2": "15",
+       "y2": "23"
+      }
+     ],
+     [
+      "line",
+      {
+       "x1": "20",
+       "y1": "9",
+       "x2": "23",
+       "y2": "9"
+      }
+     ],
+     [
+      "line",
+      {
+       "x1": "20",
+       "y1": "14",
+       "x2": "23",
+       "y2": "14"
+      }
+     ],
+     [
+      "line",
+      {
+       "x1": "1",
+       "y1": "9",
+       "x2": "4",
+       "y2": "9"
+      }
+     ],
+     [
+      "line",
+      {
+       "x1": "1",
+       "y1": "14",
+       "x2": "4",
+       "y2": "14"
+      }
+     ]
+    ]
+   },
+   "title": "Technologies We",
+   "highlight": "Use",
+   "text": "Modern, battle-tested technologies chosen for reliability and long-term maintainability.",
+   "groups": [
+    [
+     "Frontend",
+     [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Vue.js"
+     ]
+    ],
+    [
+     "Backend",
+     [
+      "Node.js",
+      "Django",
+      "Laravel",
+      "Go"
+     ]
+    ],
+    [
+     "Database",
+     [
+      "PostgreSQL",
+      "MongoDB",
+      "Redis",
+      "MySQL"
+     ]
+    ],
+    [
+     "DevOps",
+     [
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "CI/CD"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polyline",
+      {
+       "points": "23 6 13.5 15.5 8.5 10.5 1 18"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "17 6 23 6 23 12"
+      }
+     ]
+    ]
+   },
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "How long does a typical software project take?",
+     "Depending on scope — an MVP takes 6–12 weeks, a mid-size web app 3–5 months, and enterprise platforms 6–12 months. We always define a clear timeline during discovery."
+    ],
+    [
+     "Do you work with clients outside India?",
+     "Yes. We have delivered projects for clients in UK, UAE, and Southeast Asia. We work async-first and schedule overlapping meeting windows for all time zones."
+    ],
+    [
+     "Can you join an existing project mid-way?",
+     "Absolutely. We do thorough code audits before onboarding, provide a clear assessment, and integrate into your existing team and workflow."
+    ],
+    [
+     "Do you provide source code and IP ownership?",
+     "Yes — you own 100% of the source code, IP, and infrastructure. We hand over all credentials, repos, and documentation on project completion."
+    ],
+    [
+     "What engagement models do you offer?",
+     "Fixed-price (for well-defined scopes), Time & Material (for evolving products), and Dedicated Team (monthly retainer with a dedicated dev team)."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Ready to Build Something Great?",
+   "text": "Tell us about your project and we'll get back within 24 hours with a free technical consultation.",
+   "button": "Get a Free Consultation",
+   "href": "/contact"
+  }
+ },
+ "graphic-design": {
+  "hero": {
+   "crumb": "Graphic Designing",
+   "pill": "Graphic Designing",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "path",
+      {
+       "d": "M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"
+      }
+     ],
+     [
+      "line",
+      {
+       "x1": "16",
+       "y1": "8",
+       "x2": "2",
+       "y2": "22"
+      }
+     ],
+     [
+      "line",
+      {
+       "x1": "17.5",
+       "y1": "15",
+       "x2": "9",
+       "y2": "15"
+      }
+     ]
+    ]
+   },
+   "title": "Visuals That Make Your",
+   "highlight": "Brand Unforgettable",
+   "text": "Logo design, brand identity, social media creatives, packaging, motion graphics — everything your brand needs to look world-class and stand out in every market.",
+   "tag": "200+ Design Projects · 48hr Turnaround"
+  },
+  "overview": {
+   "title": "Design That Makes People",
+   "highlight": "Remember You",
+   "paragraphs": [
+    "Your brand is the first thing people judge you by — and they do it in under 3 seconds. We create visual identities and marketing materials that make the right impression instantly, consistently, and memorably.",
+    "From a single social media post to a complete brand overhaul, every design we deliver is purposeful, on-brand, and built for the medium it lives in."
+   ],
+   "checks": [
+    "All source files delivered — you own everything",
+    "First draft within 48 hours for most projects",
+    "2–3 concept directions for logos and branding",
+    "Consistent style that works across print and digital"
+   ],
+   "actions": [
+    {
+     "label": "Start a Design Project",
+     "href": "/contact"
+    }
+   ],
+   "alt": "Graphic Design",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+        }
+       ]
+      ]
+     },
+     "label": "5★ Rated"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polygon",
+        {
+         "points": "13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+        }
+       ]
+      ]
+     },
+     "label": "48hr First Draft"
+    }
+   ]
+  },
+  "stats": [
+   {
+    "value": "200+",
+    "label": "Design Projects Delivered"
+   },
+   {
+    "value": "48hr",
+    "label": "First Draft Turnaround"
+   },
+   {
+    "value": "100%",
+    "label": "Source Files Delivered"
+   },
+   {
+    "value": "5★",
+    "label": "Average Client Rating"
+   }
+  ],
+  "offers": {
+   "pill": "Services",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polygon",
+      {
+       "points": "12 2 2 7 12 12 22 7 12 2"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "2 17 12 22 22 17"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "2 12 12 17 22 12"
+      }
+     ]
+    ]
+   },
+   "title": "Graphic Design",
+   "highlight": "Services",
+   "text": "Branding, print, digital, and motion — every creative service under one roof.",
+   "cards": [
+    {
+     "tag": "Branding",
+     "title": "Brand Identity & Logo",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "8",
+         "x2": "2",
+         "y2": "22"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "17.5",
+         "y1": "15",
+         "x2": "9",
+         "y2": "15"
+        }
+       ]
+      ]
+     },
+     "text": "Logo design, colour palettes, typography, and brand guidelines that give your business a consistent, memorable identity."
+    },
+    {
+     "tag": "Social Media",
+     "title": "Social Media Creatives",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "3",
+         "y": "3",
+         "width": "18",
+         "height": "18",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "8.5",
+         "cy": "8.5",
+         "r": "1.5"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "21 15 16 10 5 21"
+        }
+       ]
+      ]
+     },
+     "text": "Scroll-stopping post designs, stories, reels covers, and ad creatives optimised for Instagram, LinkedIn, and Facebook."
+    },
+    {
+     "tag": "Packaging",
+     "title": "Packaging Design",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "16.5",
+         "y1": "9.4",
+         "x2": "7.5",
+         "y2": "4.21"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "3.27 6.96 12 12.01 20.73 6.96"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "22.08",
+         "x2": "12",
+         "y2": "12"
+        }
+       ]
+      ]
+     },
+     "text": "Product packaging, labels, and box designs that stand out on shelves and reinforce your premium brand positioning."
+    },
+    {
+     "tag": "Collateral",
+     "title": "Marketing Collateral",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "3",
+         "width": "20",
+         "height": "14",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "8",
+         "y1": "21",
+         "x2": "16",
+         "y2": "21"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "17",
+         "x2": "12",
+         "y2": "21"
+        }
+       ]
+      ]
+     },
+     "text": "Brochures, flyers, pitch decks, banners, and all print/digital materials your sales and marketing team needs."
+    },
+    {
+     "tag": "Motion",
+     "title": "Motion Graphics",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "2",
+         "width": "20",
+         "height": "20",
+         "rx": "2.18",
+         "ry": "2.18"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "7",
+         "y1": "2",
+         "x2": "7",
+         "y2": "22"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "17",
+         "y1": "2",
+         "x2": "17",
+         "y2": "22"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "2",
+         "y1": "12",
+         "x2": "22",
+         "y2": "12"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "2",
+         "y1": "7",
+         "x2": "7",
+         "y2": "7"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "2",
+         "y1": "17",
+         "x2": "7",
+         "y2": "17"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "17",
+         "y1": "17",
+         "x2": "22",
+         "y2": "17"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "17",
+         "y1": "7",
+         "x2": "22",
+         "y2": "7"
+        }
+       ]
+      ]
+     },
+     "text": "Animated logos, explainer videos, social media animations, and ad motion creatives that capture attention instantly."
+    },
+    {
+     "tag": "Illustration",
+     "title": "UI Graphics & Illustrations",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M12 19l7-7 3 3-7 7-3-3z"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M2 2l7.586 7.586"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "11",
+         "cy": "11",
+         "r": "2"
+        }
+       ]
+      ]
+     },
+     "text": "Custom icons, illustration sets, infographics, and UI graphics that add personality and clarity to your digital products."
+    }
+   ]
+  },
+  "process": {
+   "pill": "Process",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "circle",
+      {
+       "cx": "12",
+       "cy": "12",
+       "r": "3"
+      }
+     ],
+     [
+      "path",
+      {
+       "d": "M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
+      }
+     ]
+    ]
+   },
+   "title": "Our Design",
+   "highlight": "Process",
+   "text": "Brief to final files — a creative process that keeps you in control at every stage.",
+   "steps": [
+    [
+     "Brief",
+     "Understand brand, audience, goals, and design references"
+    ],
+    [
+     "Mood Board",
+     "Visual direction — colours, typography, style, and tone"
+    ],
+    [
+     "Concepts",
+     "2–3 initial design concepts for your feedback"
+    ],
+    [
+     "Refinement",
+     "Iterate on the chosen concept with your feedback"
+    ],
+    [
+     "Final Files",
+     "Deliver all formats: AI, EPS, SVG, PNG, PDF"
+    ],
+    [
+     "Brand Guide",
+     "Usage guidelines so your brand stays consistent everywhere"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Tools",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polyline",
+      {
+       "points": "16 18 22 12 16 6"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "8 6 2 12 8 18"
+      }
+     ]
+    ]
+   },
+   "title": "Tools We",
+   "highlight": "Use",
+   "text": "Industry-standard Adobe suite and modern design tools for every type of creative work.",
+   "groups": [
+    [
+     "Vector & Brand",
+     [
+      "Adobe Illustrator",
+      "Figma",
+      "CorelDRAW",
+      "Affinity Designer"
+     ]
+    ],
+    [
+     "Photo & Print",
+     [
+      "Adobe Photoshop",
+      "Adobe InDesign",
+      "Lightroom",
+      "Canva Pro"
+     ]
+    ],
+    [
+     "Motion",
+     [
+      "Adobe After Effects",
+      "Premiere Pro",
+      "Rive",
+      "Lottie"
+     ]
+    ],
+    [
+     "Prototyping",
+     [
+      "Figma",
+      "Adobe XD",
+      "ProtoPie",
+      "InVision"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polyline",
+      {
+       "points": "23 6 13.5 15.5 8.5 10.5 1 18"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "17 6 23 6 23 12"
+      }
+     ]
+    ]
+   },
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "What file formats do you deliver?",
+     "We deliver all source files (AI, PSD, INDD) plus all common export formats — SVG, EPS, PNG (transparent), JPG, and PDF (print-ready). You own everything."
+    ],
+    [
+     "How many revision rounds are included?",
+     "Most projects include 2 rounds of revisions per milestone. For logo projects, we present 3 initial concepts and include 3 revision rounds on the chosen direction. Revisions beyond that are handled via a simple hourly rate."
+    ],
+    [
+     "Can you match our existing brand identity?",
+     "Yes. If you have existing brand guidelines, we work within them to create consistent assets. If your guidelines are outdated, we can refresh them as part of the engagement."
+    ],
+    [
+     "Do you do one-off projects or only retainers?",
+     "Both. One-off projects like a logo or brochure are welcome. We also offer monthly design retainers (10, 20, or 40 hours/month) for businesses that need a consistent stream of creatives."
+    ],
+    [
+     "Can you create animated versions of our logo?",
+     "Yes. We create Lottie animations and After Effects-based animated logos for use in video intros, loading screens, and social media — fully optimised for web and mobile use."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Ready to Elevate Your Brand?",
+   "text": "Share your brief and get a design proposal with timeline and pricing within 24 hours.",
+   "button": "Start Your Design Project",
+   "href": "/contact"
+  }
+ },
+ "seo": {
+  "hero": {
+   "crumb": "SEO",
+   "pill": "Search Engine Optimisation",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "circle",
+      {
+       "cx": "11",
+       "cy": "11",
+       "r": "8"
+      }
+     ],
+     [
+      "line",
+      {
+       "x1": "21",
+       "y1": "21",
+       "x2": "16.65",
+       "y2": "16.65"
+      }
+     ]
+    ]
+   },
+   "title": "Rank Higher,",
+   "highlight": "Get Found, Grow",
+   "text": "Technical SEO, content strategy, and link building that puts your business on page one of Google — and keeps it there.",
+   "tag": "3x Average Organic Traffic Growth"
+  },
+  "overview": {
+   "title": "Your Customers Are",
+   "highlight": "Already Searching",
+   "paragraphs": [
+    "93% of online experiences start with a search engine. If your business isn't on the first page, you're invisible. We change that — with technical precision, quality content, and authority-building that Google rewards with rankings.",
+    "We don't chase algorithm tricks. We build sustainable organic visibility that brings you qualified traffic month after month — without paying per click."
+   ],
+   "checks": [
+    "Full technical SEO audit on day one",
+    "Keyword strategy mapped to your buyer journey",
+    "Monthly rank tracking with transparent reporting",
+    "No black-hat tactics — only white-hat, sustainable SEO"
+   ],
+   "actions": [
+    {
+     "label": "Get a Free SEO Audit",
+     "href": "/contact"
+    }
+   ],
+   "alt": "SEO",
+   "badges": [
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "polyline",
+        {
+         "points": "23 6 13.5 15.5 8.5 10.5 1 18"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "17 6 23 6 23 12"
+        }
+       ]
+      ]
+     },
+     "label": "3x Traffic Growth"
+    },
+    {
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "6"
+        }
+       ],
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "2"
+        }
+       ]
+      ]
+     },
+     "label": "Page 1 Rankings"
+    }
+   ]
+  },
+  "stats": [
+   {
+    "value": "3x",
+    "label": "Avg. Organic Traffic Growth"
+   },
+   {
+    "value": "Top 3",
+    "label": "Rankings for target keywords"
+   },
+   {
+    "value": "6mo",
+    "label": "Average to See Results"
+   },
+   {
+    "value": "30+",
+    "label": "SEO Clients Served"
+   }
+  ],
+  "offers": {
+   "pill": "Services",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polygon",
+      {
+       "points": "12 2 2 7 12 12 22 7 12 2"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "2 17 12 22 22 17"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "2 12 12 17 22 12"
+      }
+     ]
+    ]
+   },
+   "title": "SEO",
+   "highlight": "Services",
+   "text": "Comprehensive SEO coverage — technical, content, and authority building under one roof.",
+   "cards": [
+    {
+     "tag": "Technical",
+     "title": "Technical SEO",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "3"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
+        }
+       ]
+      ]
+     },
+     "text": "Site speed, Core Web Vitals, crawlability, structured data, canonical tags — everything Google needs to rank you."
+    },
+    {
+     "tag": "On-Page",
+     "title": "On-Page Optimisation",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "14 2 14 8 20 8"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "13",
+         "x2": "8",
+         "y2": "13"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "17",
+         "x2": "8",
+         "y2": "17"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "10 9 9 9 8 9"
+        }
+       ]
+      ]
+     },
+     "text": "Keyword research, meta tags, heading hierarchy, content optimisation, and internal linking done right."
+    },
+    {
+     "tag": "Off-Page",
+     "title": "Link Building",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+        }
+       ]
+      ]
+     },
+     "text": "White-hat backlink acquisition through outreach, guest posting, and digital PR to build domain authority."
+    },
+    {
+     "tag": "Content",
+     "title": "SEO Content Writing",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "path",
+        {
+         "d": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "14 2 14 8 20 8"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "13",
+         "x2": "8",
+         "y2": "13"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "16",
+         "y1": "17",
+         "x2": "8",
+         "y2": "17"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "10 9 9 9 8 9"
+        }
+       ]
+      ]
+     },
+     "text": "Keyword-targeted blog posts, landing pages, and pillar content that ranks and converts organic traffic."
+    },
+    {
+     "tag": "Audit",
+     "title": "SEO Audit & Strategy",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "18",
+         "y1": "20",
+         "x2": "18",
+         "y2": "10"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "20",
+         "x2": "12",
+         "y2": "4"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "6",
+         "y1": "20",
+         "x2": "6",
+         "y2": "14"
+        }
+       ]
+      ]
+     },
+     "text": "Comprehensive audit of your existing SEO health with a prioritised 90-day roadmap for quick wins and long-term growth."
+    },
+    {
+     "tag": "Local/E-Comm",
+     "title": "Local & E-Commerce SEO",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "2",
+         "y1": "12",
+         "x2": "22",
+         "y2": "12"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+        }
+       ]
+      ]
+     },
+     "text": "Google Business Profile optimisation, local citations, and product/category page SEO for local businesses and online stores."
+    }
+   ]
+  },
+  "process": {
+   "pill": "Process",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "circle",
+      {
+       "cx": "12",
+       "cy": "12",
+       "r": "3"
+      }
+     ],
+     [
+      "path",
+      {
+       "d": "M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
+      }
+     ]
+    ]
+   },
+   "title": "Our SEO",
+   "highlight": "Process",
+   "text": "Audit to reporting — a systematic approach that compounds results month over month.",
+   "steps": [
+    [
+     "SEO Audit",
+     "Full technical, on-page, and backlink audit of current state"
+    ],
+    [
+     "Keyword Research",
+     "Map high-value, low-competition keywords to pages"
+    ],
+    [
+     "Strategy",
+     "90-day roadmap with quick wins and long-term goals"
+    ],
+    [
+     "Implementation",
+     "Technical fixes, on-page updates, content creation"
+    ],
+    [
+     "Link Building",
+     "Outreach, digital PR, and authority-building campaigns"
+    ],
+    [
+     "Reporting",
+     "Monthly rank tracking, traffic analysis, and next-steps"
+    ]
+   ]
+  },
+  "tech": {
+   "pill": "Tools",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polyline",
+      {
+       "points": "16 18 22 12 16 6"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "8 6 2 12 8 18"
+      }
+     ]
+    ]
+   },
+   "title": "Tools We",
+   "highlight": "Use",
+   "text": "Industry-leading SEO tools for auditing, tracking, and growing your organic presence.",
+   "groups": [
+    [
+     "Audit Tools",
+     [
+      "Screaming Frog",
+      "Ahrefs",
+      "SEMrush",
+      "Sitebulb"
+     ]
+    ],
+    [
+     "Keyword Tools",
+     [
+      "Ahrefs",
+      "Google Search Console",
+      "Ubersuggest"
+     ]
+    ],
+    [
+     "Analytics",
+     [
+      "Google Analytics 4",
+      "Search Console",
+      "Looker Studio"
+     ]
+    ],
+    [
+     "Technical",
+     [
+      "PageSpeed Insights",
+      "Schema.org",
+      "GTmetrix",
+      "Cloudflare"
+     ]
+    ]
+   ]
+  },
+  "faq": {
+   "pill": "FAQ",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polyline",
+      {
+       "points": "23 6 13.5 15.5 8.5 10.5 1 18"
+      }
+     ],
+     [
+      "polyline",
+      {
+       "points": "17 6 23 6 23 12"
+      }
+     ]
+    ]
+   },
+   "title": "Common",
+   "highlight": "Questions",
+   "items": [
+    [
+     "How long does SEO take to show results?",
+     "SEO is a long-term investment. Technical fixes and on-page changes can show in 4–8 weeks. Meaningful ranking improvements typically take 3–6 months. Full organic traffic growth takes 6–12 months of consistent effort."
+    ],
+    [
+     "What's included in the monthly SEO retainer?",
+     "Monthly deliverables include: rank tracking report, 2–4 optimised content pieces, ongoing technical fixes, link building outreach, and a strategy call. Scope varies by plan."
+    ],
+    [
+     "Do you guarantee first-page rankings?",
+     "No ethical SEO agency can guarantee rankings — Google's algorithm has 200+ factors. What we guarantee is transparent work, measurable progress, and a strategy backed by data and best practices."
+    ],
+    [
+     "Can you do SEO for an e-commerce site?",
+     "Yes. E-commerce SEO is a specialisation of ours — product page optimisation, category SEO, structured data for rich snippets, site architecture for crawl efficiency, and Google Shopping feeds."
+    ],
+    [
+     "Do you also handle paid search (Google Ads)?",
+     "SEO and PPC are separate services. We focus on organic SEO. For Google Ads, we can recommend trusted partners or we can manage it as an add-on under our Digital Marketing service."
+    ]
+   ]
+  },
+  "cta": {
+   "title": "Ready to Rank on Page One?",
+   "text": "Get a free SEO audit that shows exactly where you stand and what it'll take to outrank your competition.",
+   "button": "Get Free SEO Audit",
+   "href": "/contact"
+  }
+ }
+}

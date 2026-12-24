@@ -1,0 +1,936 @@
+{
+ "projects": {
+  "hero": {
+   "section": "",
+   "pattern": "portfolio",
+   "crumb": "Projects",
+   "pill": "Our Work",
+   "icon": null,
+   "title": "Projects We're",
+   "highlight": "Proud Of",
+   "text": "Real products, real clients, real results. Every project here is a story of a problem solved and a business transformed.",
+   "tag": "12 Projects Delivered"
+  },
+  "stats": [
+   {
+    "value": "12+",
+    "label": "Projects"
+   },
+   {
+    "value": "6+",
+    "label": "Industries"
+   },
+   {
+    "value": "100%",
+    "label": "On-time delivery"
+   },
+   {
+    "value": "50+",
+    "label": "Happy clients"
+   }
+  ],
+  "search": "Search projects, tech, industry…",
+  "categories": [
+   "All",
+   "Web App"
+  ],
+  "items": [
+   {
+    "title": "Design Flick Studio",
+    "letter": "D",
+    "category": "Web App",
+    "year": "2026",
+    "status": "Live",
+    "tagline": "Creative Digital Solutions That Drive Business Growth",
+    "overview": "A modern digital agency website built to showcase marketing, web development, ecommerce, SEO, PPC, and branding services for businesses worldwide.",
+    "tags": [
+     "Digital Marketing",
+     "SEO",
+     "Social Media Marketing",
+     "Google Ads",
+     "+5"
+    ],
+    "results": [
+     [
+      "24/7",
+      "Online Service Accessibility"
+     ]
+    ],
+    "href": "/portfolio/project/6a86a81632c007d8f418d5fd"
+   },
+   {
+    "title": "Omaxe Group",
+    "letter": "O",
+    "category": "Web App",
+    "year": "2026",
+    "status": "Live",
+    "tagline": "Turning Dreams into Reality",
+    "overview": "A modern real estate platform designed to showcase residential and commercial properties, projects, amenities, locations, and investment opportunities.",
+    "tags": [
+     "Real Estate",
+     "Property Development",
+     "Residential",
+     "Commercial",
+     "+4"
+    ],
+    "results": [
+     [
+      "31",
+      "Cities with Property Presence"
+     ]
+    ],
+    "href": "/portfolio/project/6a86a07232c007d8f418c6b1"
+   },
+   {
+    "title": "Bharat Bhagya Vidhata",
+    "letter": "B",
+    "category": "Web App",
+    "year": "2026",
+    "status": "Live",
+    "tagline": "Empowering Communities. Building a Better Tomorrow.",
+    "overview": "A professional social welfare platform created to showcase community initiatives, welfare activities, social awareness programs, and opportunities to contribute to society.",
+    "tags": [
+     "NGO",
+     "Social Welfare",
+     "Community Development",
+     "Charity",
+     "+4"
+    ],
+    "results": [
+     [
+      "24/7",
+      "Online Information Accessibility"
+     ],
+     [
+      "1",
+      "Centralized Social Welfare Platform"
+     ]
+    ],
+    "href": "/portfolio/project/6a869e7432c007d8f418c597"
+   },
+   {
+    "title": "Avatar Sewa Sansthan",
+    "letter": "A",
+    "category": "Web App",
+    "year": "2026",
+    "status": "Live",
+    "tagline": "Serving Society. Empowering Lives.",
+    "overview": "A modern NGO website created to present social welfare activities, community initiatives, organizational information, and ways for people to get involved.",
+    "tags": [
+     "NGO",
+     "Social Services",
+     "Charity",
+     "Community Development",
+     "+4"
+    ],
+    "results": [
+     [
+      "24/7",
+      "Online Information Accessibility"
+     ],
+     [
+      "1",
+      "Centralized NGO Information Platform"
+     ]
+    ],
+    "href": "/portfolio/project/6a86996932c007d8f418c24e"
+   },
+   {
+    "title": "VS Legal Associates",
+    "letter": "V",
+    "category": "Web App",
+    "year": "2026",
+    "status": "Live",
+    "tagline": "Your Trusted Partner for Legal and Tax Services",
+    "overview": "A modern legal and tax consultancy website that helps clients explore legal, taxation, compliance, and corporate services through a professional digital platform.",
+    "tags": [
+     "Legal Services",
+     "Tax Consultancy",
+     "GST",
+     "Income Tax",
+     "+4"
+    ],
+    "results": [
+     [
+      "8+",
+      "Legal & Professional Services"
+     ],
+     [
+      "24/7",
+      "Online Service Accessibility"
+     ]
+    ],
+    "href": "/portfolio/project/6a85ab2d32c007d8f418a8e6"
+   },
+   {
+    "title": "Expert Indians – Portal + App",
+    "letter": "E",
+    "category": "Web App",
+    "year": "2026",
+    "status": "Live",
+    "tagline": "Professional Home Services, Right at Your Doorstep",
+    "overview": "A modern home service platform that makes it easier for customers to discover, book, and manage professional home cleaning services through web and mobile.",
+    "tags": [
+     "Home Cleaning",
+     "Home Services",
+     "Service Booking",
+     "Mobile App",
+     "+4"
+    ],
+    "results": [
+     [
+      "2",
+      "Digital Platforms – Web & Mobile"
+     ],
+     [
+      "24/7",
+      "Online Service Accessibility"
+     ]
+    ],
+    "href": "/portfolio/project/6a85a72732c007d8f418a619"
+   },
+   {
+    "title": "Royal Group – Portal + App",
+    "letter": "R",
+    "category": "Web App",
+    "year": "2026",
+    "status": "Live",
+    "tagline": "A Secure Digital Platform for Modern Financial Management",
+    "overview": "A modern fintech portal and mobile app providing users with a secure and convenient digital platform for accessing financial services.",
+    "tags": [
+     "Fintech",
+     "Financial Services",
+     "Web Portal",
+     "Mobile App",
+     "+3"
+    ],
+    "results": [
+     [
+      "2",
+      "Digital Platforms – Web & Mobile"
+     ],
+     [
+      "100%",
+      "Responsive User Experience"
+     ]
+    ],
+    "href": "/portfolio/project/6a85a28132c007d8f418a5a8"
+   },
+   {
+    "title": "Simply India Holidays Tour & Travels",
+    "letter": "S",
+    "category": "Web App",
+    "year": "2025",
+    "status": "Live",
+    "tagline": "Creating Memorable Journeys Across India & Worldwide",
+    "overview": "A powerful travel management platform for managing tour packages, destinations, bookings, customers, hotels, and travel operations.",
+    "tags": [
+     "Travel Software",
+     "Travel CRM",
+     "Tour Booking",
+     "Tour Packages",
+     "+4"
+    ],
+    "results": [
+     [
+      "2K+",
+      "Happy Travelers"
+     ],
+     [
+      "500+",
+      "Successful Corporate Tours"
+     ]
+    ],
+    "href": "/portfolio/project/6a85a0ba32c007d8f418a4a7"
+   },
+   {
+    "title": "Sky Vision Group Consultancy",
+    "letter": "S",
+    "category": "Web App",
+    "year": "2025",
+    "status": "Live",
+    "tagline": "Empowering You to Build a Winning and Dynamic Team.",
+    "overview": "A modern consultancy platform showcasing multiple professional services with an intuitive interface and easy access to service information and consultation.",
+    "tags": [
+     "Consultancy",
+     "HR Consultancy",
+     "Recruitment",
+     "Event Management",
+     "+4"
+    ],
+    "results": [
+     [
+      "100%",
+      "Responsive Website Experience"
+     ],
+     [
+      "12+",
+      "Professional Services Showcased"
+     ]
+    ],
+    "href": "/portfolio/project/6a859f4732c007d8f418a3f4"
+   },
+   {
+    "title": "The Soul Code Astrologer",
+    "letter": "T",
+    "category": "Web App",
+    "year": "2025",
+    "status": "Live",
+    "tagline": "Discover Your Path Through Astrology",
+    "overview": "A professional astrology website created to present astrology services, consultations, spiritual guidance, and valuable insights through a modern and responsive interface.",
+    "tags": [
+     "Astrology",
+     "Horoscope",
+     "Spirituality",
+     "Astrology Website",
+     "+2"
+    ],
+    "results": [
+     [
+      "100%",
+      "Mobile Responsive Experience"
+     ],
+     [
+      "24/7",
+      "Online Service Accessibility"
+     ]
+    ],
+    "href": "/portfolio/project/6a85969d32c007d8f4189bd8"
+   },
+   {
+    "title": "Holy Home Convent School",
+    "letter": "H",
+    "category": "Web App",
+    "year": "2025",
+    "status": "Live",
+    "tagline": "Shaping Bright Futures with Care & Education",
+    "overview": "A responsive school website showcasing academics, facilities, activities, admissions, events, and important information for students and parents.",
+    "tags": [
+     "School Website",
+     "Education",
+     "React",
+     "Responsive Design",
+     "+2"
+    ],
+    "results": [
+     [
+      "100%",
+      "Mobile Responsive Experience"
+     ],
+     [
+      "1",
+      "Centralized School Information Platform"
+     ]
+    ],
+    "href": "/portfolio/project/6a85929e32c007d8f41897d4"
+   },
+   {
+    "title": "RetailFlow ERP",
+    "letter": "R",
+    "category": "Web App",
+    "year": "2026",
+    "status": "Live",
+    "tagline": "Smart Retail Management. Simplified.",
+    "overview": "A powerful retail ERP platform that streamlines inventory, billing, sales, purchases, and customer management in one centralized system.",
+    "tags": [
+     "React",
+     "Node.js",
+     "MongoDB",
+     "ERP",
+     "+3"
+    ],
+    "results": [
+     [
+      "40%",
+      "Reduction in stock management errors"
+     ],
+     [
+      "3x",
+      "Faster billing and checkout"
+     ]
+    ],
+    "href": "/portfolio/project/6a858fd932c007d8f4189665"
+   }
+  ],
+  "cta": {
+   "title": "Have a Project in Mind?",
+   "text": "Let's add it to this list. Tell us what you need to build.",
+   "actions": [
+    {
+     "label": "Start a Conversation",
+     "href": "/contact"
+    }
+   ]
+  }
+ },
+ "clients": {
+  "hero": {
+   "section": "",
+   "pattern": "clients",
+   "crumb": "Our Clients",
+   "pill": "Our Clients",
+   "icon": {
+    "viewBox": "0 0 24 24",
+    "stroke": true,
+    "strokeWidth": "2",
+    "shapes": [
+     [
+      "polygon",
+      {
+       "points": "12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+      }
+     ]
+    ]
+   },
+   "title": "Trusted by",
+   "highlight": "50+ Businesses",
+   "text": "From early-stage startups to established enterprises — we've helped businesses across 6 industries and 5 countries build better digital products.",
+   "tag": "50+ Clients · 98% Retention Rate"
+  },
+  "stats": [
+   {
+    "value": "50+",
+    "label": "Happy Clients"
+   },
+   {
+    "value": "6+",
+    "label": "Industries"
+   },
+   {
+    "value": "5+",
+    "label": "Countries"
+   },
+   {
+    "value": "98%",
+    "label": "Retention Rate"
+   }
+  ],
+  "portfolio": {
+   "pill": "Client Portfolio",
+   "title": "Businesses We've",
+   "highlight": "Worked With",
+   "text": "Real companies, real results — every client here trusted us with their digital growth.",
+   "cards": [
+    {
+     "name": "RetailFlow Pvt. Ltd.",
+     "industry": "Retail",
+     "work": "ERP System",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "16.5",
+         "y1": "9.4",
+         "x2": "7.5",
+         "y2": "4.21"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "3.27 6.96 12 12.01 20.73 6.96"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "22.08",
+         "x2": "12",
+         "y2": "12"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "name": "SwiftDeliver Logistics",
+     "industry": "Logistics",
+     "work": "Mobile App",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "5",
+         "y": "2",
+         "width": "14",
+         "height": "20",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "18",
+         "x2": "12.01",
+         "y2": "18"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "name": "HireBoard",
+     "industry": "HR Tech",
+     "work": "SaaS Product",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "3",
+         "width": "20",
+         "height": "14",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "8",
+         "y1": "21",
+         "x2": "16",
+         "y2": "21"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "17",
+         "x2": "12",
+         "y2": "21"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "name": "LuxCart India",
+     "industry": "E-Commerce",
+     "work": "Web Development",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "2",
+         "y1": "12",
+         "x2": "22",
+         "y2": "12"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "name": "MediTrack Health",
+     "industry": "Healthcare",
+     "work": "Web App",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "3",
+         "width": "20",
+         "height": "14",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "8",
+         "y1": "21",
+         "x2": "16",
+         "y2": "21"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "17",
+         "x2": "12",
+         "y2": "21"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "name": "BuildWise Construction",
+     "industry": "Construction",
+     "work": "CRM System",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "16.5",
+         "y1": "9.4",
+         "x2": "7.5",
+         "y2": "4.21"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "3.27 6.96 12 12.01 20.73 6.96"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "22.08",
+         "x2": "12",
+         "y2": "12"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "name": "ZenFit Studios",
+     "industry": "Health & Wellness",
+     "work": "Mobile App",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "5",
+         "y": "2",
+         "width": "14",
+         "height": "20",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "18",
+         "x2": "12.01",
+         "y2": "18"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "name": "ClearLaw Associates",
+     "industry": "Legal",
+     "work": "Website + SEO",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "2",
+         "y1": "12",
+         "x2": "22",
+         "y2": "12"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "name": "NovaInterior Designs",
+     "industry": "Interior Design",
+     "work": "UI/UX + Website",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "3",
+         "width": "20",
+         "height": "14",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "8",
+         "y1": "21",
+         "x2": "16",
+         "y2": "21"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "17",
+         "x2": "12",
+         "y2": "21"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "name": "PrimeAgro Solutions",
+     "industry": "Agriculture",
+     "work": "ERP + Mobile",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "line",
+        {
+         "x1": "16.5",
+         "y1": "9.4",
+         "x2": "7.5",
+         "y2": "4.21"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"
+        }
+       ],
+       [
+        "polyline",
+        {
+         "points": "3.27 6.96 12 12.01 20.73 6.96"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "22.08",
+         "x2": "12",
+         "y2": "12"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "name": "UrbanNest Realty",
+     "industry": "Real Estate",
+     "work": "Web Portal",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "circle",
+        {
+         "cx": "12",
+         "cy": "12",
+         "r": "10"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "2",
+         "y1": "12",
+         "x2": "22",
+         "y2": "12"
+        }
+       ],
+       [
+        "path",
+        {
+         "d": "M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "name": "FinBridge Capital",
+     "industry": "Finance",
+     "work": "Dashboard App",
+     "icon": {
+      "viewBox": "0 0 24 24",
+      "stroke": true,
+      "strokeWidth": "2",
+      "shapes": [
+       [
+        "rect",
+        {
+         "x": "2",
+         "y": "3",
+         "width": "20",
+         "height": "14",
+         "rx": "2",
+         "ry": "2"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "8",
+         "y1": "21",
+         "x2": "16",
+         "y2": "21"
+        }
+       ],
+       [
+        "line",
+        {
+         "x1": "12",
+         "y1": "17",
+         "x2": "12",
+         "y2": "21"
+        }
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "industries": {
+   "pill": "Industries",
+   "title": "Industries We",
+   "highlight": "Serve",
+   "tags": [
+    "Retail",
+    "Logistics",
+    "Healthcare",
+    "HR Tech",
+    "E-Commerce",
+    "Construction",
+    "Finance",
+    "Real Estate",
+    "Agriculture",
+    "Legal",
+    "Interior Design",
+    "Wellness"
+   ]
+  },
+  "testimonials": {
+   "pill": "Testimonials",
+   "title": "What Our Clients",
+   "highlight": "Say",
+   "items": [
+    {
+     "quote": "\"Axsem didn't just build software — they understood our business and delivered exactly what we needed. ROI was visible within the first quarter.\"",
+     "initial": "R",
+     "name": "Rajesh Mehta",
+     "role": "CEO, RetailFlow Pvt. Ltd."
+    },
+    {
+     "quote": "\"The app transformed how we operate. Our customers love the live tracking and our team finally has full visibility.\"",
+     "initial": "P",
+     "name": "Priya Sharma",
+     "role": "COO, SwiftDeliver Logistics"
+    },
+    {
+     "quote": "\"We went from Notion chaos to a proper hiring pipeline in one afternoon. It's exactly what a growing startup needs.\"",
+     "initial": "A",
+     "name": "Ankita Joshi",
+     "role": "Head of People, HireBoard"
+    },
+    {
+     "quote": "\"Our old website felt like a bazaar stall. Now it feels like a luxury boutique — and the conversion numbers prove it.\"",
+     "initial": "S",
+     "name": "Sneha Kapoor",
+     "role": "Founder, LuxCart India"
+    }
+   ]
+  },
+  "cta": {
+   "title": "Ready to Join Our Client List?",
+   "text": "Tell us about your project and let's build something great together.",
+   "actions": [
+    {
+     "label": "Start a Conversation",
+     "href": "/contact"
+    }
+   ]
+  }
+ }
+}

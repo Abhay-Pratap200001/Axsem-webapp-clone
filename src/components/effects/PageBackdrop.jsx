@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import { useLocation } from "react-router-dom";
+import LightRibbons from "./LightRibbons.jsx";
 
 const ORANGE = "240,90,40";
 const VIOLET = "142,92,220";
@@ -178,7 +179,9 @@ export default function PageBackdrop() {
       {(scene === network || scene === auras) && (
         <div aria-hidden className={`fx-washes ${scene === auras ? "fx-washes-strong" : ""}`}><span /><span /><span /></div>
       )}
-      <canvas ref={ref} aria-hidden className="pointer-events-none fixed inset-0 -z-10 h-lvh w-full" />
+      {(scene === network || scene === auras) && <LightRibbons />}
+      {/* The dot scenes belong to the dark theme only. */}
+      <canvas ref={ref} aria-hidden className={`pointer-events-none fixed inset-0 -z-10 h-lvh w-full ${scene === network || scene === auras ? "page-dots" : ""}`} />
     </>
   );
 }

@@ -53,3 +53,5 @@ html.dark .fx-hero { background-color: rgb(23 21 44 / 0.75); }
 html.dark .fx-year-mark { -webkit-text-stroke-color: rgb(195 161 242 / 0.18); }
 html.dark .sv-orbit .sv-dot { background-color: #fff; }
 html.dark .sv-orbit .sv-dot:is(:hover, :focus-visible) { background-color: var(--tech); }
+/* The dotted background is for the dark theme only. visibility keeps its size, so it is ready on a theme switch. */
+html:not(.dark) .page-dots { visibility: hidden; }

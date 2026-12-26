@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import { Mesh, Program, Renderer, Triangle } from "ogl";
 import { prefersReducedMotion } from "../../lib/prefersReducedMotion.js";
+import { isLite } from "../../lib/lite.js";
 
 const vertex = `attribute vec2 position; attribute vec2 uv; varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position, 0.0, 1.0); }`;
 const fragment = `precision mediump float; uniform float uTime; varying vec2 vUv;
@@ -20,7 +21,7 @@ export default function Aurora() {
 
   useEffect(() => {
     const el = host.current;
-    if (prefersReducedMotion()) return;
+    if (prefersReducedMotion() || isLite()) return;
     let renderer;
     try {
       // Half resolution is enough for a soft blur and keeps phones cool.
@@ -63,5 +64,5 @@ export default function Aurora() {
     };
   }, []);
 
-  return <div ref={host} aria-hidden className="pointer-events-none absolute inset-0" />;
+  return <div ref={host} aria-hidden className={`pointer-events-none absolute inset-0 ${isLite() ? "aurora-still" : ""}`} />;
 }

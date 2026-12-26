@@ -5,9 +5,10 @@ import { Check, X } from "lucide-react";
 import SectionHeading from "../../ui/SectionHeading.jsx";
 import Button from "../../ui/Button.jsx";
 import { pricing } from "../../../data/pricing.js";
-import { SITE, linkProps } from "../../../data/nav.js";
+import { linkProps } from "../../../data/nav.js";
 import { cn } from "../../../lib/cn.js";
 import TapPill from "../../ui/TapPill.jsx";
+import MeltSwap from "../../ui/MeltSwap.jsx";
 
 const promises = ["Fixed-price contracts — no surprise invoices", "Detailed scope document before we start", "Unlimited revisions until you're 100% happy", "Full source code ownership on delivery"];
 
@@ -19,7 +20,7 @@ function Price({ price }) {
 
 export default function Pricing() {
   const [active, setActive] = useState(pricing[0].category);
-  const { plans } = pricing.find((p) => p.category === active);
+  const plansFor = (category) => pricing.find((p) => p.category === category).plans;
 
   return (
     <section className="relative overflow-hidden bg-mist py-24">
@@ -36,28 +37,32 @@ export default function Pricing() {
           ))}
         </div>
         {/* Cards are keyed by position so the prices can roll from one category to the next. */}
+        <MeltSwap value={active}>
+          {(shown) => (
         <div className="grid items-stretch gap-6 lg:grid-cols-3">
-          {plans.map((plan, i) => (
+          {plansFor(shown).map((plan, i) => (
             <motion.article key={i} initial={{ opacity: 0, y: 80, rotateY: -35 }} whileInView={{ opacity: 1, y: 0, rotateY: 0 }} whileHover={{ y: -12 }} viewport={{ once: true, amount: 0.2 }} transition={{ type: "spring", stiffness: 100, damping: 15, delay: i * 0.1 }} style={{ transformPerspective: 1100 }} className={cn("card fx-plan relative flex flex-col p-8", plan.highlight && "fx-plan-popular shadow-xl shadow-brand/20")}>
-              <span key={`sweep-${active}`} aria-hidden className="fx-sweep" style={{ animationDelay: `${i * 0.12}s` }} />
+              <span key={`sweep-${shown}`} aria-hidden className="fx-sweep" style={{ animationDelay: `${i * 0.12}s` }} />
               {plan.tag && <p className="fx-pulse absolute -top-3.5 left-8 rounded-full bg-brand px-4 py-1 text-xs font-bold uppercase text-white">{plan.tag}</p>}
               <h3 className="text-sm font-bold uppercase tracking-widest text-violet">{plan.name}</h3>
               <p className="mt-3 font-display text-4xl font-extrabold"><Price price={plan.price} /><span className="ml-2 text-sm font-medium text-muted">{plan.per}</span></p>
               <p className="mt-3 text-sm text-muted">{plan.desc}</p>
-              <ul key={active} className="my-6 grow space-y-3 text-sm">
-                {plan.features.map(({ text, yes }, f) => (
-                  <motion.li key={text} initial={{ opacity: 0, x: -24 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.08 + f * 0.05 }}>
+              <ul key={shown} className="my-6 grow space-y-3 text-sm">
+                {plan.features.map(({ text, yes }) => (
+                  <li key={text}>
                     <span className={cn("flex gap-3", !yes && "text-muted line-through opacity-60")}>
                     {yes ? <Check className="size-5 shrink-0 text-brand" /> : <X className="size-5 shrink-0" />}
                     {text}{!yes && <span className="sr-only">(not included)</span>}
                     </span>
-                  </motion.li>
+                  </li>
                 ))}
               </ul>
               <Button {...linkProps(plan.path)} variant={plan.highlight ? "primary" : "outline"}>{plan.cta}</Button>
             </motion.article>
           ))}
         </div>
+          )}
+        </MeltSwap>
         <ul className="mt-10 flex flex-wrap justify-center gap-x-8 gap-y-3 text-sm font-semibold">
           {promises.map((p) => <li key={p} className="flex items-center gap-2"><Check className="size-4 text-brand" />{p}</li>)}
         </ul>
@@ -68,7 +73,7 @@ export default function Pricing() {
           </div>
           <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
             <Button {...linkProps("/contact")}>Get a Custom Quote</Button>
-            <Button href={`${SITE}/packages`} variant="outline">See All Packages</Button>
+            <Button {...linkProps("/packages")} variant="outline">See All Packages</Button>
           </div>
         </div>
       </div>

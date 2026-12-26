@@ -1,0 +1,70 @@
+.ts { display: grid; gap: 16px; max-width: 64rem; margin: 0 auto; }
+.ts-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.ts-tab { position: relative; display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 1rem; border: 1px solid rgb(var(--fg, 255 255 255) / 0.12); background: rgb(var(--fg, 255 255 255) / 0.05); font-size: 0.875rem; font-weight: 700; cursor: pointer; transition: background 0.3s, translate 0.3s, border-color 0.3s; }
+.ts-tab:hover { translate: 4px 0; border-color: rgb(var(--fg, 255 255 255) / 0.3); }
+.ts-tab-on { border-color: transparent; background: transparent; }
+.ts-count { display: none; min-width: 1.6rem; padding: 1px 6px; border-radius: 99px; background: rgb(var(--fg, 255 255 255) / 0.14); font-size: 11px; text-align: center; }
+.ts-timer { position: absolute; left: 14px; right: 14px; bottom: 5px; height: 2px; border-radius: 9px; background: rgb(255 255 255 / 0.75); transform-origin: left; }
+
+/* A fixed height, so changing group never moves the page. */
+.ts-panel { position: relative; overflow: hidden; height: 27rem; padding: 20px; border-radius: 1.75rem; border: 1px solid rgb(var(--fg, 255 255 255) / 0.14); background: rgb(var(--fg, 255 255 255) / 0.045); perspective: 900px; }
+.ts-glow { position: absolute; right: -20%; top: -45%; width: 75%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--tint) 45%, transparent), transparent 68%); transition: background 0.6s; pointer-events: none; }
+.ts-head { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.ts-head-icon { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: color-mix(in srgb, var(--tint) 28%, transparent); border: 1px solid color-mix(in srgb, var(--tint) 60%, transparent); }
+.ts-mark { position: absolute; right: -10px; top: -14px; width: 150px; height: 150px; stroke-width: 1; opacity: 0.08; pointer-events: none; }
+/* The cards share whatever room the panel has, so no group leaves it half empty. */
+.ts-panel > div:not(.ts-glow) { display: flex; flex-direction: column; height: 100%; }
+.ts-grid { position: relative; display: grid; flex: 1; grid-auto-rows: minmax(0, 1fr); grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.ts-grid-2, .ts-grid-3 { grid-template-columns: minmax(0, 1fr); }
+.ts-tile { position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 8px; height: 100%; padding: 14px; overflow: hidden; border-radius: 1.1rem; border: 1px solid rgb(var(--fg, 255 255 255) / 0.13); background: linear-gradient(150deg, color-mix(in srgb, var(--c) 16%, transparent), rgb(var(--fg, 255 255 255) / 0.04) 60%); transition: translate 0.3s, border-color 0.3s, box-shadow 0.3s; }
+.ts-tile::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--c); transform: scaleX(0.18); transform-origin: left; transition: transform 0.4s; }
+.ts-tile:hover { translate: 0 -6px; border-color: color-mix(in srgb, var(--c) 70%, transparent); box-shadow: 0 18px 36px -18px var(--c); }
+.ts-tile:hover::after { transform: scaleX(1); }
+.ts-badge { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 13px; background: color-mix(in srgb, var(--c) 17%, #14122b); border: 1px solid color-mix(in srgb, var(--c) 45%, transparent); color: var(--c); font-size: 26px; transition: scale 0.3s, box-shadow 0.3s; }
+.ts-tile:hover .ts-badge { scale: 1.14; box-shadow: 0 0 24px -4px var(--c); }
+
+/* Every mark keeps moving, each in the way that suits it. */
+.ti-spin { animation: ti-spin 9s linear infinite; }
+.ti-float { animation: ti-float 2.6s ease-in-out infinite alternate; }
+.ti-sway { animation: ti-sway 2.4s ease-in-out infinite alternate; }
+.ti-beat { animation: ti-beat 1.6s ease-in-out infinite; }
+@keyframes ti-spin { to { rotate: 360deg; } }
+@keyframes ti-float { from { translate: 0 2px; } to { translate: 0 -4px; } }
+@keyframes ti-sway { from { rotate: -11deg; } to { rotate: 11deg; } }
+@keyframes ti-beat { 50% { scale: 1.2; } }
+
+/* The heading, with technologies drifting around it. */
+.ph { position: relative; margin-bottom: 8px; }
+.ph-line { display: block; width: 9rem; height: 4px; margin: -1.5rem auto 2.5rem; border-radius: 9px; background: linear-gradient(90deg, transparent, #f05a28, #a855f7, transparent); }
+.ph-spot, .ph-ring { display: none; }
+@media (min-width: 900px) {
+  .ph { padding-top: 12px; }
+  .ph-spot { display: block; position: absolute; translate: -50% -30%; }
+  .ph-ring { display: block; position: absolute; left: 50%; top: 34%; width: 26rem; height: 9rem; border: 1px dashed rgb(var(--fg, 255 255 255) / 0.14); border-radius: 50%; translate: -50% -50%; pointer-events: none; }
+  .ph-ring-wide { width: 40rem; height: 13rem; border-color: rgb(var(--fg, 255 255 255) / 0.08); }
+}
+.ph-bubble { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--c) 45%, transparent); background: color-mix(in srgb, var(--c) 13%, #14122b); color: var(--c); font-size: 22px; box-shadow: 0 0 28px -8px var(--c); animation: ph-drift 3.6s ease-in-out infinite alternate; }
+@keyframes ph-drift { from { translate: 0 5px; } to { translate: 0 -9px; } }
+@media (prefers-reduced-motion: reduce) { .ti-spin, .ti-float, .ti-sway, .ti-beat, .ph-bubble { animation: none; } }
+
+.ts-name { font-family: var(--font-display); font-size: 0.9rem; font-weight: 700; line-height: 1.25; }
+
+@media (min-width: 640px) {
+  .ts-tabs { display: flex; flex-wrap: wrap; justify-content: center; }
+  .ts-panel { height: 20.5rem; padding: 26px; }
+  .ts-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ts-grid-3, .ts-grid-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+  .ts { grid-template-columns: 17rem 1fr; gap: 24px; }
+  .ts-tabs { display: flex; flex-direction: column; flex-wrap: nowrap; justify-content: space-between; }
+  .ts-tab { flex: 1; }
+  .ts-count { display: block; }
+}
+
+/* Two technologies get a tall card each, so their marks are large and centred. */
+@media (min-width: 640px) {
+  .ts-grid-2 .ts-tile { align-items: center; justify-content: center; gap: 18px; }
+  .ts-grid-2 .ts-badge { width: 92px; height: 92px; border-radius: 26px; font-size: 52px; }
+  .ts-grid-2 .ts-name { font-size: 1.15rem; }
+}

@@ -1,11 +1,10 @@
 import { useEffect, useRef } from "react";
-import { prefersReducedMotion } from "../../lib/prefersReducedMotion.js";
 
 const GAP = 34;
 const ORANGE = [240, 90, 40];
 const VIOLET = [142, 92, 220];
 
-/** A rolling sea of dots on a 2D canvas. Dots near the mouse rise and light up. */
+/** A still sea of dots on a 2D canvas. */
 export default function DotWaves({ className }) {
   const ref = useRef(null);
 
@@ -14,11 +13,9 @@ export default function DotWaves({ className }) {
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
     const host = canvas.parentElement;
-    const still = prefersReducedMotion();
     const mouse = { x: -999, y: -999 };
     let width = 0;
     let height = 0;
-    let frame = 0;
 
     const draw = (time) => {
       const t = time / 1000;
@@ -46,42 +43,11 @@ export default function DotWaves({ className }) {
       canvas.width = width * ratio;
       canvas.height = height * ratio;
       ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-      if (still) draw(0);
+      draw(0);
     };
-    const move = (e) => {
-      const box = canvas.getBoundingClientRect();
-      mouse.x = e.clientX - box.left;
-      mouse.y = e.clientY - box.top;
-    };
-    const leave = () => { mouse.x = -999; mouse.y = -999; };
-
-    // About 30 frames a second is enough for a slow swell.
-    let last = 0;
-    const loop = (time) => {
-      if (time - last > 32) {
-        last = time;
-        draw(time);
-      }
-      frame = requestAnimationFrame(loop);
-    };
-
     const sizeObserver = new ResizeObserver(resize);
     sizeObserver.observe(host);
-    const viewObserver = new IntersectionObserver(([entry]) => {
-      cancelAnimationFrame(frame);
-      if (entry.isIntersecting && !still) frame = requestAnimationFrame(loop);
-    });
-    viewObserver.observe(host);
-    host.addEventListener("pointermove", move);
-    host.addEventListener("pointerleave", leave);
-
-    return () => {
-      cancelAnimationFrame(frame);
-      sizeObserver.disconnect();
-      viewObserver.disconnect();
-      host.removeEventListener("pointermove", move);
-      host.removeEventListener("pointerleave", leave);
-    };
+    return () => sizeObserver.disconnect();
   }, []);
 
   return <canvas ref={ref} aria-hidden className={`pointer-events-none absolute inset-0 size-full ${className ?? ""}`} />;

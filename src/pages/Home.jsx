@@ -1,17 +1,20 @@
+import { later } from "../components/ui/later.jsx";
 import Hero from "../components/sections/home/Hero.jsx";
-import Intro from "../components/sections/home/Intro.jsx";
-import Services from "../components/sections/home/Services.jsx";
-import Expertise from "../components/sections/home/Expertise.jsx";
-import Products from "../components/sections/home/Products.jsx";
-import Pricing from "../components/sections/home/Pricing.jsx";
-import TeamPreview from "../components/sections/home/TeamPreview.jsx";
-import Projects from "../components/sections/home/Projects.jsx";
-import Clients from "../components/sections/home/Clients.jsx";
-import Faq from "../components/sections/home/Faq.jsx";
-import WhyUs from "../components/sections/home/WhyUs.jsx";
-import Journal from "../components/sections/home/Journal.jsx";
-import Values from "../components/sections/shared/Values.jsx";
-import CtaSection from "../components/sections/shared/CtaSection.jsx";
+
+// Each of these is loaded and animated only when you scroll to it.
+const Intro = later(() => import("../components/sections/home/Intro.jsx"), 1700);
+const Values = later(() => import("../components/sections/shared/Values.jsx"), 600);
+const CtaSection = later(() => import("../components/sections/shared/CtaSection.jsx"), 900);
+const Services = later(() => import("../components/sections/home/Services.jsx"), 1100);
+const Expertise = later(() => import("../components/sections/home/Expertise.jsx"), 1200);
+const Products = later(() => import("../components/sections/home/Products.jsx"), 1100);
+const Pricing = later(() => import("../components/sections/home/Pricing.jsx"), 1100);
+const TeamPreview = later(() => import("../components/sections/home/TeamPreview.jsx"), 500);
+const Projects = later(() => import("../components/sections/home/Projects.jsx"), 900);
+const Clients = later(() => import("../components/sections/home/Clients.jsx"), 700);
+const Faq = later(() => import("../components/sections/home/Faq.jsx"), 800);
+const WhyUs = later(() => import("../components/sections/home/WhyUs.jsx"), 700);
+const Journal = later(() => import("../components/sections/home/Journal.jsx"), 700);
 
 export default function Home() {
   return (

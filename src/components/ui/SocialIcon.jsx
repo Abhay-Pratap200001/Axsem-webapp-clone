@@ -11,9 +11,10 @@ const paths = {
 
 export default function SocialIcon({ name, href, label = name, className = "" }) {
   const external = href.startsWith("http") ? { target: "_blank", rel: "noreferrer" } : {};
+  const Tag = href ? "a" : "span";
   return (
-    <a href={href} aria-label={label} title={label} className={`grid size-10 place-items-center rounded-full border border-current/20 transition hover:-translate-y-1 hover:border-brand hover:bg-brand hover:text-white ${className}`} {...external}>
+    <Tag href={href || undefined} aria-label={label} title={label} className={`grid size-10 place-items-center rounded-full border border-current/20 transition hover:-translate-y-1 hover:border-brand hover:bg-brand hover:text-white ${className}`} {...external}>
       <svg viewBox="0 0 24 24" className="size-4" fill="currentColor" fillRule="evenodd" aria-hidden><path d={paths[name]} /></svg>
-    </a>
+    </Tag>
   );
 }

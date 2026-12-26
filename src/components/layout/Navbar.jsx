@@ -6,10 +6,9 @@ import TopBar from "./TopBar.jsx";
 import DesktopMenu from "./DesktopMenu.jsx";
 import MobileMenu from "./MobileMenu.jsx";
 import ThemeToggle from "../ui/ThemeToggle.jsx";
-import { SITE } from "../../data/nav.js";
 import Magnetic from "../ui/Magnetic.jsx";
 
-const partner = `${SITE}/partner/register`;
+const partner = "/partner/register";
 const partnerClass = "whitespace-nowrap rounded-full border border-brand px-4 py-2 text-[13px] font-semibold text-brand transition hover:bg-brand hover:text-white";
 
 export default function Navbar() {
@@ -36,7 +35,7 @@ export default function Navbar() {
           <DesktopMenu />
           <div className="flex items-center gap-3">
             <ThemeToggle />
-            <Magnetic className="hidden sm:block"><a href={partner} className={`${partnerClass} inline-block`}>Partner With Us</a></Magnetic>
+            <Magnetic className="hidden sm:block"><Link to={partner} className={`${partnerClass} inline-block`}>Partner With Us</Link></Magnetic>
             <button type="button" className="grid size-11 cursor-pointer place-items-center rounded-full bg-ink text-white xl:hidden" onClick={() => setOpenOn(open ? null : pathname)} aria-expanded={open} aria-controls="mobile-menu" aria-label={open ? "Close menu" : "Open menu"}>
               {open ? <X className="size-5" /> : <Menu className="size-5" />}
             </button>
@@ -47,7 +46,7 @@ export default function Navbar() {
         {open && (
           <motion.div id="mobile-menu" data-lenis-prevent initial={{ opacity: 0, y: -12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -12 }} className="card mx-3 mt-2 max-h-[75dvh] overflow-y-auto p-3 pt-5 xl:hidden">
             <MobileMenu onNavigate={() => setOpenOn(null)} />
-            <a href={partner} className={`${partnerClass} mt-3 block py-3 text-center sm:hidden`}>Partner With Us</a>
+            <Link to={partner} className={`${partnerClass} mt-3 block py-3 text-center sm:hidden`}>Partner With Us</Link>
           </motion.div>
         )}
       </AnimatePresence>

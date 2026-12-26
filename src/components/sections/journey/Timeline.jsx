@@ -6,6 +6,7 @@ import { gsap } from "gsap";
 import { Trophy } from "lucide-react";
 import { milestones } from "../../../data/journey.js";
 import { cn } from "../../../lib/cn.js";
+import LiquidHeart from "../../ui/LiquidHeart.jsx";
 
 // The year counts up to its value when it comes into view.
 function Year({ year }) {
@@ -81,6 +82,7 @@ export default function Timeline() {
         })}
       </ol>
       <p ref={endRef} className="mt-16 animate-float text-center text-lg italic text-muted">The story continues…</p>
+      <div className="mt-4 text-center"><LiquidHeart id="page:journey" label="our journey" className="lh-inline mx-auto" /></div>
     </section>
   );
 }

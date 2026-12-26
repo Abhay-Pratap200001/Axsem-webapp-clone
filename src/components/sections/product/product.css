@@ -12,7 +12,7 @@
 .pd-side { display: flex; flex-direction: column; justify-content: center; gap: 4px; padding: 10px 8px; border-right: 1px solid rgb(255 255 255 / 0.1); }
 .pd-side-btn { position: relative; display: grid; place-items: center; width: 34px; height: 28px; border-radius: 9px; color: rgb(255 255 255 / 0.65); cursor: pointer; }
 .pd-side-btn[aria-pressed="true"] { color: #fff; }
-.pd-pick { position: absolute; inset: 0; border-radius: 9px; background: linear-gradient(135deg, #f05a28, #6b3fa0); }
+.pd-pick { position: absolute; inset: 0; border-radius: 9px; background: linear-gradient(90deg, #f05a28, #e63b2a); }
 .pd-stage { position: relative; flex: 1; display: grid; place-items: center; padding: 22px; perspective: 800px; }
 .pd-slide { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
 .pd-slide-icon { display: grid; place-items: center; width: 76px; height: 76px; border-radius: 22px; background: linear-gradient(135deg, #f05a28, #8e5cdc); box-shadow: 0 0 34px rgb(240 90 40 / 0.5); }
@@ -88,10 +88,10 @@ html.dark .pd-plan ul { color: #c3c0e0; }
 
 /* Words and letters arriving. Each product page picks one style. */
 .wd-word { display: inline-block; }
-.wd { display: inline-block; opacity: 0; transition: opacity 0.5s, translate 0.6s cubic-bezier(0.2, 1.6, 0.4, 1), rotate 0.6s, scale 0.6s cubic-bezier(0.2, 1.6, 0.4, 1), filter 0.6s; transition-delay: calc(var(--i) * 28ms); }
+.wd { display: inline-block; opacity: 0; transition: opacity 0.5s, translate 0.6s cubic-bezier(0.2, 1.6, 0.4, 1), rotate 0.6s, scale 0.6s cubic-bezier(0.2, 1.6, 0.4, 1); transition-delay: calc(var(--i) * 28ms); }
 .wd-letter { transition-delay: calc(var(--i) * 34ms); }
-.wds.wds-in .wd { opacity: 1; translate: 0 0; rotate: 0deg; scale: 1; filter: blur(0); }
-.wds-blur .wd { filter: blur(9px); translate: 0 6px; }
+.wds.wds-in .wd { opacity: 1; translate: 0 0; rotate: 0deg; scale: 1; }
+.wds-blur .wd { translate: 0 6px; }
 .wds-rise .wd { translate: 0 1.1em; rotate: 9deg; }
 .wds-pop .wd { scale: 0; }
 .wds-drop .wd { translate: 0 -1.2em; rotate: -14deg; }

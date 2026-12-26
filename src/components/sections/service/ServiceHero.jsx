@@ -1,14 +1,12 @@
 import SvgIcon from "../../ui/SvgIcon.jsx";
 import { Link, useParams } from "react-router-dom";
-import { useRef } from "react";
+import { Fragment, useRef } from "react";
 import { motion, useMotionTemplate, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform } from "motion/react";
 import { ChevronRight, House } from "lucide-react";
-import Aurora from "../../effects/Aurora.jsx";
-import ParticleField from "../../effects/ParticleField.jsx";
 import ServiceOrbit from "./ServiceOrbit.jsx";
 import HeroPattern from "../../effects/HeroPattern.jsx";
 import Words from "../../ui/Words.jsx";
-import FollowText from "../../effects/FollowText.jsx";
+import SplitHeading from "../../ui/SplitHeading.jsx";
 
 const rise = (delay) => ({ initial: { opacity: 0, y: 18 }, animate: { opacity: 1, y: 0 }, transition: { delay, duration: 0.6, ease: [0.4, 0, 0.2, 1] } });
 
@@ -47,9 +45,8 @@ export default function ServiceHero({ hero, orbit }) {
   return (
     <section ref={ref} onPointerMove={look} onPointerLeave={rest} className="sv-hero">
       <div className="sv-hero-bg" aria-hidden>
-        <Aurora />
+        <span className="aurora-still absolute inset-0" />
         <HeroPattern variant={hero.pattern ?? slug} />
-        <ParticleField />
         <motion.span className="absolute inset-0" style={{ background: spotlight }} />
         {shapes.map((shape, i) => <span key={shape} className={`fx-shape absolute ${shape}`} style={{ animationDuration: `${6 + i * 1.3}s` }} />)}
       </div>
@@ -58,11 +55,12 @@ export default function ServiceHero({ hero, orbit }) {
           <nav aria-label="Breadcrumb" className="sv-crumbs">
             <Link to="/" className="sv-crumb"><House className="size-3.5" />Home</Link>
             {hero.section !== "" && <><ChevronRight className="sv-crumb-sep" /><span className="sv-crumb sv-crumb-on">{hero.section ?? "Services"}</span></>}
-            <ChevronRight className="sv-crumb-sep" />
-            <span className="sv-crumb sv-crumb-on" aria-current="page">{hero.crumb}</span>
+            {(hero.crumbs ?? [hero.crumb]).map((crumb, i, all) => (
+              <Fragment key={crumb}><ChevronRight className="sv-crumb-sep" /><span className="sv-crumb sv-crumb-on" aria-current={i === all.length - 1 ? "page" : undefined}>{crumb}</span></Fragment>
+            ))}
           </nav>
           <motion.p {...rise(0.1)} className="sv-hero-pill fx-shine">{hero.icon && <SvgIcon icon={hero.icon} className="size-3.5" />}{hero.pill}</motion.p>
-          <FollowText text={hero.title} highlight={hero.highlight} after={hero.after} className="sv-title" />
+          <SplitHeading as="h1" by="flip" text={hero.title} highlight={hero.highlight} after={hero.after} className="sv-title" />
           <motion.p {...rise(0.35)} className="sv-subtitle"><Words text={hero.text} /></motion.p>
           <motion.div {...rise(0.5)} className="sv-tag-row">
             <span className="sv-tag">{hero.tag}</span>

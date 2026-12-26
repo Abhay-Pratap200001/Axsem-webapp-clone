@@ -6,22 +6,28 @@ import SiteLink from "./SiteLink.jsx";
 import { isActive } from "../../lib/menu.js";
 import { menu } from "../../data/nav.js";
 import { cn } from "../../lib/cn.js";
+import TapPill from "../ui/TapPill.jsx";
 
 export default function MobileMenu({ onNavigate }) {
   const { pathname } = useLocation();
   const [expanded, setExpanded] = useState(() => menu.find((m) => !m.path && isActive(m, pathname))?.name);
   const [listRef] = useAutoAnimate();
-  const row = "flex w-full items-center justify-between rounded-2xl px-4 py-3 text-left font-semibold";
+  const row = "relative isolate flex w-full items-center justify-between rounded-2xl px-4 py-3 text-left font-semibold";
+
+  // The pill sits on the open group, or else on the page you are on.
+  const chosen = expanded ?? menu.find((m) => isActive(m, pathname))?.name;
+  const pill = (name) => chosen === name && <TapPill id="mobile-pill" className="absolute inset-0 -z-10 rounded-2xl bg-brand/12" />;
 
   return (
     <ul ref={listRef}>
       {menu.map((entry) => (
         <li key={entry.name}>
           {entry.path ? (
-            <SiteLink path={entry.path} onClick={onNavigate} className={cn(row, isActive(entry, pathname) && "bg-mist text-brand")}>{entry.name}</SiteLink>
+            <SiteLink path={entry.path} onClick={onNavigate} className={cn(row, chosen === entry.name && "text-brand")}>{pill(entry.name)}{entry.name}</SiteLink>
           ) : (
             <>
               <button type="button" className={cn(row, "cursor-pointer", expanded === entry.name && "text-brand")} aria-expanded={expanded === entry.name} onClick={() => setExpanded(expanded === entry.name ? null : entry.name)}>
+                {pill(entry.name)}
                 {entry.name}
                 <ChevronDown className={cn("size-4 transition-transform", expanded === entry.name && "rotate-180")} />
               </button>

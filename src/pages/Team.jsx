@@ -1,11 +1,14 @@
+import { later } from "../components/ui/later.jsx";
 import { lazy, Suspense, useState } from "react";
 import { useInView } from "react-intersection-observer";
 import SplitHeading from "../components/ui/SplitHeading.jsx";
 import PageHero from "../components/sections/shared/PageHero.jsx";
-import TeamGrid from "../components/sections/team/TeamGrid.jsx";
 import Reveal from "../components/ui/Reveal.jsx";
 import Button from "../components/ui/Button.jsx";
-import { SITE } from "../data/nav.js";
+import { linkProps } from "../data/nav.js";
+
+// Each of these is loaded and animated only when you scroll to it.
+const TeamGrid = later(() => import("../components/sections/team/TeamGrid.jsx"), 1200);
 
 const MeshBackdrop = lazy(() => import("../components/effects/MeshBackdrop.jsx"));
 
@@ -25,7 +28,7 @@ export default function Team() {
             <div className="relative">
             <SplitHeading text="Want to Join Our Team?" by="chars" className="text-3xl font-extrabold drop-shadow-lg" />
             <p className="mx-auto mt-3 max-w-xl text-white/85">We&apos;re always looking for talented individuals. Check out our open positions and become part of something great.</p>
-            <Button href={`${SITE}/about/careers`} className="fx-shine mt-7">View Careers</Button>
+            <Button {...linkProps("/about/careers")} className="fx-shine mt-7">View Careers</Button>
             </div>
           </div>
         </Reveal>

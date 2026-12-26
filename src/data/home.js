@@ -5,6 +5,10 @@ import cloud from "../assets/images/cloud.svg";
 import design from "../assets/images/design.svg";
 import analytics from "../assets/images/analytics.svg";
 import code from "../assets/images/code.svg";
+import teamCollab from "../assets/images/team-collab.svg";
+import growth from "../assets/images/growth.svg";
+import travel from "../assets/images/travel.svg";
+import founding from "../assets/images/founding.svg";
 import designFlick from "../assets/images/project-design-flick.svg";
 import omaxe from "../assets/images/project-omaxe.svg";
 import bharat from "../assets/images/project-bharat.svg";
@@ -87,3 +91,19 @@ export const posts = [
   { title: "Best Practices for Ensuring Seamless Software Performance", meta: "Axsem · Aug 18, 2026", image: code, path: "/blog-detail/best-practices-for-ensuring-seamless-software-performance" },
   { title: "The Art of Graphic Design: Transforming Brands with Creativity and Innovation", meta: "Axsem · Aug 18, 2026", image: workspace, path: "/blog-detail/the-art-of-graphic-design:-transforming-brands-with-creativity-and-innovation" },
 ];
+
+/** Illustrations for the cards that have no picture of their own, keyed by card title. */
+export const productImages = {
+  "CRM Software": analytics,
+  "LMS System": teamCollab,
+  "Ecommerce Platform": mobile,
+  "Real Estate Platform": founding,
+  "HR & Payroll System": growth,
+  "School Management System": design,
+  "Tour Booking Platform": travel,
+  "AI Solutions": code,
+  "NGO Management System": cloud,
+  "Offline & Online Tuition Software": workspace,
+  "Attendance System": analytics,
+};
+export const reasonImages = [founding, workspace, teamCollab, code, growth, travel];

@@ -1,0 +1,18 @@
+/* The whole "Our Process" section takes the chosen group's colours. */
+.ex { background-color: var(--bg); color: var(--text); transition: background-color 0.6s ease, color 0.1s linear 0.25s; }
+.ex h2 { color: inherit; }
+/* Only where the letters are already clipped, or the gradient paints a solid box. */
+.ex h2 .text-gradient:not(:has(.char)), .ex h2 .text-gradient .char { background-image: linear-gradient(90deg, var(--from), var(--to)); }
+.ex-track { background: rgb(var(--fg) / 0.14); }
+.ex .fx-step { background-color: rgb(var(--fg) / 0.06); }
+.ex .fx-step-number { color: rgb(var(--fg) / 0.45); }
+.ex .fx-step:hover .fx-step-number { color: var(--text); }
+.ex-chip { border-color: rgb(var(--fg) / 0.16); background: rgb(var(--fg) / 0.06); color: rgb(var(--fg) / 0.85); }
+.ex-chip:hover { border-color: #f05a28; background: #f05a28; color: #fff; }
+.ex[data-tone="light"] .aurora-still { opacity: 0.18; }
+.ex[data-tone="light"] .ph-ring { border-color: rgb(var(--fg) / 0.18); }
+.ex .ph-ring { border-color: rgb(var(--fg) / 0.14); }
+/* The orange tab keeps white lettering on every background. */
+.ex .ts-tab-on { color: #fff; }
+.ex .ts-tab-on .ts-count { background: rgb(255 255 255 / 0.22); }
+@media (prefers-reduced-motion: reduce) { .ex { transition: none; } }

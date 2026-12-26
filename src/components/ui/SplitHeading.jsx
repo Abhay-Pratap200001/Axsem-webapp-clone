@@ -12,12 +12,14 @@ export default function SplitHeading({ as: Tag = "h2", text, highlight, after, b
   useLayoutEffect(() => {
     if (prefersReducedMotion()) return;
     const split = new SplitType(ref.current, { types: "words,chars" });
-    const tween = gsap.from(by === "chars" ? split.chars : split.words, {
-      yPercent: 60,
+    const flip = by === "flip";
+    const tween = gsap.from(by === "words" ? split.words : split.chars, {
+      yPercent: flip ? 110 : 60,
       opacity: 0,
-      duration: 0.7,
-      ease: "power3.out",
-      stagger: by === "chars" ? 0.018 : 0.06,
+      ...(flip && { rotationX: -110, scale: 0.5, transformPerspective: 600, transformOrigin: "50% 100%", clearProps: "transform,opacity,transformOrigin" }),
+      duration: flip ? 1.1 : 0.7,
+      ease: flip ? "back.out(2)" : "power3.out",
+      stagger: flip ? { amount: 0.7 } : by === "chars" ? 0.018 : 0.06,
       scrollTrigger: { trigger: ref.current, start: "top 92%", once: true },
     });
     return () => {

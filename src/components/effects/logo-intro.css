@@ -1,0 +1,8 @@
+.li { position: fixed; inset: 0; z-index: 200; cursor: pointer; }
+.li:not(.li-ready) { background: #f7f7f7; }
+html.dark .li:not(.li-ready) { background: #14122b; }
+.li svg { display: block; }
+.li-fill { fill: #f7f7f7; }
+html.dark .li-fill { fill: #14122b; }
+.li-logo { position: absolute; left: 50%; top: 50%; width: min(300px, 72vw, 60vh); aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; animation: li-in 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
+@keyframes li-in { from { scale: 0.85; opacity: 0; } }

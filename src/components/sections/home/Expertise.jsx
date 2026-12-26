@@ -1,28 +1,21 @@
 import { useLayoutEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { useReducedMotion } from "motion/react";
 import { useInView } from "react-intersection-observer";
-import SectionHeading from "../../ui/SectionHeading.jsx";
+import ProcessHeading from "./ProcessHeading.jsx";
 import Marquee from "../../ui/Marquee.jsx";
-import Aurora from "../../effects/Aurora.jsx";
 import { process, techGroups } from "../../../data/home.js";
-import { cn } from "../../../lib/cn.js";
-import TapPill from "../../ui/TapPill.jsx";
+import TechStage from "./TechStage.jsx";
+import { themes } from "./tech-themes.js";
+import "./tech-themes.css";
 
 const SECONDS = 4;
-const list = { show: { transition: { staggerChildren: 0.08 } }, exit: { transition: { staggerChildren: 0.04, staggerDirection: -1 } } };
-const chip = {
-  hidden: { opacity: 0, rotateY: -100, y: 40, scale: 0.6, filter: "blur(8px)" },
-  show: { opacity: 1, rotateY: 0, y: 0, scale: 1, filter: "blur(0px)", transition: { type: "spring", stiffness: 160, damping: 14 } },
-  exit: { opacity: 0, rotateY: 90, y: -30, scale: 0.7, filter: "blur(8px)", transition: { duration: 0.2 } },
-};
-
 export default function Expertise() {
   const [active, setActive] = useState(0);
   const [held, setHeld] = useState(false);
   const reduced = useReducedMotion();
+  const theme = themes[active % themes.length];
   const { ref: tabsRef, inView } = useInView({ threshold: 0.4 });
-  const group = techGroups[active];
   // The tabs move on by themselves until someone points at them or focuses them.
   const playing = inView && !held && !reduced;
 
@@ -41,35 +34,16 @@ export default function Expertise() {
   }, []);
 
   return (
-    <section className="relative overflow-hidden bg-ink py-24 text-white">
-      <div className="opacity-60"><Aurora /></div>
+    <section className="ex relative overflow-hidden py-24" data-tone={theme.tone} style={{ "--bg": theme.bg, "--fg": theme.fg, "--text": theme.text, "--from": theme.from, "--to": theme.to }}>
+      <span aria-hidden className="aurora-still absolute inset-0 opacity-60" />
       <span aria-hidden className="fx-grid-floor" />
       <div className="container-x relative">
-        <SectionHeading dark title="Our" highlight="Process" />
+        <ProcessHeading />
         <div ref={tabsRef} onPointerEnter={() => setHeld(true)} onPointerLeave={() => setHeld(false)} onFocus={() => setHeld(true)} onBlur={() => setHeld(false)}>
-          <div className="flex flex-wrap justify-center gap-3">
-            {techGroups.map(({ icon: Icon, name }, i) => (
-              <button key={name} type="button" onClick={() => setActive(i)} aria-pressed={i === active} className={cn("relative flex cursor-pointer items-center gap-2 overflow-hidden rounded-full px-5 py-3 text-sm font-semibold transition-colors", i !== active && "glass hover:bg-white/20")}>
-                {i === active && <TapPill id="tech-pill" className="absolute inset-0 bg-gradient-to-r from-brand to-ember" />}
-                <Icon className="relative size-4" /><span className="relative">{name}</span>
-                {i === active && playing && <motion.span key={name} aria-hidden className="absolute bottom-0 left-0 h-1 w-full origin-left bg-white/70" initial={{ scaleX: 0 }} animate={{ scaleX: 1 }} transition={{ duration: SECONDS, ease: "linear" }} onAnimationComplete={() => setActive((active + 1) % techGroups.length)} />}
-              </button>
-            ))}
-          </div>
-          <div className="mx-auto mt-10 min-h-48 max-w-3xl sm:min-h-36">
-            <AnimatePresence mode="wait">
-              <motion.ul key={group.name} variants={list} initial="hidden" animate="show" exit="exit" className="flex flex-wrap justify-center gap-4" style={{ perspective: 900 }}>
-                {group.items.map((item, i) => (
-                  <motion.li key={item} variants={chip}>
-                    <span className="fx-chip" style={{ animationDelay: `${i * -0.5}s` }}><group.icon className="size-5 text-brand" />{item}</span>
-                  </motion.li>
-                ))}
-              </motion.ul>
-            </AnimatePresence>
-          </div>
+          <TechStage active={active} onPick={setActive} playing={playing} seconds={SECONDS} />
         </div>
         <div ref={steps} className="mt-14">
-          <div className="relative mb-6 h-1 rounded bg-white/10">
+          <div className="relative mb-6 h-1 rounded ex-track">
             <div data-progress className="h-full origin-left rounded bg-gradient-to-r from-brand via-ember to-violet" />
             <span data-dot aria-hidden className="fx-dot" />
           </div>
@@ -85,8 +59,8 @@ export default function Expertise() {
           </ol>
         </div>
       </div>
-      <Marquee items={techGroups.flatMap((g) => g.items)} className="relative mt-14" itemClassName="border-white/10 bg-white/5 text-white/80 transition hover:-translate-y-1 hover:border-brand hover:bg-brand/30 hover:text-white" />
-      <Marquee reverse items={process.map((p) => `✦ ${p}`)} className="relative mt-4" itemClassName="border-brand/30 bg-brand/10 text-white/80 transition hover:-translate-y-1 hover:bg-brand hover:text-white" />
+      <Marquee items={techGroups.flatMap((g) => g.items)} className="relative mt-14" itemClassName="ex-chip transition hover:-translate-y-1" />
+      <Marquee reverse items={process.map((p) => `✦ ${p}`)} className="relative mt-4" itemClassName="ex-chip transition hover:-translate-y-1" />
     </section>
   );
 }

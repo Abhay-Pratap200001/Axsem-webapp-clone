@@ -1,5 +1,8 @@
+import { later } from "../components/ui/later.jsx";
 import PageHero from "../components/sections/shared/PageHero.jsx";
-import Timeline from "../components/sections/journey/Timeline.jsx";
+
+// Each of these is loaded and animated only when you scroll to it.
+const Timeline = later(() => import("../components/sections/journey/Timeline.jsx"), 1400);
 
 export default function Journey() {
   return (

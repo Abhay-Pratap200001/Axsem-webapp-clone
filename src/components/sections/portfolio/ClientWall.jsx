@@ -7,7 +7,7 @@ import Words from "../../ui/Words.jsx";
 export default function ClientWall({ cards, ...heading }) {
   return (
     <section>
-      <Heading {...heading} />
+      <Heading follow {...heading} />
       <div className="pf-clients">
         {cards.map(({ name, industry, work, icon }, i) => (
           <Flip key={name} index={i} columns={4} className="h-full">

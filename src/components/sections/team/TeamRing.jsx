@@ -37,7 +37,7 @@ export default function TeamRing() {
   });
 
   return (
-    <div ref={ref} className="fx-ring-stage" onPointerEnter={(e) => e.pointerType === "mouse" && setHeld(true)} onPointerLeave={() => setHeld(false)}>
+    <div ref={ref} className="fx-ring-stage isolate" onPointerEnter={(e) => e.pointerType === "mouse" && setHeld(true)} onPointerLeave={() => setHeld(false)}>
       <motion.ul className="fx-ring-list cursor-grab touch-pan-y active:cursor-grabbing" onPan={(_, { delta }) => turn.set(turn.get() + delta.x * 0.4)}>
         {members.map((m, i) => <Face key={m.id} member={m} angle={i * step} turn={turn} />)}
       </motion.ul>

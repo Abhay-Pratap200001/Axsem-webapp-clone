@@ -1,13 +1,50 @@
 .lh { position: absolute; z-index: 3; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #fff; box-shadow: 0 8px 20px -8px rgb(20 18 43 / 0.5); cursor: pointer; }
-.lh-line { fill: none; stroke: #f05a28; stroke-width: 1.8; stroke-linejoin: round; }
-.lh-level { translate: 0 20px; transition: translate 1s cubic-bezier(0.3, 1.4, 0.5, 1); }
-.lh-on .lh-level { translate: 0 -2px; }
-.lh:hover:not(.lh-on) .lh-level { translate: 0 12px; }
-.lh-wave { fill: #f0285a; animation: lh-flow 1.6s linear infinite; }
-.lh-back { fill: #ff8c5a; animation-duration: 2.3s; animation-direction: reverse; }
+.lh-pop { display: grid; place-items: center; width: 100%; height: 100%; }
+.lh-svg { width: 24px; height: 24px; overflow: visible; }
+.lh-line { fill: none; stroke: #f0285a; stroke-width: 1.7; stroke-linejoin: round; }
+.lh-shine { fill: none; stroke: #fff; stroke-width: 1.3; stroke-linecap: round; opacity: 0.85; }
+/* A little liquid at rest; it rises and sloshes while the pointer is on the card. */
+.lh-level { translate: 0 12px; transition: translate 1.2s cubic-bezier(0.3, 1.6, 0.5, 1); }
+:hover > .lh .lh-level, .lh:focus-visible .lh-level { translate: 0 2px; }
+:hover > .lh .lh-wave { animation-duration: 0.8s; }
+:hover > .lh .lh-back { animation-duration: 1.2s; }
+.lh.lh-on .lh-level { translate: 0 -3px; }
+.lh-wave { fill: #f0285a; animation: lh-flow 1.2s linear infinite; }
+.lh-back { fill: #ff8c5a; animation-duration: 1.8s; animation-direction: reverse; }
+.lh-bubble { fill: rgb(255 255 255 / 0.75); animation: lh-bubble 1.8s ease-in infinite; }
+.lh-bubble-2 { animation-delay: 0.9s; }
+.lh-big:not(.lh-on) .lh-pop { animation: lh-beat 1.8s ease-in-out infinite; }
+.lh-popping { animation: lh-boom 0.8s cubic-bezier(0.3, 1.6, 0.4, 1); }
+
+.lh-big { z-index: 3; position: relative; width: 190px; height: 190px; box-shadow: 0 24px 60px -16px rgb(240 40 90 / 0.65), 0 0 0 10px rgb(240 40 90 / 0.14); }
+.lh-big .lh-svg { width: 74%; height: 74%; }
+.lh-big .lh-level { translate: 0 11px; }
+.lh-big .lh-line { stroke-width: 1; }
+.lh-big .lh-shine { stroke-width: 0.9; }
+
+.lh-burst { position: absolute; inset: 0; pointer-events: none; }
+.lh-burst b { position: absolute; inset: 0; border: 4px solid #f0285a; border-radius: 50%; animation: lh-ring 0.9s ease-out forwards; }
+.lh-burst b + b { border-color: #ff8c5a; animation-delay: 0.18s; opacity: 0; }
+.lh-burst i { --reach: -78px; position: absolute; top: calc(50% - 11px); left: calc(50% - 9px); color: #f0285a; font-size: 19px; font-style: normal; line-height: 1; animation: lh-fly 1.1s cubic-bezier(0.1, 0.8, 0.3, 1) forwards; }
+.lh-burst i:nth-of-type(even) { color: #ff8c5a; }
+.lh-big .lh-burst i { --reach: -190px; font-size: 34px; }
+
 .lh-drops { position: absolute; inset: 0; pointer-events: none; }
 .lh-drops i { position: absolute; top: 17px; left: 17px; width: 6px; height: 6px; border-radius: 50%; background: #f0285a; rotate: var(--turn); animation: lh-drop 0.7s ease-out forwards; }
 .lh-drops i:nth-child(even) { background: #ff8c5a; }
+
+/* The strip that holds a large heart. */
+.lh-banner { display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 44px 20px; text-align: center; }
+.lh-banner h2 { font-family: var(--font-display); font-size: clamp(22px, 3vw, 32px); font-weight: 800; }
+.lh-banner p { max-width: 26rem; color: var(--color-muted); }
+
 @keyframes lh-flow { to { translate: 24px 0; } }
-@keyframes lh-drop { from { translate: 0 0; opacity: 1; } to { translate: 0 0; transform: translateY(-30px) scale(0.2); opacity: 0; } }
-@media (prefers-reduced-motion: reduce) { .lh-wave, .lh-drops i { animation: none; } .lh-drops { display: none; } .lh-level { transition: none; } }
+@keyframes lh-bubble { from { translate: 0 0; opacity: 0.9; } to { translate: 0 -10px; opacity: 0; } }
+@keyframes lh-beat { 0%, 40%, 100% { scale: 1; } 10%, 30% { scale: 1.14; } 20% { scale: 1; } }
+@keyframes lh-boom { 0% { scale: 0.5; rotate: -18deg; } 55% { scale: 1.4; rotate: 10deg; } 100% { scale: 1; rotate: 0deg; } }
+@keyframes lh-ring { from { scale: 0.8; opacity: 1; } to { scale: 2.3; opacity: 0; } }
+@keyframes lh-fly { from { transform: rotate(var(--turn)) translateY(0) scale(0.4); opacity: 1; } 70% { opacity: 1; } to { transform: rotate(var(--turn)) translateY(calc(var(--reach) * var(--far))) scale(1.1); opacity: 0; } }
+@keyframes lh-drop { from { opacity: 1; transform: translateY(0) scale(1); } to { opacity: 0; transform: translateY(-30px) scale(0.2); } }
+@media (prefers-reduced-motion: reduce) { .lh-wave, .lh-bubble, .lh-pop, .lh-big:not(.lh-on) .lh-pop { animation: none; } .lh-burst, .lh-drops { display: none; } .lh-level { transition: none; } }
+/* A heart that sits in the flow of a text. */
+.lh.lh-inline { position: relative; }

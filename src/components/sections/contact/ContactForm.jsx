@@ -3,10 +3,10 @@ import { motion } from "motion/react";
 import { MessageCircle, Send } from "lucide-react";
 import confetti from "canvas-confetti";
 import { toast } from "sonner";
-import SplitHeading from "../../ui/SplitHeading.jsx";
 import { company } from "../../../data/site.js";
 import { prefersReducedMotion } from "../../../lib/prefersReducedMotion.js";
 import Magnetic from "../../ui/Magnetic.jsx";
+import FollowText from "../../effects/FollowText.jsx";
 
 const fields = [
   ["name", "Your Name", "Enter your full name", "text", true],
@@ -43,7 +43,7 @@ export default function ContactForm() {
 
   return (
     <motion.section className="ct-card fx-edge" initial={{ opacity: 0, x: 80, rotateY: -30 }} whileInView={{ opacity: 1, x: 0, rotateY: 0 }} viewport={{ once: true, amount: 0.15 }} transition={{ type: "spring", stiffness: 60, damping: 14 }} style={{ transformPerspective: 1200 }}>
-      <SplitHeading text="Send Us a Message" className="ct-title" />
+      <FollowText as="h2" text="Send Us a Message" className="ct-title" />
       <form onSubmit={send} className="ct-form">
         {fields.map(([key, label, placeholder, type, required], i) => (
           <motion.label key={key} {...enter(i)}>

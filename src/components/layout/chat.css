@@ -1,0 +1,42 @@
+.chat-toggle { display: flex; align-items: center; justify-content: center; gap: 8px; height: 56px; padding: 0 22px; border: 2px solid #fff; border-radius: 99px; background: linear-gradient(120deg, #f05a28, #e63b2a); color: #fff; font-weight: 800; cursor: pointer; box-shadow: 0 14px 30px -10px rgb(240 90 40 / 0.8); transition: scale 0.25s; animation: chat-pulse 2.4s ease-out infinite; }
+.chat-toggle:hover { scale: 1.07; }
+.chat-toggle-open { width: 56px; padding: 0; animation: none; }
+@keyframes chat-pulse { from { box-shadow: 0 0 0 0 rgb(240 90 40 / 0.55); } 70%, to { box-shadow: 0 0 0 14px rgb(240 90 40 / 0); } }
+
+.chat { --c-bg: #fbf9ff; --c-card: #fff; --c-ink: #14122b; --c-soft: #5a5a7a; --c-line: rgb(20 18 43 / 0.1); position: fixed; z-index: 70; right: 12px; bottom: 84px; display: flex; flex-direction: column; width: min(24rem, calc(100vw - 24px)); height: min(36rem, calc(100dvh - 100px)); overflow: hidden; border-radius: 20px; border: 1px solid var(--c-line); background: var(--c-bg); color: var(--c-ink); box-shadow: 0 30px 70px -20px rgb(10 8 30 / 0.55); transform-origin: bottom right; }
+html.dark .chat { --c-bg: #15132b; --c-card: #211e3d; --c-ink: #f3f2fb; --c-soft: #b6b3d1; --c-line: rgb(255 255 255 / 0.12); }
+.chat-head { display: flex; align-items: center; gap: 10px; padding: 14px; background: linear-gradient(120deg, #3d3d9e, #6b3fa0); border-bottom: 3px solid #f05a28; color: #fff; }
+.chat-avatar { display: grid; place-items: center; flex-shrink: 0; width: 40px; height: 40px; border-radius: 50%; background: #fff; color: #f05a28; }
+.chat-tool { display: grid; place-items: center; flex-shrink: 0; width: 32px; height: 32px; border-radius: 9px; background: rgb(255 255 255 / 0.14); cursor: pointer; transition: background 0.2s; }
+.chat-tool:hover { background: rgb(255 255 255 / 0.3); }
+.chat-log { display: flex; flex: 1; flex-direction: column; align-items: flex-start; gap: 10px; min-height: 0; padding: 16px; overflow-y: auto; overscroll-behavior: contain; }
+.chat-msg { max-width: 88%; flex-shrink: 0; padding: 11px 14px; border-radius: 4px 16px 16px; border: 1px solid var(--c-line); background: var(--c-card); font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; }
+.chat-mine { align-self: flex-end; border-color: transparent; border-radius: 16px 4px 16px 16px; background: linear-gradient(120deg, #f05a28, #e63b2a); color: #fff; }
+.chat-ask { flex-shrink: 0; max-width: 100%; padding: 9px 14px; border-radius: 22px; border: 1px solid rgb(240 90 40 / 0.35); background: var(--c-card); color: #e2551f; font-size: 13px; font-weight: 700; text-align: left; cursor: pointer; transition: background 0.2s, color 0.2s; }
+.chat-ask:hover { background: #f05a28; color: #fff; }
+.chat-typing { display: flex; gap: 5px; }
+.chat-typing i { width: 7px; height: 7px; border-radius: 50%; background: #f05a28; animation: chat-dot 0.9s ease-in-out infinite alternate; }
+.chat-typing i:nth-child(2) { animation-delay: 0.2s; }
+.chat-typing i:nth-child(3) { animation-delay: 0.4s; }
+@keyframes chat-dot { from { translate: 0 2px; opacity: 0.35; } to { translate: 0 -3px; opacity: 1; } }
+.chat-form { display: flex; gap: 8px; margin: 10px 12px 6px; padding: 5px 5px 5px 14px; border-radius: 14px; border: 1px solid var(--c-line); background: var(--c-card); }
+.chat-form:focus-within { border-color: #f05a28; }
+.chat-form input { flex: 1; min-width: 0; background: transparent; font-size: 16px; outline: none; }
+.chat-form button { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 11px; background: #f05a28; color: #fff; cursor: pointer; }
+.chat-form button:disabled { opacity: 0.45; cursor: default; }
+.chat-foot { display: flex; justify-content: space-between; gap: 8px; padding: 0 14px 10px; font-size: 11px; font-weight: 600; color: var(--c-soft); }
+@media (prefers-reduced-motion: reduce) { .chat-toggle, .chat-typing i { animation: none; } }
+/* Narrow phones: smaller corner buttons, so they cover less of the page. */
+@media (max-width: 419px) {
+  .chat-toggle { width: 48px; height: 48px; padding: 0; }
+  .chat-label { display: none; }
+  .float-bubble { width: 44px; height: 44px; }
+  .chat { bottom: 74px; height: min(36rem, calc(100dvh - 86px)); }
+}
+/* Phones turned sideways: the chat takes the full height so messages stay readable. */
+@media (max-height: 500px) {
+  .chat { top: 8px; bottom: 8px; height: auto; z-index: 70; }
+  .chat-head { padding: 8px 12px; }
+  .chat-toggle { height: 48px; }
+  .float-bubble { width: 44px; height: 44px; }
+}

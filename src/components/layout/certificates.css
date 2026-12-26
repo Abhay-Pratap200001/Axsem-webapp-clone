@@ -1,0 +1,15 @@
+.cert-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 2.5rem; padding: 2rem 0; border-top: 1px solid rgb(128 128 160 / 0.2); }
+.cert { position: relative; display: block; width: 9rem; height: 5.75rem; padding: 4px; overflow: hidden; border-radius: 12px; border: 1px solid rgb(128 128 160 / 0.35); background: #fff; cursor: zoom-in; transition: translate 0.3s, scale 0.3s, box-shadow 0.3s, border-color 0.3s; }
+.cert img { width: 100%; height: 100%; object-fit: contain; }
+.cert::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 35%, rgb(240 90 40 / 0.22) 50%, transparent 65%); translate: -120% 0; transition: translate 0.6s; }
+.cert:hover { translate: 0 -6px; scale: 1.05; border-color: #f05a28; box-shadow: 0 18px 34px -16px rgb(240 90 40 / 0.7); }
+.cert:hover::after { translate: 120% 0; }
+
+.cert-view { position: fixed; inset: 0; margin: auto; width: min(92vw, 40rem); max-height: 90vh; padding: 14px; border: 0; border-radius: 18px; background: #fff; color: #14122b; text-align: center; }
+.cert-view::backdrop { background: rgb(10 8 24 / 0.75); backdrop-filter: blur(3px); }
+.cert-view[open] { animation: cert-in 0.3s ease-out; }
+.cert-view img { display: block; width: 100%; max-height: 70vh; object-fit: contain; }
+.cert-view p { margin-top: 10px; font-size: 0.875rem; font-weight: 700; }
+.cert-view button { position: absolute; top: 8px; right: 8px; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #f05a28; color: #fff; cursor: pointer; }
+@keyframes cert-in { from { opacity: 0; scale: 0.85; } to { opacity: 1; scale: 1; } }
+@media (prefers-reduced-motion: reduce) { .cert-view[open] { animation: none; } }

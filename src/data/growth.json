@@ -1,0 +1,1284 @@
+{
+ "marketing": [
+  {
+   "tab": "SEO",
+   "badge": "RANK #1 ON GOOGLE",
+   "stats": [
+    [
+     "3x",
+     "Organic Traffic Growth"
+    ],
+    [
+     "90",
+     "Days to First Page"
+    ],
+    [
+     "25+",
+     "Keywords Tracked"
+    ]
+   ],
+   "title": "Search Engine Optimisation",
+   "text": "Dominate organic search results with technical SEO, content strategy, and authoritative link building. We've grown organic traffic by 3x for clients in 90 days.",
+   "steps": [
+    "Site Audit",
+    "Keyword Research",
+    "On-Page Fixes",
+    "Content Creation",
+    "Link Building",
+    "Rank & Report"
+   ],
+   "plans": [
+    {
+     "name": "BASIC SEO",
+     "price": "₹15,000/mo",
+     "best": false,
+     "items": [
+      "10 keywords",
+      "Technical audit",
+      "On-page SEO",
+      "5 backlinks/mo",
+      "Monthly report"
+     ]
+    },
+    {
+     "name": "ADVANCED SEO",
+     "price": "₹35,000/mo",
+     "best": true,
+     "items": [
+      "25+ keywords",
+      "4 blog posts/mo",
+      "15+ backlinks",
+      "Core Web Vitals",
+      "Weekly updates"
+     ]
+    }
+   ]
+  },
+  {
+   "tab": "SOCIAL MEDIA",
+   "badge": "GROW YOUR AUDIENCE",
+   "stats": [
+    [
+     "10x",
+     "Engagement Growth"
+    ],
+    [
+     "4",
+     "Platforms Managed"
+    ],
+    [
+     "100%",
+     "Branded Content"
+    ]
+   ],
+   "title": "Social Media Management",
+   "text": "Strategic content creation, community management, and paid social — across Instagram, Facebook, LinkedIn, and YouTube Shorts. We handle everything so you can focus on your business.",
+   "steps": [
+    "Brand Voice",
+    "Content Calendar",
+    "Design & Create",
+    "Schedule & Post",
+    "Engage",
+    "Analyse & Grow"
+   ],
+   "plans": [
+    {
+     "name": "STARTER",
+     "price": "₹12,000/mo",
+     "best": false,
+     "items": [
+      "2 platforms",
+      "12 posts/mo",
+      "2 reels/mo",
+      "Community mgmt",
+      "Monthly report"
+     ]
+    },
+    {
+     "name": "GROWTH",
+     "price": "₹22,000/mo",
+     "best": true,
+     "items": [
+      "3 platforms",
+      "20 posts/mo",
+      "4 reels/mo",
+      "Ad creatives",
+      "Strategy calls"
+     ]
+    },
+    {
+     "name": "PRO",
+     "price": "₹40,000/mo",
+     "best": false,
+     "items": [
+      "All platforms",
+      "30 posts/mo",
+      "8 reels/mo",
+      "Paid ads mgmt",
+      "Dedicated mgr"
+     ]
+    }
+   ]
+  },
+  {
+   "tab": "EMAIL MARKETING",
+   "badge": "4200% AVERAGE ROI",
+   "stats": [
+    [
+     "42x",
+     "Average ROI"
+    ],
+    [
+     "65%",
+     "Open Rate Achieved"
+    ],
+    [
+     "₹0.05",
+     "Cost Per Message"
+    ]
+   ],
+   "title": "Email & WhatsApp Marketing",
+   "text": "Automated email sequences, broadcast campaigns, and WhatsApp marketing that convert leads into paying customers. Average ROI of 42x on every rupee spent.",
+   "steps": [
+    "List Build",
+    "Segmentation",
+    "Copy & Design",
+    "Automation Setup",
+    "Send & Test",
+    "Revenue Report"
+   ],
+   "plans": [
+    {
+     "name": "EMAIL BASIC",
+     "price": "₹8,000/mo",
+     "best": false,
+     "items": [
+      "4 campaigns/mo",
+      "List management",
+      "Basic automation",
+      "Open rate report"
+     ]
+    },
+    {
+     "name": "FULL STACK",
+     "price": "₹20,000/mo",
+     "best": true,
+     "items": [
+      "8 campaigns/mo",
+      "WhatsApp blasts",
+      "Advanced automation",
+      "A/B testing",
+      "Revenue attribution"
+     ]
+    }
+   ]
+  },
+  {
+   "tab": "PAID ADS",
+   "badge": "4.2X AVERAGE ROAS",
+   "stats": [
+    [
+     "4.2x",
+     "Average ROAS"
+    ],
+    [
+     "₹2Cr+",
+     "Ad Spend Managed"
+    ],
+    [
+     "60%",
+     "Lower CPL"
+    ]
+   ],
+   "title": "Google & Meta Ads",
+   "text": "Data-driven paid campaigns on Google Search, Display, Shopping, and Meta (Facebook + Instagram). We've managed ₹2Cr+ in ad spend with an average ROAS of 4.2x.",
+   "steps": [
+    "Research",
+    "Campaign Build",
+    "Ad Creative",
+    "Launch & Track",
+    "Optimise",
+    "Scale Winners"
+   ],
+   "plans": [
+    {
+     "name": "ADS STARTER",
+     "price": "₹15,000/mo",
+     "best": false,
+     "items": [
+      "Google Search ads",
+      "1 campaign",
+      "Ad copy creation",
+      "Weekly report",
+      "Min ₹10k spend"
+     ]
+    },
+    {
+     "name": "ADS PRO",
+     "price": "₹30,000/mo",
+     "best": true,
+     "items": [
+      "Google + Meta ads",
+      "5 campaigns",
+      "Creative design",
+      "Conversion tracking",
+      "ROAS optimisation"
+     ]
+    }
+   ]
+  },
+  {
+   "tab": "CONTENT",
+   "badge": "CONTENT THAT CONVERTS",
+   "stats": [
+    [
+     "400%",
+     "More Leads from Content"
+    ],
+    [
+     "48hr",
+     "First Draft Delivery"
+    ],
+    [
+     "1500+",
+     "Articles Written"
+    ]
+   ],
+   "title": "Content Marketing",
+   "text": "SEO blogs, video scripts, reels, case studies, and whitepapers — content that builds authority, earns backlinks, and brings warm leads to your door every month.",
+   "steps": [
+    "Topic Research",
+    "Brief Creation",
+    "Expert Writing",
+    "SEO Tuning",
+    "Visual Design",
+    "Publish & Promote"
+   ],
+   "plans": [
+    {
+     "name": "CONTENT BASIC",
+     "price": "₹12,000/mo",
+     "best": false,
+     "items": [
+      "4 blog posts",
+      "2 social scripts",
+      "SEO optimised",
+      "1 revision round"
+     ]
+    },
+    {
+     "name": "CONTENT PRO",
+     "price": "₹25,000/mo",
+     "best": true,
+     "items": [
+      "8 blog posts",
+      "4 video scripts",
+      "2 case studies",
+      "Infographic design",
+      "Distribution strategy"
+     ]
+    }
+   ]
+  },
+  {
+   "tab": "ANALYTICS",
+   "badge": "DATA-DRIVEN DECISIONS",
+   "stats": [
+    [
+     "40%",
+     "Avg Conversion Lift"
+    ],
+    [
+     "GA4",
+     "Advanced Setup"
+    ],
+    [
+     "100%",
+     "Data Accuracy"
+    ]
+   ],
+   "title": "Analytics & CRO",
+   "text": "GA4 setup, heatmaps, conversion funnel analysis, and A/B testing to turn more of your existing traffic into paying customers — without spending more on ads.",
+   "steps": [
+    "Audit Current Data",
+    "Set Up Tracking",
+    "Heatmaps & Replays",
+    "A/B Test",
+    "Implement Wins",
+    "Report & Repeat"
+   ],
+   "plans": [
+    {
+     "name": "ANALYTICS SETUP",
+     "price": "₹12,000",
+     "best": false,
+     "items": [
+      "GA4 full setup",
+      "Search Console",
+      "Event tracking",
+      "Goal configuration",
+      "Dashboard build"
+     ]
+    },
+    {
+     "name": "CRO MONTHLY",
+     "price": "₹20,000/mo",
+     "best": true,
+     "items": [
+      "Heatmap analysis",
+      "A/B testing",
+      "Funnel optimisation",
+      "Monthly CRO report",
+      "UX recommendations"
+     ]
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "name": "TripAxis",
+   "short": "Travel",
+   "category": "TOUR & TRAVEL",
+   "tagline": "Complete Tour & Travel Management Software",
+   "badges": [
+    "50+ Agencies",
+    "Since 2021"
+   ],
+   "about": "TripAxis is a full-stack SaaS platform for Indian tour & travel agencies — handles bookings, itineraries, GST billing, supplier management, and agent portals all in one place.",
+   "features": [
+    "Package & itinerary builder",
+    "Real-time seat & inventory tracking",
+    "GST-compliant invoice generation",
+    "Agent & supplier management",
+    "WhatsApp booking notifications",
+    "Mobile-first design"
+   ],
+   "stack": [
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "AWS",
+    "Razorpay",
+    "WhatsApp API"
+   ],
+   "demo": "See TripAxis live — no commitment.",
+   "stats": [
+    [
+     "50+",
+     "Active Agencies"
+    ],
+    [
+     "10k+",
+     "Bookings Processed"
+    ],
+    [
+     "99.9%",
+     "Uptime SLA"
+    ],
+    [
+     "2021",
+     "Year Launched"
+    ]
+   ],
+   "galleryText": "A visual walkthrough of every major screen in TripAxis.",
+   "screens": [
+    [
+     "Dashboard",
+     "Central command — bookings, revenue & tasks at a glance"
+    ],
+    [
+     "Package Builder",
+     "Day-wise drag-and-drop itinerary creation tool"
+    ],
+    [
+     "Booking Management",
+     "Full lifecycle tracking from enquiry to confirmation"
+    ],
+    [
+     "GST Invoice",
+     "Auto-generated GST invoices with custom branding"
+    ],
+    [
+     "Agent Portal",
+     "Dedicated sub-agent portal for booking & tracking"
+    ],
+    [
+     "Mobile View",
+     "Fully responsive — works flawlessly on every device"
+    ]
+   ],
+   "note": "Transparent pricing — no hidden charges. Cancel anytime after 3 months.",
+   "plans": [
+    {
+     "name": "STARTER",
+     "price": "₹2,999",
+     "best": false,
+     "per": "/month",
+     "items": [
+      "1 branch · 3 users",
+      "Package management",
+      "Booking & invoicing",
+      "Basic reports",
+      "Email support"
+     ]
+    },
+    {
+     "name": "GROWTH",
+     "price": "₹6,499",
+     "best": true,
+     "per": "/month",
+     "items": [
+      "3 branches · 10 users",
+      "Everything in Starter",
+      "GST filing module",
+      "WhatsApp integration",
+      "Agent portal",
+      "Priority support"
+     ]
+    },
+    {
+     "name": "ENTERPRISE",
+     "price": "Custom",
+     "best": false,
+     "items": [
+      "Unlimited branches",
+      "Everything in Growth",
+      "Custom integrations",
+      "Dedicated manager",
+      "SLA guarantee",
+      "On-premise option"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AxsemAI",
+   "short": "AI Suite",
+   "category": "AI & AUTOMATION",
+   "tagline": "AI-Powered Business Automation Platform",
+   "badges": [
+    "30+ Automations",
+    "Since 2024"
+   ]
+  },
+  {
+   "name": "SchoolAxis",
+   "short": "School",
+   "category": "EDUCATION",
+   "tagline": "Complete School Management System",
+   "badges": [
+    "15k+ Students",
+    "Since 2022"
+   ],
+   "about": "SchoolAxis covers every aspect of school administration — from online admissions and fee collection to attendance, report cards, parent communication, and timetable management.",
+   "features": [
+    "Online admissions & fee management",
+    "Biometric attendance integration",
+    "Automated report card generation",
+    "Parent app with real-time updates",
+    "Timetable & substitute management",
+    "CBSE / ICSE / State board compliant"
+   ],
+   "stack": [
+    "React",
+    "Node.js",
+    "MySQL",
+    "Firebase",
+    "Razorpay",
+    "Android/iOS"
+   ],
+   "demo": "See SchoolAxis live — no commitment.",
+   "stats": [
+    [
+     "15k+",
+     "Students Managed"
+    ],
+    [
+     "25+",
+     "Schools Live"
+    ],
+    [
+     "4.8★",
+     "Parent App Rating"
+    ],
+    [
+     "2022",
+     "Year Launched"
+    ]
+   ],
+   "galleryText": "A visual walkthrough of every major screen in SchoolAxis.",
+   "screens": [
+    [
+     "Admin Dashboard",
+     "School-wide overview — attendance, fees & alerts in one place"
+    ],
+    [
+     "Admission Portal",
+     "Online admission form with document upload & status tracking"
+    ],
+    [
+     "Fee Management",
+     "Fee collection, receipts, dues & payment reconciliation"
+    ],
+    [
+     "Report Cards",
+     "Auto-generated report cards with custom grading formats"
+    ],
+    [
+     "Parent App",
+     "Real-time updates on attendance, homework & fees for parents"
+    ],
+    [
+     "Timetable Manager",
+     "Period-wise timetable with teacher substitution management"
+    ]
+   ],
+   "note": "Transparent pricing — no hidden charges. Cancel anytime after 3 months.",
+   "plans": [
+    {
+     "name": "SMALL",
+     "price": "₹1,999",
+     "best": false,
+     "per": "/month",
+     "items": [
+      "Up to 300 students",
+      "Admissions & fee module",
+      "Attendance tracking",
+      "Basic reports",
+      "WhatsApp updates"
+     ]
+    },
+    {
+     "name": "STANDARD",
+     "price": "₹4,499",
+     "best": true,
+     "per": "/month",
+     "items": [
+      "Up to 1,000 students",
+      "Everything in Small",
+      "Parent mobile app",
+      "Report card generator",
+      "Timetable module",
+      "Priority support"
+     ]
+    },
+    {
+     "name": "PREMIUM",
+     "price": "₹8,999",
+     "best": false,
+     "per": "/month",
+     "items": [
+      "Unlimited students",
+      "Everything in Standard",
+      "Biometric integration",
+      "Custom branding",
+      "Multi-branch",
+      "Dedicated manager"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "PeopleAxis",
+   "short": "HR & Payroll",
+   "category": "HR & PAYROLL",
+   "tagline": "HR & Payroll Software for Growing Companies",
+   "badges": [
+    "50k+ Employees",
+    "Since 2022"
+   ],
+   "about": "PeopleAxis is a full-featured HRMS designed for Indian compliance. PF, ESI, TDS calculations are auto-handled. From hiring to full & final settlement, every HR workflow is covered.",
+   "features": [
+    "Auto PF, ESI & TDS calculation",
+    "Leave, attendance & shift management",
+    "Payslip generation in one click",
+    "Employee self-service portal",
+    "Recruitment & onboarding tracker",
+    "Performance appraisal module"
+   ],
+   "stack": [
+    "React",
+    "Python",
+    "PostgreSQL",
+    "Celery",
+    "AWS",
+    "PDF Engine"
+   ],
+   "demo": "See PeopleAxis live — no commitment.",
+   "stats": [
+    [
+     "50k+",
+     "Employees Managed"
+    ],
+    [
+     "200+",
+     "Companies"
+    ],
+    [
+     "100%",
+     "Compliance Coverage"
+    ],
+    [
+     "2022",
+     "Year Launched"
+    ]
+   ],
+   "galleryText": "A visual walkthrough of every major screen in PeopleAxis.",
+   "screens": [
+    [
+     "HR Dashboard",
+     "Analytics — headcount, attrition, leaves at a glance"
+    ],
+    [
+     "Payroll Processing",
+     "One-click salary processing with all deductions auto-calculated"
+    ],
+    [
+     "Employee Profile",
+     "360° view — documents, history & performance in one screen"
+    ],
+    [
+     "Attendance Module",
+     "Biometric + geo-fencing + manual attendance tracking"
+    ],
+    [
+     "Leave Management",
+     "Leave requests, approvals & balance tracking for all types"
+    ],
+    [
+     "Self-Service Portal",
+     "Employees view payslips, apply leaves & update info themselves"
+    ]
+   ],
+   "note": "Transparent pricing — no hidden charges. Cancel anytime after 3 months.",
+   "plans": [
+    {
+     "name": "BASIC",
+     "price": "₹49",
+     "best": false,
+     "per": "/user/mo",
+     "items": [
+      "Teams up to 50",
+      "Payroll processing",
+      "Leave management",
+      "Attendance tracking",
+      "Payslip generation"
+     ]
+    },
+    {
+     "name": "PRO",
+     "price": "₹89",
+     "best": true,
+     "per": "/user/mo",
+     "items": [
+      "Teams up to 500",
+      "Everything in Basic",
+      "PF/ESI/TDS auto filing",
+      "Self-service portal",
+      "Appraisal module",
+      "API access"
+     ]
+    },
+    {
+     "name": "ENTERPRISE",
+     "price": "₹129",
+     "best": false,
+     "per": "/user/mo",
+     "items": [
+      "500+ employees",
+      "Everything in Pro",
+      "Custom workflows",
+      "Biometric integration",
+      "HRMS consultant",
+      "SLA guarantee"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NGOAxis",
+   "short": "NGO",
+   "category": "NON-PROFIT",
+   "tagline": "Management Software Built for NGOs & Non-Profits",
+   "badges": [
+    "FCRA Compliant",
+    "Since 2023"
+   ],
+   "about": "NGOAxis is the only FCRA-compliant NGO management platform in India — handles donor management, project tracking, fund utilisation reports, and volunteer management all in one.",
+   "features": [
+    "FCRA compliance & reporting",
+    "Donor database & receipt generation",
+    "Project & fund utilisation tracking",
+    "Volunteer management module",
+    "80G certificate automation",
+    "Impact reporting dashboard"
+   ],
+   "stack": [
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "PDF Engine",
+    "Razorpay",
+    "AWS"
+   ],
+   "demo": "See NGOAxis live — no commitment.",
+   "stats": [
+    [
+     "40+",
+     "NGOs Live"
+    ],
+    [
+     "FCRA",
+     "Compliant"
+    ],
+    [
+     "₹2Cr+",
+     "Donations Managed"
+    ],
+    [
+     "2023",
+     "Year Launched"
+    ]
+   ],
+   "galleryText": "A visual walkthrough of every major screen in NGOAxis.",
+   "screens": [
+    [
+     "NGO Dashboard",
+     "Fund overview, active projects & upcoming compliances"
+    ],
+    [
+     "Donor Management",
+     "Complete donor database with communication history"
+    ],
+    [
+     "Fund Tracking",
+     "Project-wise fund allocation & utilisation tracking"
+    ],
+    [
+     "FCRA Reports",
+     "Auto-generated FC-4 and compliance reports"
+    ],
+    [
+     "80G Certificates",
+     "Automatic 80G receipt generation for all donors"
+    ],
+    [
+     "Volunteer Portal",
+     "Volunteer registration, hours tracking & certificates"
+    ]
+   ],
+   "note": "Transparent pricing — no hidden charges. Cancel anytime after 3 months.",
+   "plans": [
+    {
+     "name": "BASIC",
+     "price": "₹1,499",
+     "best": false,
+     "per": "/month",
+     "items": [
+      "Up to 500 donors",
+      "Donor management",
+      "Donation tracking",
+      "Basic reports",
+      "Email support"
+     ]
+    },
+    {
+     "name": "STANDARD",
+     "price": "₹3,999",
+     "best": true,
+     "per": "/month",
+     "items": [
+      "Unlimited donors",
+      "Everything in Basic",
+      "FCRA compliance module",
+      "80G certificate automation",
+      "Project tracking",
+      "Priority support"
+     ]
+    },
+    {
+     "name": "PREMIUM",
+     "price": "₹7,499",
+     "best": false,
+     "per": "/month",
+     "items": [
+      "Multiple branches",
+      "Everything in Standard",
+      "Multi-branch NGO",
+      "Custom reports",
+      "Volunteer portal",
+      "Dedicated manager"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "HotelAxis",
+   "short": "Hotel",
+   "category": "HOSPITALITY",
+   "tagline": "Hotel & Property Management System",
+   "badges": [
+    "40+ Properties",
+    "Since 2022"
+   ],
+   "about": "HotelAxis is a cloud-based PMS for hotels, resorts & service apartments. Front desk, housekeeping, OTA channel management, restaurant POS and guest CRM — all from one screen.",
+   "features": [
+    "Front desk with real-time room status",
+    "OTA channel manager integration",
+    "Restaurant & room service POS",
+    "Housekeeping task management",
+    "GST-compliant billing",
+    "Guest history & CRM"
+   ],
+   "stack": [
+    "React",
+    "Node.js",
+    "MongoDB",
+    "Socket.io",
+    "Stripe",
+    "OTA APIs"
+   ],
+   "demo": "See HotelAxis live — no commitment.",
+   "stats": [
+    [
+     "40+",
+     "Properties Live"
+    ],
+    [
+     "5k+",
+     "Monthly Check-ins"
+    ],
+    [
+     "35%",
+     "Occupancy Lift Avg"
+    ],
+    [
+     "2022",
+     "Year Launched"
+    ]
+   ],
+   "galleryText": "A visual walkthrough of every major screen in HotelAxis.",
+   "screens": [
+    [
+     "Front Desk",
+     "Room grid with check-in, check-out & housekeeping status"
+    ],
+    [
+     "Reservation Calendar",
+     "Drag-to-extend bookings with rate management"
+    ],
+    [
+     "Channel Manager",
+     "Sync availability across MakeMyTrip, Booking.com, Airbnb"
+    ],
+    [
+     "Restaurant POS",
+     "Integrated restaurant billing with room charge posting"
+    ],
+    [
+     "Housekeeping App",
+     "Mobile task assignment & status for housekeeping team"
+    ],
+    [
+     "Reports Dashboard",
+     "Occupancy, ADR, RevPAR reports with trend analysis"
+    ]
+   ],
+   "note": "Transparent pricing — no hidden charges. Cancel anytime after 3 months.",
+   "plans": [
+    {
+     "name": "SMALL",
+     "price": "₹2,499",
+     "best": false,
+     "per": "/month",
+     "items": [
+      "Up to 20 rooms",
+      "Front desk module",
+      "Booking management",
+      "Basic billing",
+      "Email support"
+     ]
+    },
+    {
+     "name": "STANDARD",
+     "price": "₹5,499",
+     "best": true,
+     "per": "/month",
+     "items": [
+      "Up to 60 rooms",
+      "Everything in Small",
+      "OTA channel manager",
+      "Restaurant POS",
+      "Housekeeping app",
+      "GST billing"
+     ]
+    },
+    {
+     "name": "FULL SUITE",
+     "price": "₹9,999",
+     "best": false,
+     "per": "/month",
+     "items": [
+      "Unlimited rooms",
+      "Everything in Standard",
+      "Multi-property",
+      "Custom reports",
+      "Guest CRM",
+      "Dedicated support"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FoodAxis",
+   "short": "Food",
+   "category": "RESTAURANTS",
+   "tagline": "Restaurant & Food Business Management Platform",
+   "badges": [
+    "60+ Restaurants",
+    "Since 2022"
+   ],
+   "about": "FoodAxis is a complete restaurant management platform — touch POS, KOT printing, table management, Zomato & Swiggy integration, inventory, and GST billing built for Indian restaurants.",
+   "features": [
+    "Touch-based POS with KOT printing",
+    "Table & takeaway order management",
+    "Zomato & Swiggy integration",
+    "Inventory & recipe management",
+    "Staff management & shift tracking",
+    "GST-compliant billing"
+   ],
+   "stack": [
+    "React",
+    "Node.js",
+    "MySQL",
+    "Print API",
+    "Zomato API",
+    "Swiggy API"
+   ],
+   "demo": "See FoodAxis live — no commitment.",
+   "stats": [
+    [
+     "60+",
+     "Restaurants Live"
+    ],
+    [
+     "1M+",
+     "Orders Processed"
+    ],
+    [
+     "4.7★",
+     "Restaurant Rating"
+    ],
+    [
+     "2022",
+     "Year Launched"
+    ]
+   ],
+   "galleryText": "A visual walkthrough of every major screen in FoodAxis.",
+   "screens": [
+    [
+     "POS Terminal",
+     "Fast touch POS with item search, modifiers & quick billing"
+    ],
+    [
+     "Table Management",
+     "Visual floor plan with real-time table status"
+    ],
+    [
+     "KOT System",
+     "Automatic kitchen order tickets to kitchen printer/display"
+    ],
+    [
+     "Delivery Dashboard",
+     "Zomato & Swiggy orders directly in FoodAxis — no manual entry"
+    ],
+    [
+     "Inventory Module",
+     "Recipe-based inventory deduction with low stock alerts"
+    ],
+    [
+     "Sales Analytics",
+     "Daily sales, item-wise analysis & staff performance trends"
+    ]
+   ],
+   "note": "Transparent pricing — no hidden charges. Cancel anytime after 3 months.",
+   "plans": [
+    {
+     "name": "STARTER",
+     "price": "₹1,499",
+     "best": false,
+     "per": "/month",
+     "items": [
+      "1 outlet",
+      "POS terminal",
+      "Table management",
+      "KOT printing",
+      "Daily sales reports"
+     ]
+    },
+    {
+     "name": "PRO",
+     "price": "₹3,499",
+     "best": true,
+     "per": "/month",
+     "items": [
+      "Up to 3 outlets",
+      "Everything in Starter",
+      "Delivery integration",
+      "Inventory module",
+      "Staff management",
+      "GST billing"
+     ]
+    },
+    {
+     "name": "CHAIN",
+     "price": "₹7,999",
+     "best": false,
+     "per": "/month",
+     "items": [
+      "Unlimited outlets",
+      "Everything in Pro",
+      "Central dashboard",
+      "Recipe management",
+      "Loyalty program",
+      "Dedicated support"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "PropAxis",
+   "short": "Real Estate",
+   "category": "REAL ESTATE",
+   "tagline": "Real Estate CRM & Property Management Software",
+   "badges": [
+    "₹500Cr+ Properties",
+    "Since 2023"
+   ],
+   "about": "PropAxis is a real estate CRM for builders, brokers & property managers. Lead tracking, site visits, payment schedules, agreement management and broker commission — all in one platform.",
+   "features": [
+    "Lead capture from website & portals",
+    "Site visit scheduling & tracking",
+    "Payment schedule & collection",
+    "Agreement & document management",
+    "Broker commission management",
+    "99acres & MagicBricks integration"
+   ],
+   "stack": [
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "DocuSign",
+    "99acres API",
+    "AWS S3"
+   ],
+   "demo": "See PropAxis live — no commitment.",
+   "stats": [
+    [
+     "₹500Cr+",
+     "Properties Managed"
+    ],
+    [
+     "30+",
+     "Builders & Brokers"
+    ],
+    [
+     "5k+",
+     "Leads Tracked"
+    ],
+    [
+     "2023",
+     "Year Launched"
+    ]
+   ],
+   "galleryText": "A visual walkthrough of every major screen in PropAxis.",
+   "screens": [
+    [
+     "CRM Pipeline",
+     "Visual lead pipeline from inquiry to possession"
+    ],
+    [
+     "Property Inventory",
+     "Manage units with floor plans, pricing & availability"
+    ],
+    [
+     "Site Visit Tracker",
+     "Schedule, assign & track site visits with follow-up reminders"
+    ],
+    [
+     "Payment Schedule",
+     "Construction-linked payment plans with automated reminders"
+    ],
+    [
+     "Document Vault",
+     "Store and share agreements, NOCs & possession letters"
+    ],
+    [
+     "Commission Module",
+     "Auto-calculate & track broker commissions across deals"
+    ]
+   ],
+   "note": "Transparent pricing — no hidden charges. Cancel anytime after 3 months.",
+   "plans": [
+    {
+     "name": "BROKER",
+     "price": "₹1,999",
+     "best": false,
+     "per": "/month",
+     "items": [
+      "1 user · 50 leads/mo",
+      "CRM pipeline",
+      "Lead management",
+      "Site visit tracking",
+      "Basic reports"
+     ]
+    },
+    {
+     "name": "BUILDER",
+     "price": "₹7,999",
+     "best": true,
+     "per": "/month",
+     "items": [
+      "10 users · unlimited leads",
+      "Everything in Broker",
+      "Payment schedule",
+      "Document management",
+      "Commission tracking",
+      "Portal integrations"
+     ]
+    },
+    {
+     "name": "ENTERPRISE",
+     "price": "Custom",
+     "best": false,
+     "items": [
+      "Large builders & groups",
+      "Everything in Builder",
+      "Multi-project",
+      "Custom reports",
+      "API access",
+      "Dedicated manager"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CRMAxis",
+   "short": "CRM",
+   "category": "300+ Sales Teams",
+   "tagline": "ABOUT CRMAXIS",
+   "badges": [
+    "CRMAxis is a powerful yet simple CRM for Indian SMEs — captures leads from every source, tracks the pipeline, automates follow-ups, and gives managers real-time visibility into team performance.",
+    "Multi-source lead capture"
+   ],
+   "about": "CRMAxis is a powerful yet simple CRM for Indian SMEs — captures leads from every source, tracks the pipeline, automates follow-ups, and gives managers real-time visibility into team performance.",
+   "features": [
+    "Multi-source lead capture",
+    "Visual sales pipeline (Kanban)",
+    "Automated follow-up sequences",
+    "Quotation & proposal builder",
+    "Team performance analytics",
+    "WhatsApp & email communication log"
+   ],
+   "stack": [
+    "React",
+    "Node.js",
+    "MongoDB",
+    "Redis",
+    "Twilio",
+    "SendGrid"
+   ],
+   "demo": "See CRMAxis live — no commitment.",
+   "stats": [
+    [
+     "300+",
+     "Sales Teams"
+    ],
+    [
+     "2M+",
+     "Leads Tracked"
+    ],
+    [
+     "40%",
+     "Avg Conversion Lift"
+    ],
+    [
+     "2023",
+     "Year Launched"
+    ]
+   ],
+   "galleryText": "A visual walkthrough of every major screen in CRMAxis.",
+   "screens": [
+    [
+     "Sales Pipeline",
+     "Kanban pipeline with deal value, probability & next action"
+    ],
+    [
+     "Lead Inbox",
+     "Unified inbox for leads — web, Facebook, IndiaMART"
+    ],
+    [
+     "Quotation Builder",
+     "Professional PDF quotations in seconds with custom branding"
+    ],
+    [
+     "Follow-up Sequences",
+     "Automated multi-step follow-up via email & WhatsApp"
+    ],
+    [
+     "Team Dashboard",
+     "Manager view of team activities & targets vs achievement"
+    ],
+    [
+     "Mobile CRM",
+     "Full CRM on mobile — call, log & update on the go"
+    ]
+   ],
+   "note": "Transparent pricing — no hidden charges. Cancel anytime after 3 months.",
+   "plans": [
+    {
+     "name": "STARTER",
+     "price": "₹999",
+     "best": false,
+     "per": "/user/mo",
+     "items": [
+      "Up to 5 users",
+      "Lead management",
+      "Pipeline tracking",
+      "Basic automation",
+      "Email support"
+     ]
+    },
+    {
+     "name": "TEAM",
+     "price": "₹1,799",
+     "best": true,
+     "per": "/user/mo",
+     "items": [
+      "Up to 25 users",
+      "Everything in Starter",
+      "Quotation builder",
+      "Follow-up sequences",
+      "WhatsApp integration",
+      "Manager analytics"
+     ]
+    },
+    {
+     "name": "SCALE",
+     "price": "₹2,499",
+     "best": false,
+     "per": "/user/mo",
+     "items": [
+      "Unlimited users",
+      "Everything in Team",
+      "Custom fields & stages",
+      "API access",
+      "Advanced reports",
+      "Priority support"
+     ]
+    }
+   ]
+  }
+ ]
+}

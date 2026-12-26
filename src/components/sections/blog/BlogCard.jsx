@@ -1,14 +1,14 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, Calendar, Clock } from "lucide-react";
 import TiltCard from "../../ui/TiltCard.jsx";
-import { SITE } from "../../../data/nav.js";
+import { linkProps } from "../../../data/nav.js";
 import LiquidHeart from "../../ui/LiquidHeart.jsx";
 
 /** One article. Demo posts open here; the live site's own articles open there. */
 export default function BlogCard({ post }) {
   const { title, excerpt, date, minutes, image, category, author, demo, slug, path } = post;
   const Tag = demo ? Link : "a";
-  const target = demo ? { to: `/blogs/${slug}` } : { href: SITE + path, target: "_blank", rel: "noreferrer" };
+  const target = demo ? { to: `/blogs/${slug}` } : linkProps(path);
 
   return (
     <TiltCard max={6}>
@@ -29,7 +29,7 @@ export default function BlogCard({ post }) {
           </span>
         </span>
       </Tag>
-      <LiquidHeart id={`blog:${title}`} label={title} className="top-[128px] right-3" />
+      <LiquidHeart id={`blog:${title}`} label={title} className="top-[178px] right-3" />
       </div>
     </TiltCard>
   );

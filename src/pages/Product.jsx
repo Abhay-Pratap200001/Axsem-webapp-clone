@@ -1,21 +1,23 @@
+import { later } from "../components/ui/later.jsx";
 import { Navigate, useParams } from "react-router-dom";
 import ServiceHero from "../components/sections/service/ServiceHero.jsx";
-import StatStrip from "../components/sections/service/StatStrip.jsx";
-import Overview from "../components/sections/service/Overview.jsx";
-import Offers from "../components/sections/service/Offers.jsx";
-import Process from "../components/sections/service/Process.jsx";
-import TechStack from "../components/sections/service/TechStack.jsx";
-import ServiceFaq from "../components/sections/service/ServiceFaq.jsx";
-import ServiceCta from "../components/sections/service/ServiceCta.jsx";
 import ModuleWindow from "../components/sections/product/ModuleWindow.jsx";
 import DashMock from "../components/sections/product/DashMock.jsx";
-import Compare from "../components/sections/product/Compare.jsx";
-import Pricing from "../components/sections/product/Pricing.jsx";
-import Marquee from "../components/ui/Marquee.jsx";
 import { products } from "../data/products.js";
 import { FancyContext } from "../lib/fancy.js";
 import "../components/sections/service/service.css";
 import "../components/sections/product/product.css";
+
+// Each of these is loaded and animated only when you scroll to it.
+const StatStrip = later(() => import("../components/sections/service/StatStrip.jsx"), 200);
+const Overview = later(() => import("../components/sections/service/Overview.jsx"), 700);
+const Compare = later(() => import("../components/sections/product/Compare.jsx"), 600);
+const Marquee = later(() => import("../components/ui/Marquee.jsx"), 90);
+const Offers = later(() => import("../components/sections/service/Offers.jsx"), 900);
+const Process = later(() => import("../components/sections/service/Process.jsx"), 700);
+const TechStack = later(() => import("../components/sections/service/TechStack.jsx"), 500);
+const ServiceFaq = later(() => import("../components/sections/service/ServiceFaq.jsx"), 700);
+const Pricing = later(() => import("../components/sections/product/Pricing.jsx"), 900);
 
 // How cards enter and text arrives, different from page to page.
 const styles = {
@@ -52,13 +54,12 @@ export default function Product() {
           {product.compare && <Compare {...product.compare} />}
           {product.scenarios && <Offers {...product.scenarios} compact />}
           <div aria-hidden className="-my-4">
-            <Marquee items={product.offers.cards.map((card) => card.title)} className="-rotate-1" itemClassName="border-transparent bg-gradient-to-r from-brand to-[#5a5ab5] px-6 py-3 font-display !text-white" />
+            <Marquee items={product.offers.cards.map((card) => card.title)} itemClassName="border-transparent bg-gradient-to-r from-brand to-[#5a5ab5] px-6 py-3 font-display !text-white" />
           </div>
           <Offers {...product.offers} />
           <Process {...product.process} />
           <TechStack {...product.tech} />
           <ServiceFaq {...product.faq} />
-          <ServiceCta {...product.cta} />
           {product.pricing && <Pricing {...product.pricing} />}
         </div>
       </div>

@@ -1,0 +1,9 @@
+/* Light theme only: a white banner with dark text. Dark mode keeps the original look. */
+html:not(.dark) .home-hero { background: #fff; color: #14122b; }
+html:not(.dark) .home-hero > div[aria-hidden] { opacity: 0.22; }
+html:not(.dark) .home-hero .glass { border-color: rgb(20 18 43 / 0.09); background: rgb(255 255 255 / 0.75); box-shadow: 0 14px 40px -22px rgb(30 20 80 / 0.35); }
+html:not(.dark) .home-hero .hero-copy { color: #5a5a7a; }
+html:not(.dark) .home-hero .hero-ghost { color: #14122b; border-color: rgb(20 18 43 / 0.18); }
+html:not(.dark) .home-hero .hero-ghost:hover { border-color: #f05a28; color: #f05a28; }
+/* The code window stays dark, so its coloured code is still easy to read. */
+html:not(.dark) .home-hero .hero-code { background: #14122b; border-color: #14122b; color: #fff; box-shadow: 0 30px 60px -28px rgb(30 20 80 / 0.55); }

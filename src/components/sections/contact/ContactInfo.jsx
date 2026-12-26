@@ -4,13 +4,10 @@ import SplitHeading from "../../ui/SplitHeading.jsx";
 import Words from "../../ui/Words.jsx";
 import { company } from "../../../data/site.js";
 
-// Map location used on axsemsoftwares.com/contact.
-const map = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.7585126792114!2d80.99709397565859!3d26.879412461520516!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x181a471a50caac7%3A0x55a7031c773213f2!2sAxsem%20Softwares%20Private%20Limited!5e0!3m2!1sen!2sin!4v1779960786817!5m2!1sen!2sin";
-
 const rows = [
   [Phone, company.phone, company.phoneHref],
-  [Mail, "info@axsemsoftwares.com", `mailto:${company.email}`],
-  [MapPin, "12/2, Near Central Academy, Sector 12, Indira Nagar, Lucknow, UP – 226016", company.mapUrl],
+  [Mail, company.email, `mailto:${company.email}`],
+  [MapPin, company.address, company.mapUrl],
   [Clock, "Mon – Sat · 9:00 AM – 7:00 PM"],
 ];
 
@@ -33,7 +30,7 @@ export default function ContactInfo() {
           );
         })}
       </ul>
-      <iframe src={map} title="Location Map" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen className="ct-map" />
+      <iframe src={company.mapEmbed} title="Location Map" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen className="ct-map" />
       <p className="ct-note"><strong>Note:</strong> For careers, please visit our Careers page or email us directly with the role mentioned.</p>
     </motion.section>
   );

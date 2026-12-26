@@ -13,12 +13,40 @@ const saved = () => {
   }
 };
 
-/** A heart that fills with sloshing liquid. The choice stays in this browser only. */
-export default function LiquidHeart({ id, label, className }) {
+/** The heart itself: two waves of liquid clipped to the shape, with a shine on top. */
+function Heart() {
   const clip = useId();
+  return (
+    <svg viewBox="0 0 24 24" className="lh-svg" aria-hidden="true">
+      <clipPath id={clip}><path d={HEART} /></clipPath>
+      <g clipPath={`url(#${clip})`}>
+        <g className="lh-level">
+          <path className="lh-wave lh-back" d="M-24 4q6-4 12 0t12 0t12 0t12 0t12 0v24h-60z" />
+          <path className="lh-wave" d="M-24 5q6 4 12 0t12 0t12 0t12 0t12 0v24h-60z" />
+          <circle className="lh-bubble" cx="9" cy="17" r="1.1" />
+          <circle className="lh-bubble lh-bubble-2" cx="15" cy="18" r="0.8" />
+        </g>
+      </g>
+      <path d={HEART} className="lh-line" />
+      <path d="M6.2 8.6c.5-1.2 1.5-1.9 2.8-2" className="lh-shine" />
+    </svg>
+  );
+}
+
+/** Shock rings and little hearts flying out. */
+function Burst() {
+  return (
+    <span aria-hidden className="lh-burst">
+      <b /><b />
+      {Array.from({ length: 14 }, (_, i) => <i key={i} style={{ "--turn": `${(i * 360) / 14}deg`, "--far": i % 2 ? 0.7 : 1 }}>{"\u2665"}</i>)}
+    </span>
+  );
+}
+
+/** A heart that fills with sloshing liquid. The choice stays in this browser only. */
+export default function LiquidHeart({ id, label, className, big = false }) {
   const [liked, setLiked] = useState(() => saved().includes(id));
   const [burst, setBurst] = useState(0);
-
   const toggle = () => {
     const next = !liked;
     setLiked(next);
@@ -32,22 +60,13 @@ export default function LiquidHeart({ id, label, className }) {
   };
 
   return (
-    <motion.button type="button" onClick={toggle} whileTap={{ scale: 0.8 }} whileHover={{ scale: 1.14 }} aria-pressed={liked} aria-label={`Like ${label}`} className={cn("lh", liked && "lh-on", className)}>
-      <svg viewBox="0 0 24 24" className="size-5" aria-hidden="true">
-        <clipPath id={clip}><path d={HEART} /></clipPath>
-        <g clipPath={`url(#${clip})`}>
-          <g className="lh-level">
-            <path className="lh-wave lh-back" d="M-24 4q6-3 12 0t12 0t12 0t12 0t12 0v24h-60z" />
-            <path className="lh-wave" d="M-24 5q6 3 12 0t12 0t12 0t12 0t12 0v24h-60z" />
-          </g>
-        </g>
-        <path d={HEART} className="lh-line" />
-      </svg>
-      {liked && burst > 0 && (
-        <span key={burst} aria-hidden className="lh-drops">
+    <motion.button type="button" onClick={toggle} whileTap={{ scale: 0.8 }} whileHover={{ scale: 1.14 }} aria-pressed={liked} aria-label={`Like ${label}`} className={cn("lh", big && "lh-big", liked && "lh-on", className)}>
+      <span key={burst} className={cn("lh-pop", big && liked && burst > 0 && "lh-popping")}><Heart /></span>
+      {liked && burst > 0 && (big ? <Burst key={`burst-${burst}`} /> : (
+        <span key={`drops-${burst}`} aria-hidden className="lh-drops">
           {Array.from({ length: 6 }, (_, i) => <i key={i} style={{ "--turn": `${i * 60}deg` }} />)}
         </span>
-      )}
+      ))}
     </motion.button>
   );
 }

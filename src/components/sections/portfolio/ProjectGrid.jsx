@@ -3,10 +3,18 @@ import { AnimatePresence, motion } from "motion/react";
 import { ArrowRight, ArrowUpRight, RotateCw, Search, SlidersHorizontal } from "lucide-react";
 import Words from "../../ui/Words.jsx";
 import TiltCard from "../../ui/TiltCard.jsx";
-import { SITE } from "../../../data/nav.js";
+import { linkProps } from "../../../data/nav.js";
 import { cn } from "../../../lib/cn.js";
 import TapPill from "../../ui/TapPill.jsx";
 import LiquidHeart from "../../ui/LiquidHeart.jsx";
+import { coverFor } from "./projectImages.js";
+
+/** The first three tags, then one "+N" for the rest. A list may already end in its own "+N". */
+function fewer(tags) {
+  const names = tags.filter((tag) => !tag.startsWith("+"));
+  const hidden = tags.filter((tag) => tag.startsWith("+")).reduce((sum, tag) => sum + Number(tag), 0) + Math.max(names.length - 3, 0);
+  return hidden ? [...names.slice(0, 3), `+${hidden}`] : names;
+}
 
 /** Searchable, filterable project cards. Case studies open on the live site. */
 export default function ProjectGrid({ items, search, categories }) {
@@ -48,24 +56,25 @@ export default function ProjectGrid({ items, search, categories }) {
             <motion.div key={`${round}-${p.title}`} layout initial={{ opacity: 0, y: 80, rotateX: -35, scale: 0.85 }} whileInView={{ opacity: 1, y: 0, rotateX: 0, scale: 1 }} viewport={{ once: true, amount: 0.1 }} exit={{ opacity: 0, scale: 0.4, rotate: 12 }} transition={{ type: "spring", stiffness: 70, damping: 14, delay: (i % 3) * 0.12 }} style={{ transformPerspective: 1200 }}>
               <TiltCard max={6}>
                 <article className="pf-card fx-edge">
-                  <div className="pf-thumb" style={{ "--turn": `${(i * 47) % 360}deg` }}>
-                    <span aria-hidden className="pf-lines"><i /><i /><i /></span>
-                    <span aria-hidden className="pf-letter">{p.letter}</span>
+                  <div className="pf-thumb">
+                    <img src={coverFor(p.title)} alt="" loading="lazy" className="pf-cover" />
+                    <span aria-hidden className="pf-shade" />
+                    <span aria-hidden className="pf-number">{String(i + 1).padStart(2, "0")}</span>
                     <LiquidHeart id={`project:${p.title}`} label={p.title} className="top-3 right-3" />
-                    <a className="pf-view" href={SITE + p.href} target="_blank" rel="noreferrer"><span>View Project<ArrowUpRight className="size-4" /></span></a>
+                    <a className="pf-view" {...linkProps(p.href)}><span>View Project<ArrowUpRight className="size-4" /></span></a>
                   </div>
                   <div className="pf-body">
+                    <span aria-hidden className="pf-letter">{p.letter}</span>
                     <p className="pf-top"><span className="pf-category">{p.category}</span><span>{p.year}</span><span className="pf-status">{p.status}</span></p>
                     <h3><Words text={p.title} letters /></h3>
                     <p className="pf-tagline"><Words text={p.tagline} /></p>
-                    <p className="pf-overview">{p.overview}</p>
                     <ul className="pf-tags">
-                      {p.tags.map((tag, t) => <motion.li key={tag} initial={{ opacity: 0, scale: 0 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ type: "spring", delay: 0.3 + t * 0.08 }}>{tag}</motion.li>)}
+                      {fewer(p.tags).map((tag, t) => <motion.li key={tag} initial={{ opacity: 0, scale: 0 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ type: "spring", delay: 0.3 + t * 0.08 }}>{tag}</motion.li>)}
                     </ul>
-                    <div className="pf-results">
-                      {p.results.map(([metric, label]) => <p key={label}><strong>{metric}</strong><span>{label}</span></p>)}
+                    <div className="pf-foot">
+                      {p.results[0] && <p title={p.results[0].join(" ")}><strong>{p.results[0][0]}</strong> {p.results[0][1]}</p>}
+                      <a className="pf-study" {...linkProps(p.href)}>Case Study<ArrowRight className="size-4" /></a>
                     </div>
-                    <a className="pf-study" href={SITE + p.href} target="_blank" rel="noreferrer">Case Study<ArrowRight className="size-4" /></a>
                   </div>
                 </article>
               </TiltCard>

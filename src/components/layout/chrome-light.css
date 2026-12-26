@@ -1,0 +1,15 @@
+/* The top contact bar and footer are dark by design; these are their light-theme colours. */
+html:not(.dark) .site-top { background-color: #f6f5fc; color: #14122b; border-bottom: 1px solid rgb(20 18 43 / 0.08); }
+
+html:not(.dark) .site-foot { background-color: #f6f5fc; color: #14122b; border-top: 1px solid rgb(20 18 43 / 0.08); }
+html:not(.dark) .site-foot :is(.text-white\/85, .text-white\/80) { color: #33314f; }
+html:not(.dark) .site-foot :is(.text-white\/65, .text-white\/50, .text-white\/45) { color: #5a5a7a; }
+html:not(.dark) .site-foot strong.text-white { color: #14122b; }
+html:not(.dark) .site-foot :is(.border-white\/10, .border-white\/15, .border-white\/20) { border-color: rgb(20 18 43 / 0.12); }
+html:not(.dark) .site-foot :is(.footer-card, .bg-white\/5, .bg-white\/\[0\.04\]) { background-color: rgb(255 255 255 / 0.85); }
+html:not(.dark) .site-foot .footer-card:hover { border-color: rgb(240 90 40 / 0.55); }
+html:not(.dark) .site-foot li.text-white { color: #14122b; }
+html:not(.dark) .site-foot a.border:hover { border-color: #f05a28; }
+html:not(.dark) .site-foot .footer-link:hover { color: #d9481a; }
+/* Buttons filled with orange keep white lettering. */
+html:not(.dark) .site-foot :is(.from-brand) { color: #fff; }

@@ -6,22 +6,25 @@
 .pf-cats { display: flex; align-items: center; gap: 8px; color: #8a8aaa; }
 .pf-cat { position: relative; padding: 8px 18px; border-radius: 99px; font-size: 13px; font-weight: 700; cursor: pointer; }
 .pf-cat-on { color: #fff; }
-.pf-cat-bg { position: absolute; inset: 0; border-radius: 99px; background: linear-gradient(135deg, #f05a28, #5a5ab5); }
+.pf-cat-bg { position: absolute; inset: 0; border-radius: 99px; background: linear-gradient(90deg, #f05a28, #e63b2a); box-shadow: 0 10px 15px -3px rgb(240 90 40 / 0.3); }
 .pf-count { margin: 16px 0; font-size: 13px; color: #8a8aaa; }
 .pf-grid { display: grid; gap: 24px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
 .pf-grid > div > div { height: 100%; }
 .pf-card { position: relative; display: flex; flex-direction: column; height: 100%; overflow: hidden; border: 1.5px solid #ebebf5; border-radius: 22px; background: #fff; transition: box-shadow 0.35s; }
 .pf-card:hover { box-shadow: 0 24px 50px -18px rgb(240 90 40 / 0.45); }
 
-/* Letter tile: a slowly turning wash of colour, drifting lines and a letter that flips on hover. */
-.pf-thumb { position: relative; display: grid; place-items: center; height: 170px; overflow: hidden; background: linear-gradient(135deg, #1d1940, #3d2a6e); }
-.pf-thumb::before { content: ""; position: absolute; inset: -60%; background: conic-gradient(from var(--turn), transparent, rgb(240 90 40 / 0.6), transparent 40%, rgb(91 110 225 / 0.55), transparent 80%); animation: pf-turn 9s linear infinite; }
-.pf-lines { position: absolute; inset: 0; display: grid; align-content: center; gap: 26px; }
-.pf-lines i { display: block; height: 1px; background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.55), transparent); animation: pf-sweep 3.6s ease-in-out infinite; }
-.pf-lines i:nth-child(2) { animation-delay: -1.2s; }
-.pf-lines i:nth-child(3) { animation-delay: -2.4s; }
-.pf-letter { position: relative; display: grid; place-items: center; width: 78px; height: 78px; border-radius: 22px; background: linear-gradient(135deg, #f05a28, #ff8c5a); color: #fff; font-family: var(--font-display); font-size: 34px; font-weight: 800; box-shadow: 0 14px 30px -8px rgb(0 0 0 / 0.5); transition: rotate 0.7s, scale 0.35s, border-radius 0.35s; animation: fx-bob 4s ease-in-out infinite; }
-.pf-card:hover .pf-letter { rotate: y 360deg; scale: 1.15; border-radius: 50%; }
+/* Cover picture, fading into the card, with the project's letter riding its lower edge. */
+.pf-card { --pf-card: #fff; }
+html.dark .pf-card { --pf-card: #1d1a39; }
+.pf-card::before { content: ""; position: absolute; z-index: 20; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #f05a28, #6b3fa0, #3d3d9e); transform: scaleX(0); transform-origin: left; transition: transform 0.45s; }
+.pf-card:hover::before { transform: scaleX(1); }
+.pf-thumb { position: relative; height: 230px; overflow: hidden; }
+.pf-cover { width: 100%; height: 100%; object-fit: cover; transition: scale 0.6s; }
+.pf-card:hover .pf-cover { scale: 1.1; }
+.pf-shade { position: absolute; inset: auto 0 0; height: 26%; background: linear-gradient(to top, var(--pf-card), transparent); pointer-events: none; }
+.pf-number { position: absolute; top: 12px; left: 12px; padding: 4px 10px; border-radius: 99px; background: rgb(20 18 43 / 0.75); color: #fff; font-family: var(--font-display); font-size: 12px; font-weight: 800; }
+.pf-letter { position: relative; z-index: 2; display: grid; place-items: center; width: 54px; height: 54px; margin-top: -48px; border: 4px solid var(--pf-card); border-radius: 17px; background: linear-gradient(135deg, #f05a28, #6b3fa0); color: #fff; font-family: var(--font-display); font-size: 22px; font-weight: 800; box-shadow: 0 10px 22px -8px rgb(240 90 40 / 0.7); transition: rotate 0.6s, translate 0.3s; }
+.pf-card:hover .pf-letter { rotate: y 360deg; translate: 0 -5px; }
 .pf-view { position: absolute; inset: 0; display: grid; place-items: end center; padding-bottom: 14px; background: rgb(20 18 43 / 0.45); clip-path: circle(0% at 50% 100%); transition: clip-path 0.55s ease; }
 .pf-view span { display: flex; align-items: center; gap: 6px; padding: 8px 18px; border-radius: 99px; background: #fff; color: #14122b; font-size: 12.5px; font-weight: 700; }
 .pf-card:hover .pf-view, .pf-view:focus-visible { clip-path: circle(150% at 50% 100%); }
@@ -67,3 +70,23 @@ html.dark .pf-tags li { background: rgb(240 90 40 / 0.12); color: #d9d6ff; }
 @keyframes pf-sweep { 0%, 100% { translate: -40% 0; } 50% { translate: 40% 0; } }
 @keyframes pf-live { from { box-shadow: 0 0 0 0 rgb(14 158 110 / 0.6); } to { box-shadow: 0 0 0 8px rgb(14 158 110 / 0); } }
 @media (prefers-reduced-motion: reduce) { .pf-thumb::before, .pf-lines i, .pf-letter, .pf-status::before, .pf-industries span { animation: none; } }
+
+/* The case study link becomes a button when the card is hovered. */
+.pf-study { padding: 7px 14px; border-radius: 99px; transition: background 0.3s, color 0.3s, gap 0.3s; }
+.pf-card:hover .pf-study { background: #f05a28; color: #fff; }
+
+/* Card sized like the Home service cards: a tall picture and only the essentials. */
+.pf-thumb { height: 240px; }
+.pf-body { gap: 8px; padding: 0 24px 20px; }
+.pf-letter { margin-top: -28px; }
+.pf-body h3 { font-size: 20px; line-height: 1.3; }
+.pf-tagline { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.pf-tags { flex: 1; align-content: flex-start; }
+.pf-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 12px; border-top: 1px solid rgb(20 18 43 / 0.08); }
+html.dark .pf-foot { border-top-color: rgb(255 255 255 / 0.1); }
+.pf-foot p { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 12px; font-weight: 600; color: #8a8aaa; }
+.pf-foot strong { font-size: 15px; color: #f05a28; }
+.pf-foot .pf-study { flex-shrink: 0; align-self: center; margin-left: auto; margin-right: -6px; }
+.pf-foot p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; white-space: normal; font-size: 11px; line-height: 1.35; }
+/* On wide screens the projects use the same width as the Home cards (the page body is narrower). */
+@media (min-width: 1400px) { section:has(> .pf-grid) { margin-inline: -48px; } }

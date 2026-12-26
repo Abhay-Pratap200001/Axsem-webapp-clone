@@ -46,6 +46,7 @@ html.dark .sv-cta:hover .sv-cta-title, html.dark .sv-cta:hover .sv-cta-sub { col
 
 /* Theme switch: the new colours spread out from the button. */
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-group(pour-edge), ::view-transition-new(pour-edge) { animation: none; mix-blend-mode: normal; }
 
 /* About pages. */
 html.dark .fx-hero { background-color: rgb(23 21 44 / 0.75); }

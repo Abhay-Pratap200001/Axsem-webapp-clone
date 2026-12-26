@@ -1,5 +1,4 @@
-.pg-track { height: 190vh; }
-.pg { position: sticky; top: 112px; height: clamp(440px, calc(100vh - 160px), 620px); overflow: hidden; border-radius: 32px; border: 1px solid rgb(240 90 40 / 0.25); box-shadow: 0 30px 70px -35px rgb(184 64 26 / 0.7); }
+.pg { position: relative; height: clamp(440px, calc(100vh - 160px), 620px); overflow: hidden; border-radius: 32px; border: 1px solid rgb(240 90 40 / 0.25); box-shadow: 0 30px 70px -35px rgb(184 64 26 / 0.7); }
 .pg-layer { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 32px 20px; text-align: center; }
 .pg-dry { background: #fbf3e6; color: #2a1a12; }
 .pg-wet { background: linear-gradient(180deg, #f27a35, #e0531f 38%, #a8321f 68%, #4a1d52); color: #fff6e8; pointer-events: none; clip-path: inset(100% 0 0 0); }
@@ -22,8 +21,6 @@
 @keyframes pg-rise { to { translate: 0 -720px; opacity: 0; } }
 @keyframes pg-light { to { background-position: 420px 0; } }
 @media (prefers-reduced-motion: reduce) {
-  .pg-track { height: auto; }
-  .pg { position: relative; top: 0; }
   .pg-wet { clip-path: none; }
   .pg-wet::before, .pg-bubble { animation: none; }
   .pg-waves { display: none; }

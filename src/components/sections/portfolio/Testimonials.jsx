@@ -3,6 +3,7 @@ import { Star } from "lucide-react";
 import Heading from "../service/Heading.jsx";
 import Flip from "../../ui/Flip.jsx";
 import Words from "../../ui/Words.jsx";
+import LiquidHeart from "../../ui/LiquidHeart.jsx";
 
 export default function Testimonials({ items, ...heading }) {
   return (
@@ -24,6 +25,7 @@ export default function Testimonials({ items, ...heading }) {
           </Flip>
         ))}
       </div>
+      <div className="mt-8 text-center"><LiquidHeart id="page:clients" label="our clients" className="lh-inline mx-auto" /></div>
     </section>
   );
 }

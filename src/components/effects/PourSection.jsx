@@ -4,7 +4,7 @@ import { cn } from "../../lib/cn.js";
 import "./pour-section.css";
 
 /**
- * A panel that fills like a glass as the page scrolls. The content is drawn twice:
+ * A panel that fills like a glass while the pointer rests on it. The content is drawn twice:
  * dry, and in "under the liquid" colours clipped to the wavy surface.
  */
 export default function PourSection({ children, decor, className }) {
@@ -20,7 +20,11 @@ export default function PourSection({ children, decor, className }) {
     let frame = 0;
     let level = 0;
     let slosh = 0;
-    let lastY = window.scrollY;
+    let last = 0;
+    let scrolledAt = 0;
+    let over = false;
+    // A phone has no pointer to rest, so there the panel fills once the page stops with it in view.
+    const touch = window.matchMedia("(hover: none)").matches;
 
     const wave = (width, surface, height, time, shift) => {
       let d = "";
@@ -33,14 +37,18 @@ export default function PourSection({ children, decor, className }) {
 
     const tick = (time) => {
       const { clientWidth: w, clientHeight: h } = glass;
+      const dt = last ? Math.min(time - last, 50) : 16;
+      last = time;
       const box = outer.getBoundingClientRect();
-      // Starts filling as the panel arrives and is full shortly before it lets go.
-      const start = window.innerHeight * 0.75;
-      const goal = Math.max(0, Math.min(1, (start - box.top) / (start - 120 + (box.height - h) * 0.82)));
-      level += (goal - level) * 0.09;
-      // Scrolling faster stirs up bigger waves that settle again.
-      slosh = Math.max(slosh * 0.95, Math.min(22, Math.abs(window.scrollY - lastY) * 0.5));
-      lastY = window.scrollY;
+      const inView = Math.min(box.bottom, window.innerHeight) - Math.max(box.top, 0) > box.height * 0.6;
+      const wanted = touch ? inView : over;
+      // While the page is still moving the water holds its level; scrolling is never held up.
+      const resting = performance.now() - scrolledAt > 300;
+      const goal = !wanted ? 0 : resting ? 1 : level;
+      const before = level;
+      level += (goal - level) * (1 - Math.exp(-dt / 600));
+      // Rising or draining stirs up bigger waves that settle again.
+      slosh = Math.max(slosh * 0.95, Math.min(18, Math.abs(level - before) * h * 1.6));
       const height = 8 + slosh;
       const surface = h + 40 - level * (h + 90);
       const front = wave(w, surface, height, time, 0);
@@ -51,12 +59,31 @@ export default function PourSection({ children, decor, className }) {
     };
     const seen = new IntersectionObserver(([entry]) => {
       cancelAnimationFrame(frame);
+      last = 0;
       if (entry.isIntersecting) frame = requestAnimationFrame(tick);
     });
     seen.observe(outer);
+    const scrolled = () => {
+      scrolledAt = performance.now();
+    };
+    // Moving counts as well as entering: the page can scroll the panel under a still pointer.
+    const enter = () => {
+      over = true;
+    };
+    const leave = () => {
+      over = false;
+    };
+    window.addEventListener("scroll", scrolled, { passive: true });
+    outer.addEventListener("pointerenter", enter);
+    outer.addEventListener("pointermove", enter);
+    outer.addEventListener("pointerleave", leave);
     return () => {
       cancelAnimationFrame(frame);
       seen.disconnect();
+      window.removeEventListener("scroll", scrolled);
+      outer.removeEventListener("pointerenter", enter);
+      outer.removeEventListener("pointermove", enter);
+      outer.removeEventListener("pointerleave", leave);
     };
   }, []);
 

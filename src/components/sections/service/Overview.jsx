@@ -1,7 +1,9 @@
+import { useContext } from "react";
+import { FancyContext } from "../../../lib/fancy.js";
+import LineReveal from "../../ui/LineReveal.jsx";
 import SvgIcon from "../../ui/SvgIcon.jsx";
 import { motion } from "motion/react";
 import { Check } from "lucide-react";
-import SplitHeading from "../../ui/SplitHeading.jsx";
 import Reveal from "../../ui/Reveal.jsx";
 import RevealImage from "../../ui/RevealImage.jsx";
 import TiltCard from "../../ui/TiltCard.jsx";
@@ -9,13 +11,18 @@ import Magnetic from "../../ui/Magnetic.jsx";
 import Button from "../../ui/Button.jsx";
 import { linkProps } from "../../../data/nav.js";
 import Words from "../../ui/Words.jsx";
+import FollowText from "../../effects/FollowText.jsx";
 
 export default function Overview({ title, highlight, paragraphs, checks, actions, image, alt, badges, visual }) {
+  const fancy = useContext(FancyContext);
   return (
     <section className="sv-overview">
       <div className="sv-overview-text">
-        <SplitHeading text={title} highlight={highlight} className="sv-h2 sv-h2-big" />
-        {paragraphs.map((p, i) => <Reveal key={p} delay={i * 0.12} y={16}><p className="sv-para"><Words text={p} /></p></Reveal>)}
+        <FollowText as="h2" text={title} highlight={highlight} className="sv-h2 sv-h2-big" />
+        {/* Product pages already bring their words in one by one; the others unfold line by line. */}
+        {paragraphs.map((p, i) => (fancy
+          ? <Reveal key={p} delay={i * 0.12} y={16}><p className="sv-para"><Words text={p} /></p></Reveal>
+          : <LineReveal key={p} text={p} className="sv-para" delay={i * 0.3} />))}
         <ul className="sv-checks">
           {checks.map((check, i) => (
             <motion.li key={check} initial={{ opacity: 0, x: -24 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.1 }}>

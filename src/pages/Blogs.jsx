@@ -1,11 +1,14 @@
+import { later } from "../components/ui/later.jsx";
 import ServiceHero from "../components/sections/service/ServiceHero.jsx";
 import BlogList from "../components/sections/blog/BlogList.jsx";
-import Newsletter from "../components/sections/blog/Newsletter.jsx";
 import { orbitIcons } from "../data/orbitIcons.js";
 import { FancyContext } from "../lib/fancy.js";
 import "../components/sections/service/service.css";
 import "../components/sections/product/product.css";
 import "../components/sections/blog/blog.css";
+
+// Each of these is loaded and animated only when you scroll to it.
+const Newsletter = later(() => import("../components/sections/blog/Newsletter.jsx"), 350);
 
 const style = { card: "spin", text: "rise" };
 const hero = {

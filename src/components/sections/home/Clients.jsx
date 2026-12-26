@@ -8,6 +8,8 @@ import Reveal from "../../ui/Reveal.jsx";
 import { reviewers, testimonials } from "../../../data/home.js";
 import { cn } from "../../../lib/cn.js";
 
+import TapPill from "../../ui/TapPill.jsx";
+
 export default function Clients() {
   const [active, setActive] = useState(0);
   const [held, setHeld] = useState(false);
@@ -46,7 +48,7 @@ export default function Clients() {
             </AnimatePresence>
           </div>
           <div className="mt-6 flex justify-center gap-2">
-            {testimonials.map((t, i) => <button key={t.name} type="button" onClick={() => setActive(i)} aria-label={`Show review by ${t.name}`} aria-current={i === active} className={cn("h-2.5 cursor-pointer rounded-full transition-all", i === active ? "w-8 bg-brand" : "w-2.5 bg-ink/20")} />)}
+            {testimonials.map((t, i) => <button key={t.name} type="button" onClick={() => setActive(i)} aria-label={`Show review by ${t.name}`} aria-current={i === active} className={cn("relative h-2.5 cursor-pointer rounded-full", i === active ? "w-8" : "w-2.5 bg-ink/20")}>{i === active && <TapPill id="review-pill" className="absolute inset-0 rounded-full bg-gradient-to-r from-brand to-ember" />}</button>)}
           </div>
         </div>
       </Reveal>

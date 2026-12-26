@@ -55,7 +55,9 @@ function glideUpAfterRefresh(lenis) {
   // The page loads lazily. Wait for its content too: the footer alone can make the page tall
   // enough, and content arriving above would then push the scroll position further down.
   const waitForHeight = () => {
-    const ready = document.querySelector("main section") && document.documentElement.scrollHeight - window.innerHeight >= refreshedFrom;
+    const tall = document.documentElement.scrollHeight - window.innerHeight >= refreshedFrom;
+    // Sections below only exist once scrolled to, so after a moment go as far down as there is.
+    const ready = document.querySelector("main section") && (tall || performance.now() - startedAt > 1500);
     if (!ready) {
       // On a very slow load, give up and stay at the top rather than jump to the wrong place.
       if (performance.now() - startedAt < 8000) frame = requestAnimationFrame(waitForHeight);

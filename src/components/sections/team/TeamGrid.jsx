@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import SplitHeading from "../../ui/SplitHeading.jsx";
 import StatGrid from "../../ui/StatGrid.jsx";
 import SocialIcon from "../../ui/SocialIcon.jsx";
 import TiltCard from "../../ui/TiltCard.jsx";
@@ -9,6 +8,7 @@ import { departments, members, teamStats } from "../../../data/team.js";
 import { company, socials } from "../../../data/site.js";
 import { cn } from "../../../lib/cn.js";
 import TapPill from "../../ui/TapPill.jsx";
+import FollowText from "../../effects/FollowText.jsx";
 
 // Cards link to the company's accounts, never to guessed personal ones.
 const links = [...socials.filter((s) => s.name === "LinkedIn" || s.name === "Instagram"), { name: "Mail", href: `mailto:${company.email}` }];
@@ -20,7 +20,7 @@ export default function TeamGrid() {
   return (
     <section className="bg-mist py-20">
       <div className="container-x max-w-6xl">
-        <SplitHeading text="Meet Our Team" className="text-center text-4xl font-extrabold sm:text-5xl" />
+        <FollowText as="h2" text="Meet Our Team" className="text-center text-4xl font-extrabold sm:text-5xl" />
         <p className="mx-auto mt-4 max-w-2xl text-center leading-relaxed text-muted">The brilliant minds behind Axsem&apos;s success. We&apos;re a diverse group of innovators, problem-solvers, and tech enthusiasts dedicated to transforming ideas into powerful digital solutions.</p>
         <TeamRing />
         <StatGrid stats={teamStats} className="mt-10" itemClassName="border-ink/8 bg-white" />

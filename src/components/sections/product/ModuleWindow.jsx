@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useInView } from "react-intersection-observer";
 import SvgIcon from "../../ui/SvgIcon.jsx";
+import TapPill from "../../ui/TapPill.jsx";
 
 /** An app window that walks through the product's features, one at a time. */
 export default function ModuleWindow({ title, items }) {
@@ -25,7 +26,7 @@ export default function ModuleWindow({ title, items }) {
         <div className="pd-side">
           {items.map((item, i) => (
             <button key={item.title} type="button" aria-label={item.title} aria-pressed={i === active} onClick={() => setActive(i)} className="pd-side-btn">
-              {i === active && <motion.span layoutId="pd-pick" className="pd-pick" />}
+              {i === active && <TapPill id="pd-pick" className="pd-pick" />}
               <SvgIcon icon={item.icon} className="relative size-4" />
             </button>
           ))}

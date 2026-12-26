@@ -4,6 +4,7 @@ import RevealImage from "../../ui/RevealImage.jsx";
 import Reveal from "../../ui/Reveal.jsx";
 import StatGrid from "../../ui/StatGrid.jsx";
 import HighlightList from "./HighlightList.jsx";
+import LineReveal from "../../ui/LineReveal.jsx";
 import ScrollHighlight from "../../ui/ScrollHighlight.jsx";
 import collab from "../../../assets/images/team-collab.svg";
 import { story } from "../../../data/home.js";
@@ -28,8 +29,8 @@ export default function Intro() {
         <div>
           <Reveal>
             <h3 className="mb-4 text-2xl font-bold">Built on Passion, Driven by Purpose</h3>
-            <div className="space-y-4 leading-relaxed text-muted">{story.map((p) => <p key={p}>{p}</p>)}</div>
           </Reveal>
+          <div className="space-y-4 leading-relaxed text-muted">{story.map((p, i) => <LineReveal key={p} text={p} delay={i * 0.3} />)}</div>
           <HighlightList />
         </div>
       </div>

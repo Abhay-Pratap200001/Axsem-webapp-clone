@@ -1,6 +1,5 @@
 import { useEffect, useRef } from "react";
 import { useLocation } from "react-router-dom";
-import { prefersReducedMotion } from "../../lib/prefersReducedMotion.js";
 
 const ORANGE = "240,90,40";
 const VIOLET = "142,92,220";
@@ -143,7 +142,7 @@ function sceneFor(path) {
   return network;
 }
 
-/** A fixed canvas behind the whole site, with a different scene for each kind of page. */
+/** A still picture behind the whole site, with a different scene for each kind of page. */
 export default function PageBackdrop() {
   const ref = useRef(null);
   const { pathname } = useLocation();
@@ -153,42 +152,23 @@ export default function PageBackdrop() {
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
     const scene = sceneFor(pathname);
-    const still = prefersReducedMotion();
     const mouse = { x: -999, y: -999 };
     const state = { mouse, set: SYMBOLS[pathname.split("/").pop()] ?? SYMBOLS["web-development"] };
-    let frame = 0;
-    let last = 0;
-
-    const draw = (time) => {
+    const draw = () => {
       ctx.clearRect(0, 0, state.w, state.h);
-      state.t = time / 1000;
+      state.t = 0;
       scene(ctx, state);
     };
-    // Drawn at normal pixel density on purpose: it is a soft backdrop and stays cheap on phones.
     const resize = () => {
       state.w = canvas.width = canvas.clientWidth;
       state.h = canvas.height = canvas.clientHeight;
       state.list = dots(Math.round(Math.min(56, Math.max(18, (state.w * state.h) / 24000))));
-      draw(last);
+      draw();
     };
-    const loop = (time) => {
-      if (time - last > 32) {
-        last = time;
-        draw(time);
-      }
-      frame = requestAnimationFrame(loop);
-    };
-    const move = (e) => { mouse.x = e.clientX; mouse.y = e.clientY; };
 
     resize();
     window.addEventListener("resize", resize);
-    window.addEventListener("pointermove", move, { passive: true });
-    if (!still) frame = requestAnimationFrame(loop);
-    return () => {
-      cancelAnimationFrame(frame);
-      window.removeEventListener("resize", resize);
-      window.removeEventListener("pointermove", move);
-    };
+    return () => window.removeEventListener("resize", resize);
   }, [pathname]);
 
   // The colour washes are plain CSS: moving them costs far less than repainting them on the canvas.

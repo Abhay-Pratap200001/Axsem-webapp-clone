@@ -152,3 +152,16 @@ main section.bg-mist, main div.bg-mist.py-6 { background-color: color-mix(in srg
 @media (max-width: 640px) { .fx-ring-stage { --face: 130px; height: 240px; } }
 /* The ring is wider than small screens; keep its overflow inside the stage. */
 .fx-ring-stage { overflow-x: clip; }
+
+/* ---- Keeping the site light ---- */
+[data-anim-off], [data-anim-off]::before, [data-anim-off]::after { animation-play-state: paused !important; }
+.aurora-still { background: radial-gradient(60% 70% at 18% 25%, rgb(240 89 41 / 0.3), transparent 70%), radial-gradient(55% 65% at 82% 40%, rgb(107 64 161 / 0.35), transparent 70%), radial-gradient(60% 60% at 52% 100%, rgb(61 61 158 / 0.25), transparent 70%); }
+/* Only the header background moves; the other background layers stay still. */
+.fx-washes span, .fx-blob, .fx-halo { animation: none !important; }
+@media (max-width: 767px), (pointer: coarse) {
+  .hp *, .fx-shape, .fx-bobbing, .sv-card-icon, .sv-stat-val, .pg-bubble, .fx-spark, .fx-orbit-line, .fx-sonar,
+  .fx-holo::after, .fx-shine::after, .fx-edge::after, .fx-comet-ring, .pf-thumb::before { animation: none !important; }
+  .fx-shine::after, .fx-holo::after, .pg-bubble, .fx-spark { display: none; }
+}
+/* The process boxes are tight on the smallest phones. */
+@media (max-width: 379px) { .fx-step { padding: 1rem 0.75rem; } .fx-step p { font-size: 0.875rem; } }

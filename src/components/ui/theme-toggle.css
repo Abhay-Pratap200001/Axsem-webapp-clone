@@ -1,0 +1,27 @@
+/* Its own name keeps the button live on top while the new theme pours, so the icon can be seen changing. */
+.theme-toggle { view-transition-name: theme-button; }
+::view-transition-old(theme-button) { display: none; }
+::view-transition-new(theme-button) { animation: none; }
+
+/* One drawing that is a sun or a moon: the core swells, a bite slides into it and the rays fold away. */
+.tt-core, .tt-bite, .tt-rays, .tt-icon { transform-box: view-box; transform-origin: 12px 12px; }
+.tt-icon { transition: transform 0.9s cubic-bezier(0.34, 1.4, 0.5, 1); }
+.tt-core { transition: transform 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) 0.1s; }
+.tt-bite { transition: transform 0.7s cubic-bezier(0.65, 0, 0.35, 1) 0.1s; }
+.tt-rays { transition: transform 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) 0.15s, opacity 0.4s ease 0.15s; }
+
+/* moon, shown in light mode */
+.tt-moon .tt-icon { transform: rotate(-20deg); }
+.tt-moon .tt-core { transform: scale(1.8); }
+.tt-moon .tt-bite { transform: translate(0, 0); }
+.tt-moon .tt-rays { transform: rotate(-90deg) scale(0.3); opacity: 0; transition-delay: 0s; }
+
+/* sun, shown in dark mode */
+.tt-sun .tt-icon { transform: rotate(360deg); }
+.tt-sun .tt-core { transform: scale(1); }
+.tt-sun .tt-bite { transform: translate(12px, -9px); }
+.tt-sun .tt-rays { transform: rotate(0deg) scale(1); opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tt-core, .tt-bite, .tt-rays, .tt-icon { transition: none; }
+}

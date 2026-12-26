@@ -1,14 +1,13 @@
-import { lazy, Suspense, useRef } from "react";
+import { useRef } from "react";
 import { Link } from "react-router-dom";
 import { motion, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform } from "motion/react";
 import { ChevronRight, House } from "lucide-react";
 import TechOrbit from "./TechOrbit.jsx";
 import HeroPattern from "../../effects/HeroPattern.jsx";
-import FollowText from "../../effects/FollowText.jsx";
+import SplitHeading from "../../ui/SplitHeading.jsx";
 
-const Aurora = lazy(() => import("../../effects/Aurora.jsx"));
 const spring = { stiffness: 90, damping: 16 };
-const rise = (delay) => ({ initial: { opacity: 0, y: 24, filter: "blur(8px)" }, animate: { opacity: 1, y: 0, filter: "blur(0px)" }, transition: { delay, duration: 0.7 } });
+const rise = (delay) => ({ initial: { opacity: 0, y: 24 }, animate: { opacity: 1, y: 0 }, transition: { delay, duration: 0.7 } });
 
 // Small shapes floating at different depths; position, size and drift speed.
 const shapes = [
@@ -41,7 +40,7 @@ export default function PageHero({ crumb, eyebrow, title, highlight, after, text
 
   return (
     <section ref={ref} onPointerMove={look} onPointerLeave={() => { tiltX.set(0); tiltY.set(0); }} className="fx-hero relative overflow-hidden bg-[#f3f2fb]/70 pb-16 pt-32 lg:pt-40">
-      <div className="opacity-30"><Suspense fallback={null}><Aurora /></Suspense></div>
+      <span aria-hidden className="aurora-still absolute inset-0 opacity-30" />
       <HeroPattern variant={pattern} />
       {shapes.map(([className, speed]) => <span key={className} aria-hidden className={`fx-shape absolute ${className}`} style={{ animationDuration: `${speed}s` }} />)}
       <div className="container-x relative grid items-center gap-10 lg:grid-cols-[1.3fr_1fr]">
@@ -52,7 +51,7 @@ export default function PageHero({ crumb, eyebrow, title, highlight, after, text
             <span className="rounded-full bg-brand/10 px-2.5 py-1 text-brand">{crumb}</span>
           </motion.nav>
           <motion.p {...rise(0.1)} className="fx-shine mb-4 inline-block rounded-full border border-brand/30 bg-brand/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.15em] text-brand">{eyebrow}</motion.p>
-          <FollowText text={title} highlight={highlight} after={after} className="fx-hero-title max-w-xl text-4xl font-extrabold leading-[1.1] sm:text-5xl lg:text-6xl" />
+          <SplitHeading as="h1" by="flip" text={title} highlight={highlight} after={after} className="fx-hero-title max-w-xl text-4xl font-extrabold leading-[1.1] sm:text-5xl lg:text-6xl" />
           <motion.span aria-hidden initial={{ scaleX: 0 }} animate={{ scaleX: 1 }} transition={{ delay: 0.7, duration: 0.9, ease: "easeOut" }} className="mt-4 block h-1.5 w-32 origin-left rounded-full bg-gradient-to-r from-brand via-violet to-indigo-brand" />
           <motion.p {...rise(0.35)} className="mt-5 max-w-xl leading-relaxed text-muted">{text}</motion.p>
           <motion.p {...rise(0.5)} className="fx-glow-chip mt-6 inline-block rounded-full border border-ink/10 bg-white px-4 py-1.5 text-xs font-bold text-brand">{chip}</motion.p>

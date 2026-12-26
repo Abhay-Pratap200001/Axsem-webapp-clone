@@ -1,0 +1,23 @@
+/* Home service cards: a tall picture, the icon riding its lower edge, and a lit border on hover. */
+.svc { position: relative; display: flex; height: 100%; flex-direction: column; overflow: hidden; --svc-card: #fff; transition: box-shadow 0.35s, border-color 0.35s; }
+html.dark .svc { --svc-card: #1a1833; }
+.svc:hover { border-color: rgb(240 90 40 / 0.6); box-shadow: 0 28px 50px -22px rgb(240 90 40 / 0.45); }
+.svc::before { content: ""; position: absolute; z-index: 20; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #f05a28, #6b3fa0, #3d3d9e); transform: scaleX(0); transform-origin: left; transition: transform 0.45s; }
+.svc:hover::before { transform: scaleX(1); }
+
+.svc-media { position: relative; overflow: hidden; }
+/* The picture melts into the card below it. */
+.svc-shade { position: absolute; inset: auto 0 0; height: 26%; background: linear-gradient(to top, var(--svc-card), transparent); pointer-events: none; }
+.svc-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 38%, rgb(255 255 255 / 0.35) 50%, transparent 62%); translate: -120% 0; transition: translate 0.8s; pointer-events: none; }
+.svc:hover .svc-media::after { translate: 120% 0; }
+.svc-number { position: absolute; top: 12px; right: 12px; padding: 4px 10px; border-radius: 99px; background: rgb(20 18 43 / 0.55); backdrop-filter: blur(4px); color: #fff; font-family: var(--font-display); font-size: 12px; font-weight: 800; }
+
+.svc-icon { display: grid; flex-shrink: 0; place-items: center; width: 54px; height: 54px; border-radius: 17px; border: 4px solid var(--svc-card); background: linear-gradient(135deg, #f05a28, #6b3fa0); color: #fff; box-shadow: 0 10px 22px -8px rgb(240 90 40 / 0.7); transition: rotate 0.3s, translate 0.3s; }
+.svc:hover .svc-icon { rotate: -8deg; translate: 0 -5px; }
+.svc-tag { padding: 3px 11px; border-radius: 99px; border: 1px solid rgb(107 63 160 / 0.22); background: rgb(107 63 160 / 0.07); color: #6b3fa0; font-size: 12px; font-weight: 600; transition: background 0.25s, color 0.25s, translate 0.25s; }
+html.dark .svc-tag { border-color: rgb(175 140 235 / 0.28); background: rgb(155 107 224 / 0.13); color: #cdb6f7; }
+.svc-tag:hover { background: #f05a28; border-color: #f05a28; color: #fff; translate: 0 -2px; }
+.svc-more { display: flex; align-items: center; gap: 4px; padding: 5px 12px; margin-right: -4px; border-radius: 99px; color: #f05a28; transition: background 0.3s, color 0.3s, gap 0.3s; }
+.svc:hover .svc-more { gap: 9px; background: #f05a28; color: #fff; }
+/* A solid label, readable over any picture in both themes. */
+.svc-badge { position: absolute; left: 12px; top: 12px; padding: 4px 12px; border-radius: 99px; background: rgb(20 18 43 / 0.85); color: #fff; font-size: 12px; font-weight: 700; }

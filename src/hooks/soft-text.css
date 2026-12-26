@@ -1,0 +1,11 @@
+/* A soft edge travels down the paragraph, uncovering it as it settles into place. */
+.soft-wait, .soft-in { -webkit-mask-image: linear-gradient(180deg, #000 34%, transparent 62%); mask-image: linear-gradient(180deg, #000 34%, transparent 62%); -webkit-mask-size: 100% 300%; mask-size: 100% 300%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
+.soft-wait { -webkit-mask-position: 0 100%; mask-position: 0 100%; }
+.soft-in { animation: soft-in 1.1s cubic-bezier(0.22, 0.8, 0.3, 1) both; }
+@keyframes soft-in {
+  from { -webkit-mask-position: 0 100%; mask-position: 0 100%; translate: 0 12px; }
+  to { -webkit-mask-position: 0 0; mask-position: 0 0; translate: 0 0; }
+}
+/* It runs once and briefly, so the off-screen pause must not freeze it half way. */
+.soft-in[data-anim-off] { animation-play-state: running !important; }
+@media print { .soft-wait { -webkit-mask-image: none; mask-image: none; } }

@@ -7,14 +7,17 @@ import { faqs } from "../../../data/faq.js";
 import { linkProps } from "../../../data/nav.js";
 import { cn } from "../../../lib/cn.js";
 
+import TapPill from "../../ui/TapPill.jsx";
+
 function Item({ question, answer, open, onToggle }) {
   const [ref] = useAutoAnimate();
   return (
-    <div ref={ref} className="card !rounded-2xl">
-      <button type="button" aria-expanded={open} onClick={onToggle} className="flex w-full cursor-pointer items-center justify-between gap-4 p-5 text-left font-semibold">
-        {question}<Plus className={cn("size-5 shrink-0 text-brand transition-transform", open && "rotate-45")} />
+    <div ref={ref} className={cn("card !rounded-2xl", open && "relative z-10")}>
+      <button type="button" aria-expanded={open} onClick={onToggle} className={cn("relative isolate flex w-full cursor-pointer items-center justify-between gap-4 rounded-2xl p-5 text-left font-semibold transition-colors", open && "text-white")}>
+        {open && <TapPill id="faq-pill" className="absolute inset-0 -z-10 rounded-2xl bg-gradient-to-r from-brand to-ember shadow-lg shadow-brand/30" />}
+        {question}<Plus className={cn("size-5 shrink-0 transition-transform", open ? "rotate-45" : "text-brand")} />
       </button>
-      {open && <p className="px-5 pb-5 text-sm leading-relaxed text-muted">{answer}</p>}
+      {open && <p className="px-5 pb-5 pt-4 text-sm leading-relaxed text-muted">{answer}</p>}
     </div>
   );
 }

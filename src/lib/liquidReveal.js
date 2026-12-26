@@ -103,7 +103,11 @@ function paint(ctx, x, y, far, p, width, height) {
   }
 }
 
+// Ends the pour that is running, so that another click can start a new one straight away.
+let stopLast = () => {};
+
 export default function pourTheme(apply, x, y) {
+  stopLast();
   const width = window.innerWidth;
   const height = window.innerHeight;
   const far = Math.hypot(Math.max(x, width - x), Math.max(y, height - y));
@@ -114,6 +118,7 @@ export default function pourTheme(apply, x, y) {
   // Its own transition name keeps the canvas live while the page is a snapshot.
   canvas.style.cssText = "position:fixed;left:0;top:0;pointer-events:none;z-index:2147483647;view-transition-name:pour-edge";
   let frame = 0;
+  let run;
 
   const transition = document.startViewTransition(() => {
     apply();
@@ -121,7 +126,7 @@ export default function pourTheme(apply, x, y) {
   });
   transition.ready.then(() => {
     const frames = Array.from({ length: 65 }, (_, i) => `path("${shape(x, y, far, i / 64).d}")`);
-    const run = document.documentElement.animate({ clipPath: frames }, { duration: DURATION, easing: "linear", fill: "forwards", pseudoElement: "::view-transition-new(root)" });
+    run = document.documentElement.animate({ clipPath: frames }, { duration: DURATION, easing: "linear", fill: "forwards", pseudoElement: "::view-transition-new(root)" });
     const ctx = canvas.getContext("2d");
     const draw = () => {
       paint(ctx, x, y, far, Math.min(1, (run.currentTime ?? DURATION) / DURATION), width, height);
@@ -129,8 +134,15 @@ export default function pourTheme(apply, x, y) {
     };
     draw();
   }, () => {});
-  transition.finished.finally(() => {
+  const clear = () => {
     cancelAnimationFrame(frame);
+    // The clip is held on the page itself, so it has to go or it would shape the next pour.
+    run?.cancel();
     canvas.remove();
-  });
+  };
+  stopLast = () => {
+    transition.skipTransition();
+    clear();
+  };
+  transition.finished.finally(clear);
 }

@@ -1,7 +1,7 @@
-import { useLayoutEffect, useRef, useState } from "react";
-import { gsap } from "gsap";
+import { useState } from "react";
 import { useReducedMotion } from "motion/react";
 import { useInView } from "react-intersection-observer";
+import ProcessSteps from "./ProcessSteps.jsx";
 import ProcessHeading from "./ProcessHeading.jsx";
 import Marquee from "../../ui/Marquee.jsx";
 import { process, techGroups } from "../../../data/home.js";
@@ -19,19 +19,7 @@ export default function Expertise() {
   // The tabs move on by themselves until someone points at them or focuses them.
   const playing = inView && !held && !reduced;
 
-  const steps = useRef(null);
-
-  // The line fills and each step lights up as the list scrolls through.
-  useLayoutEffect(() => {
-    const mm = gsap.matchMedia(steps);
-    mm.add("(prefers-reduced-motion: no-preference)", () => {
-      const scrollTrigger = { trigger: steps.current, start: "top 85%", end: "bottom 55%", scrub: true };
-      gsap.fromTo("[data-progress]", { scaleX: 0 }, { scaleX: 1, ease: "none", scrollTrigger });
-      gsap.fromTo("[data-dot]", { left: "0%" }, { left: "100%", ease: "none", scrollTrigger: { ...scrollTrigger } });
-      gsap.fromTo("[data-step]", { opacity: 0.2, y: 60, rotateX: -60, transformPerspective: 800 }, { opacity: 1, y: 0, rotateX: 0, stagger: 0.2, ease: "none", scrollTrigger: { ...scrollTrigger } });
-    });
-    return () => mm.revert();
-  }, []);
+  const [step, setStep] = useState(0);
 
   return (
     <section className="ex relative overflow-hidden py-24" data-tone={theme.tone} style={{ "--bg": theme.bg, "--fg": theme.fg, "--text": theme.text, "--from": theme.from, "--to": theme.to }}>
@@ -42,25 +30,10 @@ export default function Expertise() {
         <div ref={tabsRef} onPointerEnter={() => setHeld(true)} onPointerLeave={() => setHeld(false)} onFocus={() => setHeld(true)} onBlur={() => setHeld(false)}>
           <TechStage active={active} onPick={setActive} playing={playing} seconds={SECONDS} />
         </div>
-        <div ref={steps} className="mt-14">
-          <div className="relative mb-6 h-1 rounded ex-track">
-            <div data-progress className="h-full origin-left rounded bg-gradient-to-r from-brand via-ember to-violet" />
-            <span data-dot aria-hidden className="fx-dot" />
-          </div>
-          <ol className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
-            {process.map((step, i) => (
-              <li key={step} data-step>
-                <div className="fx-step group" style={{ "--delay": `${i * 0.5}s` }}>
-                  <span className="fx-step-number">0{i + 1}</span>
-                  <p className="mt-2 font-semibold">{step}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
-        </div>
+        <ProcessSteps steps={process} current={step} onChange={setStep} />
       </div>
-      <Marquee items={techGroups.flatMap((g) => g.items)} className="relative mt-14" itemClassName="ex-chip transition hover:-translate-y-1" />
-      <Marquee reverse items={process.map((p) => `✦ ${p}`)} className="relative mt-4" itemClassName="ex-chip transition hover:-translate-y-1" />
+      <Marquee items={techGroups.flatMap((g) => g.items)} className="relative mt-12 py-2" itemClassName="ex-chip transition" />
+      <Marquee reverse items={process.map((p, i) => <span key={p} data-on={i === step || undefined}>✦ {p}</span>)} className="relative py-2" itemClassName="ex-chip transition" />
     </section>
   );
 }

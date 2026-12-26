@@ -1,0 +1,5 @@
+/* One sweep of light across the coloured words, once they have landed. */
+.ht-shine.text-gradient:not(:has(.char)) { background-image: linear-gradient(105deg, transparent 42%, rgb(255 255 255 / 0.95) 50%, transparent 58%), linear-gradient(100deg, #ff7a45, #f0413a 45%, #9b5de5); background-size: 250% 100%, 100% 100%; background-position: 150% 0, 0 0; animation: ht-shine 1.4s ease-in-out forwards; }
+@keyframes ht-shine { to { background-position: -50% 0, 0 0; } }
+/* A soft shadow lifts the coloured words off the orange glow behind them. */
+html.dark .ht-shine { filter: drop-shadow(0 3px 14px rgb(12 8 34 / 0.65)); }

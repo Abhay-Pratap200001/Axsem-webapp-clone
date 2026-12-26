@@ -9,7 +9,7 @@ import TiltCard from "../../ui/TiltCard.jsx";
 import RotatingWords from "../../ui/RotatingWords.jsx";
 import { company } from "../../../data/site.js";
 import { linkProps } from "../../../data/nav.js";
-import SplitHeading from "../../ui/SplitHeading.jsx";
+import HeroTitle from "./HeroTitle.jsx";
 import CodeTyper from "./CodeTyper.jsx";
 import "./hero.css";
 
@@ -34,7 +34,7 @@ export default function Hero() {
           <motion.p {...enter(0.1)} className="glass mb-6 inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold">
             <Sparkles className="size-4 text-brand" /> Trusted software partner since {company.since}
           </motion.p>
-          <SplitHeading as="h1" by="flip" text="We build next-gen" highlight="digital products" className="text-[2.6rem] font-extrabold leading-[1.08] sm:text-6xl xl:text-7xl" />
+          <HeroTitle lines={["We build", "next-gen"]} highlight="digital products" className="text-[2.6rem] font-extrabold leading-[1.08] sm:text-6xl xl:text-7xl" />
           <motion.p {...enter(0.35)} className="mt-5 flex items-center gap-2 font-display text-lg font-bold sm:text-2xl">
             <RotatingWords words={["Custom Web Applications", "iOS & Android Apps", "Cloud Infrastructure", "Product Design & UX"]} className="text-brand" />
           </motion.p>

@@ -17,7 +17,7 @@ export default function BlogPost() {
   const post = posts.find((p) => p.slug === slug);
   if (!post) return <Navigate to="/blogs" replace />;
 
-  const related = posts.filter((p) => p.demo && p.slug !== slug).slice(0, 3);
+  const related = posts.filter((p) => Boolean(p.demo) === Boolean(post.demo) && p.slug !== slug).slice(0, 3);
 
   return (
     <FancyContext.Provider value={style}>
@@ -27,22 +27,25 @@ export default function BlogPost() {
             <Link to="/blogs" className="bl-back"><ArrowLeft className="size-4" aria-hidden />All articles</Link>
             <p className="bl-meta bl-meta-light">{post.category} · {post.date} · {post.minutes} min read · {post.author}</p>
             <SplitHeading as="h1" text={post.title} className="bl-h1" />
-            <p className="bl-note">Demo article: sample writing to show the layout.</p>
+            {post.demo && <p className="bl-note">Demo article: sample writing to show the layout.</p>}
           </div>
         </section>
         <div className="sv-body">
           <article className="bl-article">
             <motion.img src={post.image} alt="" initial={{ opacity: 0, scale: 0.85, rotateX: 30 }} animate={{ opacity: 1, scale: 1, rotateX: 0 }} transition={{ duration: 0.8, delay: 0.2 }} style={{ transformPerspective: 1000 }} />
             <p className="bl-lead"><Words text={post.excerpt} /></p>
-            {post.sections.map(([heading, text]) => (
+            {post.sections.map(([heading, text, list, after = []]) => (
               <section key={heading}>
                 <SplitHeading text={heading} className="sv-h2" />
-                <p><Words text={text} /></p>
+                {text.map((part) => <p key={part}><Words text={part} /></p>)}
+                {list && <ol className="list-decimal space-y-1.5 pl-6 text-muted">{list.map((item) => <li key={item}>{item}</li>)}</ol>}
+                {after.map((part) => <p key={part}><Words text={part} /></p>)}
               </section>
             ))}
+            {!post.sections.length && <p className="text-center text-muted">The full article is not available yet.</p>}
           </article>
           <section>
-            <SplitHeading text="More demo articles" className="sv-h2" />
+            <SplitHeading text={post.demo ? "More demo articles" : "Related Articles"} className="sv-h2" />
             <ul className="bl-grid mt-6">{related.map((p) => <li key={p.slug}><BlogCard post={p} /></li>)}</ul>
           </section>
         </div>

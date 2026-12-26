@@ -4,11 +4,11 @@ import TiltCard from "../../ui/TiltCard.jsx";
 import { linkProps } from "../../../data/nav.js";
 import LiquidHeart from "../../ui/LiquidHeart.jsx";
 
-/** One article. Demo posts open here; the live site's own articles open there. */
+/** One article card. */
 export default function BlogCard({ post }) {
   const { title, excerpt, date, minutes, image, category, author, demo, slug, path } = post;
-  const Tag = demo ? Link : "a";
   const target = demo ? { to: `/blogs/${slug}` } : linkProps(path);
+  const Tag = target.to ? Link : "a";
 
   return (
     <TiltCard max={6}>

@@ -26,6 +26,7 @@ const Package = lazyPage(() => import("./pages/Package.jsx"));
 const Blogs = lazyPage(() => import("./pages/Blogs.jsx"));
 const BlogPost = lazyPage(() => import("./pages/BlogPost.jsx"));
 
+const Info = lazyPage(() => import("./pages/Info.jsx"));
 const Marketing = lazyPage(() => import("./pages/Marketing.jsx"));
 const ProductStrategy = lazyPage(() => import("./pages/ProductStrategy.jsx"));
 const PartnerRegister = lazyPage(() => import("./pages/PartnerRegister.jsx"));
@@ -34,7 +35,10 @@ const ClientRegister = lazyPage(() => import("./pages/ClientRegister.jsx"));
 const VerifyEmployee = lazyPage(() => import("./pages/VerifyEmployee.jsx"));
 const SupportTicket = lazyPage(() => import("./pages/SupportTicket.jsx"));
 
+const INFO = ["/about/careers", "/testimonials", "/privacy", "/terms", "/sitemap", "/faq", "/knowledge-base", "/packages", "/packages/graphic-print"];
+
 const PAGE_AT = [
+  [new RegExp(`^(${INFO.join("|")})/?$`), Info],
   [/^\/about\/company/, Company],
   [/^\/about\/journ/, Journey],
   [/^\/about\/team/, Team],
@@ -110,6 +114,7 @@ export default function App() {
               <Route path="/portfolio" element={<Portfolio />} />
               <Route path="/portfolio/clients" element={<OurClients />} />
               <Route path="/contact" element={<Contact />} />
+              {INFO.map((path) => <Route key={path} path={path} element={<Info />} />)}
               <Route path="/marketing" element={<Marketing />} />
               <Route path="/product" element={<ProductStrategy />} />
               <Route path="/partner/register" element={<PartnerRegister />} />
